@@ -91,7 +91,7 @@ Choose the instructional pattern that best fits the concept and learner knowledg
 | Modelling or application | Situation-to-mathematics construction | State assumptions, units, constraints and model limitations. |
 | Advanced theory | Definitions, examples/non-examples, propositions, proofs and problem sets | Verify prerequisites and every logical dependency; provide examples that expose abstraction. |
 
-The table is a decision aid, not an automatic algorithm. The chapter brief must record why a route was selected and what learner evidence would cause it to be revised.
+The table is a decision aid, not an automatic algorithm. The chapter brief must record why a route was selected and what internal QA findings, specialist comments or new research would justify revising it.
 
 ## 4. Standard concept-unit architecture
 
