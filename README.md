@@ -1,52 +1,61 @@
 # Mathematics, Understood
 
-**A comprehensive self-study mathematics series—from foundational numeracy to advanced mathematics—with connected science applications.**
+**A comprehensive, self-contained mathematics education series for independent learning—from foundational numeracy to advanced mathematics—with connected science applications.**
 
-> From intuition to symbols. From symbols to understanding. From understanding to discovery.
+> From intuition to symbols. From symbols to understanding. From understanding to independent mathematical thought.
 
-## Current project baseline
+## Governing project direction
 
-- **Governing document:** [Project Bible v1.3](governance/project-bible/current/Mathematics_Understood_Project_Bible_v1.3.md) ([editable Word copy](governance/project-bible/current/Mathematics_Understood_Project_Bible_v1.3.docx))
-- **Curriculum planning:** [Master Curriculum Map v0.3 workbook](curriculum/master-map/Mathematics_Understood_Master_Curriculum_Map_v0.3.xlsx) ([v0.2 baseline](curriculum/master-map/Mathematics_Understood_Master_Curriculum_Map_v0.2.xlsx); [v0.1 historical baseline](curriculum/master-map/Mathematics_Understood_Master_Curriculum_Map_v0.1.xlsx))
-- **Project state:** early design and curriculum architecture; v0.3 provisionally splits complex-number outcomes across Stages 1, 2 and 6; 47 AI-assisted preliminary dependency classifications are recorded, educator confirmation is pending, and 226 edges remain unreviewed. The curriculum remains a working draft, not a frozen table of contents.
-- **Repository visibility:** public. See [LICENSE](LICENSE) and [Rights, Attribution, and Reuse](RIGHTS_AND_REUSE.md) for the scope of permitted reuse.
+- **Proposed governing document:** [Project Bible v1.4](governance/project-bible/current/Mathematics_Understood_Project_Bible_v1.4.md). It makes independent self-study the primary design constraint.
+- **Operational architecture:** [Independent Learning Architecture v1.0](governance/self-study/INDEPENDENT_LEARNING_ARCHITECTURE_v1.0.md).
+- **Independent learner testing:** [Protocol v1.0](verification/learner-testing/INDEPENDENT_LEARNER_TESTING_PROTOCOL_v1.0.md).
+- **Previous design:** [Project Bible v1.3](governance/project-bible/current/Mathematics_Understood_Project_Bible_v1.3.md) is preserved unchanged as a historical baseline.
+- **Reset decision:** [2026-12-06 project reset](decisions/2026-12-06_self-study-first-reset.md).
 
-## Non-negotiable learning commitments
+## Current project phase
 
-1. For suitable lessons, use **problem statement → first attempt → intuition → representations → formal mathematics → comparison and consolidation → guided practice → independent transfer**. Use a different order when prerequisites, task complexity, or the learner's needs make it more appropriate, and document why.
-2. Teach the **construction** of equations and models, not only interpretation or formula use.
-3. Teach readers to formulate conjectures, reason, build and check proofs, find counterexamples, and generalize results—not only follow worked proofs.
-4. Use diagrams, graphs, tables, geometric constructions, and other visuals where they meaningfully teach the content.
-5. Also develop visual independence through embedded prompts to predict, sketch, complete, reconstruct, describe, and transfer representations. Do not assume all learners experience vivid mental imagery.
-6. Treat mathematical correctness, explicit assumptions, traceable claims, independent checks, accessible self-study, and learner testing as release requirements.
-7. Engagement and aesthetics must serve learning; they never outrank scientific or mathematical rigor.
+The project is restarting its governing design around independent learning. Full-volume manuscript production is paused while the self-study architecture, curriculum audit and pilot process are established.
+
+The [Master Curriculum Map v0.3 workbook](curriculum/master-map/Mathematics_Understood_Master_Curriculum_Map_v0.3.xlsx) remains a working input, not an approved final table of contents. Its structural audit found 104 concept clusters and 273 prerequisite edges. At the last recorded audit, 47 edges had AI-assisted preliminary classifications and 226 remained unreviewed. These classifications are not independent educator approval or learner validation.
+
+The manuscript folders are planning placeholders. No chapter should be treated as approved or publication-ready unless it has passed the defined review gates.
+
+## Non-negotiable commitments
+
+1. **Independent usability:** the core learning route must work without a teacher, tutor, paid service or AI assistant.
+2. **Complete learning support:** provide genuine prerequisite checks, repair routes, explanations, worked examples, practice, hints, full solutions, feedback, assessment and next-step guidance.
+3. **Adaptive instruction:** choose among explicit teaching, worked examples, problem-solving before instruction, investigation and proof according to prior knowledge and the learning objective.
+4. **Mathematical proficiency:** develop conceptual understanding, procedural fluency, strategic competence, adaptive reasoning and productive disposition, alongside creativity and independent learning.
+5. **Transfer and creation:** teach readers to construct models and equations, solve unfamiliar problems, formulate conjectures, find counterexamples and create mathematical questions.
+6. **Cumulative learning:** revisit important mathematics through retrieval, distributed and mixed practice where appropriate.
+7. **Visual independence:** use accurate visuals and teach readers to interpret, construct and transfer representations.
+8. **Verification:** AI-generated content is not verified merely because an AI wrote it. Mathematical checks, source checks, specialist review and learner testing are release requirements.
+9. **Honest claims:** do not promise to make every learner a genius or claim efficacy without suitable evidence.
 
 ## Repository map
 
-- `governance/project-bible/` — current charter and preserved historical versions.
-- `curriculum/master-map/` — the master dependency/curriculum workbook and preview.
-- `manuscripts/` — book and chapter drafts, organized by volume.
-- `assets/visuals/` — editable visual sources and publication-ready exports.
-- `verification/` — claim ledger, mathematical checks, source register, review records, and learner-test records.
-- `templates/` — reusable chapter, visual brief, and review templates.
-- `decisions/` — dated decisions that materially affect scope or methods.
+- **governance/project-bible/** — governing charter and historical versions.
+- **governance/self-study/** — independent learning architecture.
+- **curriculum/master-map/** — concept and prerequisite planning.
+- **manuscripts/** — future book and chapter drafts; currently reset to planning status.
+- **assets/visuals/** — editable visual sources and publication-ready exports.
+- **verification/** — claim ledger, sources, mathematical checks, reviews and learner tests.
+- **templates/** — chapter, assessment and visual templates.
+- **decisions/** — dated project decisions.
+
+## How to resume work
+
+1. Review Project Bible v1.4 and the Independent Learning Architecture.
+2. Audit the curriculum map and separate knowledge links from genuine learning prerequisites.
+3. Finalise pilot briefs in foundational mathematics, discovery/proof and mathematical application.
+4. Use the new chapter template for pilot lessons only.
+5. Run independent learner tests and revise the system before scaling production.
+6. Record material decisions and retain historical versions.
 
 ## Working rule
 
-A draft is not verified merely because it sounds plausible or because an LLM has reviewed it twice. Record the claim, assumptions, derivation/source, checking methods, status, limitations, and reviewer. Unresolved high-severity errors block release.
-
-## How to start
-
-1. Read the [Project Bible](governance/project-bible/current/Mathematics_Understood_Project_Bible_v1.3.md).
-2. Review the [curriculum map workbook](curriculum/master-map/Mathematics_Understood_Master_Curriculum_Map_v0.3.xlsx).
-3. Use the [chapter template](templates/chapter-template.md) for new writing.
-4. Record material decisions in the [decision log](decisions/decision-log.md).
-5. Use the pull-request checklist for every meaningful change.
+A draft is not verified because it sounds plausible or because an AI model has reviewed it. Record the claim, assumptions, derivation or source, checking methods, status, limitations and reviewer. Unresolved critical and major defects block release. A chapter that cannot be used independently is not ready for release.
 
 ## License and reuse
 
 Unless a file or asset states otherwise, original educational and project-documentation materials in this repository are offered under **Creative Commons Attribution 4.0 International (CC BY 4.0)**, only to the extent the project authors or contributors have the rights necessary to license those materials. See [LICENSE](LICENSE) and [RIGHTS_AND_REUSE.md](RIGHTS_AND_REUSE.md). Third-party material and other excluded rights remain subject to their own terms.
-
-- **Dependency review:** [Batch 1](curriculum/master-map/DEPENDENCY_REVIEW_BATCH_01.md), [Batch 2](curriculum/master-map/DEPENDENCY_REVIEW_BATCH_02.md), and [Batch 3](curriculum/master-map/reviews/complex-number-split-review-v03.json) document AI-assisted preliminary classifications and proposed checks; educator confirmation is pending.
-
-- **Open curriculum decision:** [D-11 — complex-number scope split](curriculum/master-map/DECISION_PROPOSAL_CA001.md) has been implemented provisionally in v0.3; educator review and learner testing remain pending.
