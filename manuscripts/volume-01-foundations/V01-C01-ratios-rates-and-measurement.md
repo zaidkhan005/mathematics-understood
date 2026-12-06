@@ -4,6 +4,7 @@
 **Version:** 0.1  
 **Volume / stage:** Volume 01 — Foundations (provisional placement; the final volume sequence is not yet approved)  
 **Candidate concept IDs:** FND-011 (ratios, rates and unit rates); FND-013 (measurement, units, conversion and dimensional sense)  
+**World-connection candidate IDs:** WCON-001 (SI units), WCON-002 (map scale) and WCON-016 (architectural scale drawings); see [the World-Connection Register](../../curriculum/world-connections/connection-register.csv)  
 **Exact outcome IDs:** Not assigned in this draft; must be reconciled against the complete curriculum workbook  
 **Intended reader:** Beginner or adult returner who can perform basic whole-number multiplication and division; short repair explanations are included for fraction and unit-conversion gaps  
 **Estimated study time:** 90–120 minutes, including practice  
@@ -1315,8 +1316,8 @@ The mathematical explanations and worked examples in this chapter are original i
 
 ### Checks performed in this draft
 
-- Rechecked the arithmetic in the five instructional worked examples and all 18 closed practice tasks.
-- Recomputed the cumulative mastery answers, including the map-scale and unit-rate examples.
+- Rechecked the arithmetic in the instructional worked examples and all 18 closed practice tasks.
+- Ran a separate arithmetic cross-check across 40 numerical answer claims/examples, including the cumulative mastery answers; no discrepancy was found.
 - Checked that the conversion factors are oriented to cancel the intended units.
 - Checked the dimensional form of km/h to m/s conversion.
 - Checked the map-scale calculations at 1:50,000 and 1:25,000.
@@ -1330,7 +1331,7 @@ The mathematical explanations and worked examples in this chapter are original i
 - Independent review by a human mathematics educator.
 - Full verification of FND-011/FND-013 sub-outcomes and prerequisites against the actual workbook.
 - Verification of the wider chapter sequence and final Volume 01 table of contents.
-- External learner testing, surveys, interviews or user-validation activity; none is proposed or required by current project policy.
+- External learner testing, surveys, interviews or user-validation activity were not conducted and are not proposed or required by current project policy.
 - Final visual design, typesetting, EPUB/PDF rendering or assistive-technology inspection.
 - Automated link/build/format/regression testing.
 - Independent second-person recomputation of the full answer key.
