@@ -20,7 +20,7 @@ All four CSV entries remain `SOURCED`. This desk review does not promote any rec
 
 **Candidate concepts:** TRI-002, FND-011, FND-013
 
-**Desk-review finding:** OpenStax *University Physics Volume 1* §16.2 directly supports a sinusoidal travelling-wave model and the relationship among wavelength, period and propagation speed. It defines wave number as (k=2\pi/\lambda), angular frequency as (omega=2\pi/T), and gives the propagation speed as (v=\lambda/T=\omega/k). Since (f=1/T), this is equivalently (v=f\lambda).
+**Desk-review finding:** OpenStax *University Physics Volume 1* §16.2 directly supports a sinusoidal travelling-wave model and the relationship among wavelength, period and propagation speed. It defines wave number as `k = 2π/λ`, angular frequency as `ω = 2π/T`, and gives the propagation speed as `v_phase = λ/T = ω/k`. Since `f = 1/T`, this is equivalently `v = fλ`.
 
 **Mathematical and conceptual check:**
 
@@ -34,14 +34,14 @@ f = 1/T
 v_phase = λ/T = fλ = ω/k
 ```
 
-The units are consistent: frequency has units s⁻¹ (hertz), wavelength has units m, and their product has units m/s. For example, illustrative values (f=2\,\text{Hz}) and (\lambda=0.75\,\text{m}) give a phase speed of (1.5\,\text{m/s}). These are arithmetic teaching values, not measurements from an experiment.
+The units are consistent: frequency has units s⁻¹ (hertz), wavelength has units m, and their product has units m/s. For example, illustrative values `f = 2 Hz` and `λ = 0.75 m` give a phase speed of `1.5 m/s`. These are arithmetic teaching values, not measurements from an experiment.
 
 An important distinction is that the wave pattern's propagation speed is not generally the speed of the material particles in the medium. In OpenStax's transverse-string example, the pattern travels horizontally while string elements oscillate vertically around equilibrium. A graph of the wave shape at an instant is therefore not the physical path followed by a particle.
 
 **Required before approval:**
 - State what the plotted displacement represents and label the axes, units, amplitude, wavelength and direction of propagation.
-- Distinguish period (T) from frequency (f), and define (f=1/T) before using (v=f\lambda).
-- Call this (v_{\text{phase}}) or otherwise identify it as the speed of a sinusoidal phase pattern when precision is needed.
+- Distinguish period (T) from frequency (f), and define `f = 1/T` before using `v = fλ`.
+- Call this `v_phase` or otherwise identify it as the speed of a sinusoidal phase pattern when precision is needed.
 - Do not imply that all frequency components in every medium travel at the same speed. In a dispersive medium, phase speed can depend on frequency; a group or pulse speed is a different idea.
 - Do not suggest that the medium as a whole travels from source to receiver with the wave. Explain the local oscillation of the medium and the propagation of the disturbance.
 - Keep sound, string and electromagnetic examples distinct about whether a material medium is required.
@@ -98,9 +98,9 @@ T₁/₂ = ln(2)/λ
 Activity: 𝒜(t) = −dN/dt = λN(t) = 𝒜₀ e^(−λt)
 ```
 
-Use a distinct symbol such as `𝒜` for activity so it is not confused with an arbitrary amplitude or the symbol (A) in other chapters. The decay constant (\lambda) has units of inverse time; therefore (\lambda t) is dimensionless. Activity is measured in becquerels (Bq), where 1 Bq means one decay per second. The number (N) is a count of nuclei, not an activity measurement.
+Use a distinct symbol such as `𝒜` for activity so it is not confused with an arbitrary amplitude or the symbol (A) in other chapters. The decay constant `λ` has units of inverse time; therefore `λt` is dimensionless. Activity is measured in becquerels (Bq), where 1 Bq means one decay per second. The number (N) is a count of nuclei, not an activity measurement.
 
-**Mathematical and conceptual check:** Setting (N(T_{1/2})=N_0/2) gives (e^{-\lambda T_{1/2}}=1/2), hence (T_{1/2}=\ln 2/\lambda). Activity is proportional to (N) only when the decay constant is fixed for the nuclide being modelled.
+**Mathematical and conceptual check:** Setting (N(T_{1/2})=N_0/2) gives `e^(−λT_1/2) = 1/2`, hence `T_1/2 = ln(2)/λ`. Activity is proportional to (N) only when the decay constant is fixed for the nuclide being modelled.
 
 **Required before approval:**
 - Revise the mathematical description to show both (N(t)) and activity (𝓜(t)), and define every symbol and unit.
@@ -159,7 +159,7 @@ In the first form, (g) is the proportional change per period and (n) counts peri
 
 ## 4. What was and was not checked
 
-**Checked:** the cited OpenStax and NOAA pages; the relationships (v=f\lambda), (T_{1/2}=\ln 2/\lambda) and (\mathcal{A}=\lambda N); dimensions of the principal variables and rates; the conceptual distinction between predicted astronomical tides and observed water levels; and the distinction between exponential and logistic growth models.
+**Checked:** the cited OpenStax and NOAA pages; the relationships `v = fλ`, `T_1/2 = ln(2)/λ` and `𝒜 = λN`; dimensions of the principal variables and rates; the conceptual distinction between predicted astronomical tides and observed water levels; and the distinction between exponential and logistic growth models.
 
 **Not checked:** whether the four concept-ID sets exist or map to the intended outcomes in the actual workbook; whether every concept or outcome is covered; the DOE PDF listed in the WCON-007 register row; a particular tide-station dataset or demographic dataset; specialist human review; a complete lesson, diagrams, exercises or answer keys; accessibility/rendering; automated build or regression checks; or any external learner activity.
 
