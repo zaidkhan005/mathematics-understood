@@ -28,6 +28,8 @@ The v0.1 register includes 17 sourced candidates: measurement and SI units; map 
 
 The first four entries have received a preliminary source-and-mathematics desk review. See [World-Connection Review Batch 01 — WCON-001 to WCON-004](WCONNECTIONS_DESK_REVIEW_BATCH_01_v0.1.md). That review is recorded separately; it does not change the CSV's reviewer fields or approval status.
 
+The next four entries have received a preliminary source-and-mathematics desk review. See [World-Connection Review Batch 02 — WCON-005 to WCON-008](WCONNECTIONS_DESK_REVIEW_BATCH_02_v0.1.md). This is a separate review record; the CSV entries remain `SOURCED` and their reviewer fields remain unassigned.
+
 ## Recommended statuses
 
 - **PROPOSED** — idea identified, not yet researched.
