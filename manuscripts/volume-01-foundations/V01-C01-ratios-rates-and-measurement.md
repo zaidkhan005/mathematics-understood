@@ -737,9 +737,9 @@ A calculation without an interpretation is often incomplete. For example, “40�
 
 ---
 
-## 10. Supported practice
+## 10. Practice: from supported to independent
 
-Try each task before reading its hint or solution. Cover the solution with a sheet of paper or scroll past it deliberately.
+Tasks 1–4 consolidate ratios and equivalent comparisons with direct, focused questions. Tasks 5–18 move into unit rates, conversion, scale and mixed-context reasoning. Try each task before reading its hint or solution. Cover the solution with a sheet of paper or scroll past it deliberately.
 
 ### Task 1 — Name the comparison
 
