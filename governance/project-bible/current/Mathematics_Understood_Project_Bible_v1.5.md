@@ -221,15 +221,16 @@ The project must not equate independent learning with minimal instruction. It mu
 
 ## 6. Curriculum architecture and learner navigation
 
-### 6.1 Three linked maps
+### 6.1 Four linked maps
 
-The curriculum must maintain three distinct but connected structures:
+The curriculum must maintain four distinct but connected structures:
 
-1. **Knowledge map:** identifies mathematical concepts, sub-concepts, definitions, results and connections.
+1. **Knowledge map:** identifies mathematical concepts, sub-concepts, definitions, results and internal mathematical connections.
 2. **Learning map:** proposes teaching sequences, alternative pathways, parallel routes and just-in-time bridges.
 3. **Mastery map:** defines observable evidence that a learner can demonstrate for the relevant outcomes.
+4. **World-connection map:** links mathematical concepts to authentic scientific, technological, historical and other contexts, including the mathematical structure, sources, assumptions and limitations.
 
-A relationship in the knowledge map is not automatically a strict prerequisite in the learning map.
+A relationship in the knowledge map is not automatically a strict prerequisite in the learning map. A world connection is not automatically a prerequisite.
 
 ### 6.2 Prerequisite classifications
 
@@ -619,9 +620,9 @@ The three pilots test different demands; they are not proof that the entire seri
 
 ## 22. Project status and reset rule
 
-At the adoption of v1.4:
+At the adoption of v1.5:
 
-- v1.3 remains preserved as a historical design record.
+- v1.4 and v1.3 remain preserved as historical design records.
 - The v0.3 curriculum workbook remains a working input, not an approved final curriculum.
 - Existing AI-assisted dependency classifications remain preliminary until independently reviewed and/or validated.
 - The manuscript area is reset to planning status; no chapter is accepted as a released or approved manuscript merely because an outline exists.
