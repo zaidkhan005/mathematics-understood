@@ -285,9 +285,9 @@ d11_row = _locate_row(decisions_ws, 1, "D-11")
 if d11_row is None:
     raise ValueError("D-11 was not found in the Open Decisions register.")
 decisions_ws.cell(d11_row, 4, "v0.3 provisional patch applied: CA-001 is algebraic complex numbers in Stage 1; CA-003 is complex-plane/polar work in Stage 2; CA-002 complex analysis remains in Stage 6.")
-decisions_ws.cell(d11_row, 5, "Review OpenStax elementary/polar-form sequencing; check all prerequisite endpoints, the directed graph, inventory/edge alignment, and learner entry routes; obtain mathematics-educator feedback before treating the split as final.")
+decisions_ws.cell(d11_row, 5, "Review OpenStax elementary/polar-form sequencing; check prerequisite endpoints, the core prerequisite graph, inventory/edge alignment, and reader entry/repair routes; obtain mathematics-educator feedback before treating the split as final.")
 decisions_ws.cell(d11_row, 6, "Proposed implementation — educator review pending")
-decisions_ws.cell(d11_row, 7, "After mathematics-educator review and pilot-reader checks; before freezing stages or publication volumes.")
+decisions_ws.cell(d11_row, 7, "After mathematics-educator/specialist review and internal curriculum QA; before freezing stages or publication volumes.")
 for col in range(1, 8):
     decisions_ws.cell(d11_row, col).alignment = Alignment(wrap_text=True, vertical="top")
 decisions_ws.row_dimensions[d11_row].height = 86
@@ -296,6 +296,14 @@ for table in decisions_ws.tables.values():
         table.ref = f"A4:G{max(int(table.ref.split(':')[1][1:]), decisions_ws.max_row)}"
 
 inv = wb["Concept Inventory"]
+raw_concept_ids = [str(inv.cell(r, 1).value).strip()
+                   for r in range(5, inv.max_row + 1) if inv.cell(r, 1).value]
+duplicate_concept_ids = sorted(cid for cid, count in Counter(raw_concept_ids).items() if count > 1)
+invalid_concept_ids = sorted(cid for cid in raw_concept_ids if not re.fullmatch(r"[A-Z]{2,4}-\d{3}", cid))
+if duplicate_concept_ids:
+    raise ValueError(f"Duplicate concept IDs: {duplicate_concept_ids[:10]}")
+if invalid_concept_ids:
+    raise ValueError(f"Invalid concept ID format: {invalid_concept_ids[:10]}")
 row_by_id = {}
 for r in range(5, inv.max_row + 1):
     cid = inv.cell(r, 1).value
@@ -322,13 +330,15 @@ dep = wb["Dependencies"]
 edges = []
 for r in range(5, dep.max_row + 1):
     eid = dep.cell(r, 1).value
-    if eid:
-        edges.append({"row": r, "id": str(eid).strip(),
-                      "src": str(dep.cell(r, 2).value or "").strip(),
-                      "dst": str(dep.cell(r, 3).value or "").strip(),
-                      "type": str(dep.cell(r, 4).value or "").strip(),
-                      "why": str(dep.cell(r, 5).value or "").strip(),
-                      "status": str(dep.cell(r, 6).value or "").strip()})
+    src = str(dep.cell(r, 2).value or "").strip()
+    dst = str(dep.cell(r, 3).value or "").strip()
+    edge_type = str(dep.cell(r, 4).value or "").strip()
+    why = str(dep.cell(r, 5).value or "").strip()
+    status = str(dep.cell(r, 6).value or "").strip()
+    if any((eid, src, dst, edge_type, why, status)):
+        edges.append({"row": r, "id": str(eid or "").strip(),
+                      "src": src, "dst": dst, "type": edge_type,
+                      "why": why, "status": status})
 concepts = []
 for cid, r in row_by_id.items():
     pre = str(inv.cell(r, 6).value or "").strip()
@@ -336,6 +346,25 @@ for cid, r in row_by_id.items():
                      "title": str(inv.cell(r, 4).value or "").strip(),
                      "pre": [x.strip() for x in pre.split(";") if x.strip()]})
 ids = {c["id"] for c in concepts}
+edge_ids = [e["id"] for e in edges]
+duplicate_edge_ids = sorted(eid for eid, count in Counter(edge_ids).items() if count > 1)
+invalid_edge_ids = sorted(eid for eid in edge_ids if not re.fullmatch(r"EDGE-\d{3}", eid))
+incomplete_edges = [e["id"] or f"row {e['row']}" for e in edges
+                    if not all(e[key] for key in ("id", "src", "dst", "type"))]
+duplicate_inventory_prereqs = sorted(
+    (c["id"], prerequisite)
+    for c in concepts
+    for prerequisite, count in Counter(c["pre"]).items()
+    if count > 1
+)
+if duplicate_edge_ids:
+    raise ValueError(f"Duplicate dependency edge IDs: {duplicate_edge_ids[:10]}")
+if invalid_edge_ids:
+    raise ValueError(f"Invalid dependency edge ID format: {invalid_edge_ids[:10]}")
+if incomplete_edges:
+    raise ValueError(f"Dependency rows missing ID, source, target, or type: {incomplete_edges[:10]}")
+if duplicate_inventory_prereqs:
+    raise ValueError(f"Duplicate prerequisite IDs within concept rows: {duplicate_inventory_prereqs[:10]}")
 pairs = [(e["src"], e["dst"]) for e in edges]
 duplicates = [pair for i, pair in enumerate(pairs) if pair in pairs[:i]]
 bad_endpoints = [e for e in edges if e["src"] not in ids or e["dst"] not in ids]
@@ -344,8 +373,10 @@ inventory_pairs = {(p, c["id"]) for c in concepts for p in c["pre"]}
 pair_mismatches = sorted(inventory_pairs.symmetric_difference(edge_set))
 adj = defaultdict(list)
 indegree = {cid: 0 for cid in ids}
+# Helpful and contextual links are not prerequisite constraints and therefore
+# must not determine whether the prerequisite graph contains a cycle.
 for e in edges:
-    if e["src"] in ids and e["dst"] in ids:
+    if e["type"] == "Core / presumed prerequisite" and e["src"] in ids and e["dst"] in ids:
         adj[e["src"]].append(e["dst"])
         indegree[e["dst"]] += 1
 queue = deque([cid for cid, deg in indegree.items() if deg == 0])
@@ -460,7 +491,7 @@ review_batch_table = "\n".join(
 start = wb["Start Here"]
 start["A1"] = "MATHEMATICS, UNDERSTOOD — MASTER CURRICULUM MAP v0.3"
 start["A2"] = (f"Audit update • {TODAY} • graph structure checked; relationship classifications remain provisional • "
-               "Project Bible v1.3 standards applied")
+               "Project Bible v1.6 standards applied; external learner testing is not conducted")
 start["A2"].alignment = Alignment(wrap_text=True, vertical="center")
 start.row_dimensions[2].height = 34
 for r in range(10, 14):
@@ -556,8 +587,14 @@ if "Audit & Review" in wb.sheetnames:
 audit = wb.create_sheet("Audit & Review")
 audit.sheet_view.showGridLines = False
 title(audit, "MASTER CURRICULUM MAP v0.3 — AUDIT & REVIEW QUEUE", 7)
-subtitle(audit, "Automated structural audit completed 2026-10-19. Structural checks do not prove that every prerequisite is pedagogically necessary. Expert review and learner testing remain required.", 7)
+subtitle(audit, "Automated structural audit completed 2026-10-19. Structural checks do not prove that every prerequisite is pedagogically necessary. Specialist review and documented internal QA remain required; the project does not conduct external learner testing.", 7)
 checks = [
+    ("Duplicate concept IDs", len(duplicate_concept_ids), "Must be zero; IDs are stable cross-map keys."),
+    ("Invalid concept ID formats", len(invalid_concept_ids), "Must be zero; expected a prefix and three-digit identifier."),
+    ("Duplicate dependency edge IDs", len(duplicate_edge_ids), "Must be zero; edge IDs identify review records."),
+    ("Invalid dependency edge ID formats", len(invalid_edge_ids), "Must be zero; expected EDGE-### identifiers."),
+    ("Incomplete dependency rows", len(incomplete_edges), "Must be zero; every edge needs an ID, source, target and type."),
+    ("Duplicate prerequisite IDs within concept rows", len(duplicate_inventory_prereqs), "Must be zero; duplicate cell entries must not be hidden by set comparison."),
     ("Concept clusters", concept_count, "Matches the declared count." if concept_count == 104 else "Check declared count."),
     ("Directed prerequisite edges", edge_count, "Matches the declared count." if edge_count == 273 else "Check declared count."),
     ("Invalid edge endpoints", len(bad_endpoints), "Must be zero; each endpoint must resolve to a concept ID."),
@@ -567,7 +604,7 @@ checks = [
     ("Invalid concept references in science links", len(bad_science_refs), "Must be zero; all references resolve."),
     ("Edges marked Core / presumed prerequisite", all_core_proposed, "All are provisional proposals, not confirmed necessities."),
     ("Template-style edge rationales", template_count, "Each edge needs a specific dependency mechanism and validation check."),
-    ("Edges with AI-assisted preliminary desk review", len(preliminary_reviews), "Draft classifications only; educator confirmation and learner evidence remain pending."),
+    ("Edges with AI-assisted preliminary desk review", len(preliminary_reviews), "Draft classifications only; educator confirmation is pending. No external learner evidence is collected."),
     ("Edges remaining unreviewed", edge_count - len(preliminary_reviews), "Do not infer a classification from the edge's position or old v0.1 label."),
     ("FND-001 field alignment", "Corrected during build" if field_fix else "Already aligned", "Cell-level check confirms representation notes are in the representation column and the prerequisite-ID field is empty."),
     ("Science application rows", science_rows, "Each needs science/source review and explicit model assumptions."),
@@ -583,7 +620,7 @@ for r, item in enumerate(checks, 5):
     audit.row_dimensions[r].height = 32
 make_table(audit, "CurriculumStructuralAuditV02", f"A4:C{4 + len(checks)}")
 
-queue_start = 19
+queue_start = 5 + len(checks)
 audit.merge_cells(start_row=queue_start, start_column=1, end_row=queue_start, end_column=7)
 audit.cell(queue_start, 1, "PRIORITIZED HUMAN-REVIEW QUEUE")
 audit.cell(queue_start, 1).fill = PatternFill("solid", fgColor=TEAL)
@@ -602,17 +639,17 @@ items = [
      "Preserve the correct source data and keep a regression check that the prerequisite column contains concept IDs only.",
      "Resolved — verified", "Cell-level check confirms the prerequisite cell is empty and the representation column contains the notes."),
     ("RQ-002", "P1", "Dependency semantics", f"{len(preliminary_reviews)} of {edge_count} edges have AI-assisted preliminary desk classifications; {edge_count - len(preliminary_reviews)} remain unreviewed.",
-     "Continue reviewing in focused tranches. Treat prefilled classifications as draft hypotheses until a mathematics educator checks them and learner diagnostics/transfer tasks support the intended pathway.",
+     "Continue reviewing in focused tranches. Treat prefilled classifications as draft hypotheses until a mathematics educator checks them and the dependency mechanism, target outcome scope and repair alternatives are documented.",
      "Working", "Each edge has an explicit classification, specific mechanism, proposed validation check, reviewer, and date; educator sign-off is distinguished from AI-assisted desk review."),
     ("RQ-003", "P1", "Complex-number scope", "v0.3 provisionally splits CA-001 (algebraic complex numbers, Stage 1), CA-003 (complex plane/polar form, Stage 2), and CA-002 (complex analysis, Stage 6).",
-     "Obtain mathematics-educator review of the three outcome scopes and edge classifications; run diagnostic/transfer checks before treating the split as final.",
-     "Working — educator review pending", "A dated educator review and pilot-reader evidence support or revise each outcome and its prerequisites."),
+     "Obtain mathematics-educator review of the three outcome scopes and edge classifications; check outcome-specific prerequisite mechanisms and alternative entry/repair routes before treating the split as final.",
+     "Working — educator review pending", "A dated specialist review and documented internal prerequisite/repair analysis support or revise each outcome and its prerequisites."),
     ("RQ-004", "P1", "Prerequisite graph", "No cycles, duplicate edges, or invalid endpoints were found, but consistency does not prove that each edge is necessary.",
      "Prioritize foundational-to-algebra links and edges that cross learning stages; distinguish necessary prerequisites from helpful material and repair routes.",
      "Open", "Documented review protocol and edge-level judgments with specific reasons."),
     ("RQ-005", "P1", "Pilot learning design", "Problem-first learning, CEM, MDP, and visual independence are design commitments, not yet validated for this series.",
-     "Build and test the fractions/ratios pilot and the electrostatic interaction/dipole pilot; include independent transfer tasks and delayed follow-up where feasible.",
-     "Open", "Recorded learner observations, transfer checks, limitations, and resulting revisions."),
+     "Build and internally QA the ratios/rates prototype and any later physics/model prototype. Include reader-facing practice, transfer items and complete solutions; do not recruit participants or collect learner data.",
+     "Open", "Documented mathematical, instructional, source, specialist, accessibility and technical QA; reader-facing tasks and answers remain instructional content, not participant data."),
     ("RQ-006", "P2", "Coverage", "The 103 concept clusters are an architectural map, not proof that all topics are covered at the right depth.",
      "Review core, optional, and specialist coverage with mathematics educators; identify missing clusters and alternative entry routes.",
      "Open", "Coverage matrix with explicit inclusion decisions and rationale."),
@@ -623,8 +660,8 @@ items = [
      "Create a notation guide and figure QA checklist for labels, scales, alt text, print legibility, and alternatives.",
      "Open", "Notation and accessibility checks applied to both pilot chapters."),
     ("RQ-009", "P2", "Stages vs volumes", "The workbook correctly says stages are dependency bands, not final book boundaries.",
-     "Keep volume count and boundaries provisional until dependency review and pilot-reader navigation are complete.",
-     "Open", "Boundaries follow reviewed prerequisite clusters and tested learner navigation."),
+     "Keep volume count and boundaries provisional until dependency review and internal prototype QA are complete.",
+     "Open", "Boundaries follow reviewed prerequisite clusters and documented reader entry/repair routes."),
     ("RQ-010", "P2", "Claim/source verification", "QA reminders exist, but chapter work needs a practical claim/source ledger.",
      "Track significant claims, assumptions, derivations/sources, independent checks, status, limitations, and reviewer.",
      "Open", "High-severity claims are traceable and independently checked before release."),
@@ -671,7 +708,7 @@ if root_readme.exists():
     )
     content = content.replace(
         "- **Open curriculum proposal:** [Separate elementary complex numbers from complex analysis](curriculum/master-map/DECISION_PROPOSAL_CA001.md); no stage or dependency changes have been applied yet.",
-        "- **Open curriculum decision:** [D-11 — complex-number scope split](curriculum/master-map/DECISION_PROPOSAL_CA001.md) has been implemented provisionally in v0.3; educator review and learner testing remain pending."
+        "- **Open curriculum decision:** [D-11 — complex-number scope split](curriculum/master-map/DECISION_PROPOSAL_CA001.md) has been implemented provisionally in v0.3; educator review and specialist review remains pending."
     )
     root_readme.write_text(content, encoding="utf-8")
 
@@ -684,15 +721,15 @@ if root_readme.exists():
     "- Coordinated updates to the Concept Inventory, prerequisite graph, Stage Map, Visual Catalogue, and D-11 open-decision record.\n"
     f"- {len(preliminary_reviews)} AI-assisted preliminary edge classifications across review batches 1–3; educator confirmation is pending and {edge_count - len(preliminary_reviews)} edges remain unreviewed.\n"
     "- Graph validation compares the Concept Inventory against core prerequisite edges only; helpful/contextual links are explicitly separate and are not treated as hard prerequisites.\n"
-    "- Proposed validation checks are test plans, not reported learning results.\n\n"
+    "- Proposed reader-facing diagnostics and transfer tasks are instructional content, not external learner tests or reported learning results.\n\n"
     "## Dependency review documents\n\n"
     "- [Batch 1: Foundations into algebra and early functions](DEPENDENCY_REVIEW_BATCH_01.md) ([structured register](reviews/dependency-review-batch-01.json)).\n"
     "- [Batch 2: Polynomials, radicals, exponentials, and sequences](DEPENDENCY_REVIEW_BATCH_02.md) ([structured register](reviews/dependency-review-batch-02.json)).\n"
     "- [Batch 3: Complex-number scope split](reviews/complex-number-split-review-v03.json).\n\n"
     "## Open design record\n\n"
-    "- [D-11: Complex-number scope split](DECISION_PROPOSAL_CA001.md). The split is implemented provisionally in v0.3; educator confirmation and learner testing remain pending.\n\n"
+    "- [D-11: Complex-number scope split](DECISION_PROPOSAL_CA001.md). The split is implemented provisionally in v0.3; educator confirmation and specialist review remains pending.\n\n"
     "## Important interpretation rule\n\n"
-    "A structurally consistent graph does not prove that every proposed prerequisite is pedagogically necessary. The 47 current classifications are AI-assisted preliminary judgments, not expert-approved decisions or empirical results. Keep mapped outcomes, entry diagnostics, bridge pathways, and learner evidence visible when refining the course order.\n\n"
+    "A structurally consistent graph does not prove that every proposed prerequisite is pedagogically necessary. The current classifications are AI-assisted preliminary judgments, not specialist-approved decisions or empirical results. Keep mapped outcomes, reader entry diagnostics, bridge pathways, and internal review records visible when refining the course order.\n\n"
     "When revising this workbook, preserve prior versioned baselines and record material changes in decisions/decision-log.md.\n",
     encoding="utf-8",
 )
@@ -708,14 +745,20 @@ report = f"""# Master Curriculum Map v0.3 — Structural Audit Report
 
 | Check | Result | Interpretation |
 |---|---:|---|
+| Duplicate concept IDs | {len(duplicate_concept_ids)} | Must be zero; IDs are stable cross-map keys. |
+| Invalid concept ID formats | {len(invalid_concept_ids)} | Must be zero; expected a prefix and three-digit identifier. |
+| Duplicate dependency edge IDs | {len(duplicate_edge_ids)} | Must be zero; edge IDs identify review records. |
+| Invalid dependency edge ID formats | {len(invalid_edge_ids)} | Must be zero; expected EDGE-### identifiers. |
+| Incomplete dependency rows | {len(incomplete_edges)} | Must be zero; every edge needs an ID, source, target and type. |
+| Duplicate prerequisite IDs within concept rows | {len(duplicate_inventory_prereqs)} | Must be zero; duplicate cell entries must not be hidden by set comparison. |
 | Concept clusters | {concept_count} | Matches the declared workbook count. |
 | Directed prerequisite edges | {edge_count} | Matches the declared workbook count. |
 | Invalid edge endpoints | {len(bad_endpoints)} | Every dependency endpoint resolves to a concept ID. |
 | Duplicate directed edges | {len(duplicates)} | None detected. |
-| Directed cycles | {"Detected" if cycle else "None detected"} | Graph structure only; no cycle is not proof of pedagogical validity. |
+| Directed cycles in core prerequisites | {"Detected" if cycle else "None detected"} | Only core prerequisite edges determine cycle validity; helpful/contextual links are not prerequisites. |
 | Inventory/edge-list mismatch pairs after field validation | {len(pair_mismatches)} | The Concept Inventory prerequisite fields reconcile with the Dependencies edge list. |
 | Invalid concept references in science links | {len(bad_science_refs)} | All science-link references resolve to current concept IDs. |
-| Open design decisions | {decision_count} | D-11 has a provisional v0.3 implementation; educator review and learner validation remain pending. |
+| Open design decisions | {decision_count} | D-11 has a provisional v0.3 implementation; educator review and specialist review remains pending. |
 | Edges labelled Core / presumed prerequisite | {all_core_proposed} | These are provisional proposals, not validated necessities. |
 | Template-style edge rationales | {template_count} | Each needs a specific dependency mechanism and validation check. |
 
@@ -724,19 +767,19 @@ report = f"""# Master Curriculum Map v0.3 — Structural Audit Report
 1. Preserved the v0.2 workbook unchanged and created v0.3 as a versioned successor.
 2. Split CA-001 into Stage 1 algebraic complex numbers; added CA-003 for Stage 2 complex-plane/polar representation; retained CA-002 complex analysis in Stage 6.
 3. Updated CA-001/CA-002 prerequisite IDs, reclassified affected edges, added EDGE-269 through EDGE-273, and synchronized the Stage Map and Visual Catalogue.
-4. Updated D-11 to record the provisional implementation while leaving educator review and learner testing open.
+4. Updated D-11 to record the provisional implementation while leaving educator review and specialist review open.
 5. Rebuilt the Dependency Review ledger from the structured registers and reran ID, endpoint, duplicate, cycle, and core-prerequisite reconciliation checks. The current batches contain {len(preliminary_reviews)} AI-assisted preliminary classifications; {edge_count - len(preliminary_reviews)} edges remain unreviewed.
 
 ## Complex-number scope split (v0.3 provisional implementation)
 
-CA-001 now covers algebraic complex-number meaning and operations in Stage 1. CA-003 covers complex-plane representation, modulus/argument and polar form in Stage 2. CA-002 remains complex functions and complex differentiation in Stage 6. This split is supported as a plausible design by OpenStax’s [elementary complex numbers section](https://openstax.org/books/precalculus/pages/3-1-complex-numbers), its separate [polar-form section](https://openstax.org/books/algebra-and-trigonometry-2e/pages/10-5-polar-form-of-complex-numbers), and MIT OCW’s [Complex Variables with Applications syllabus](https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/syllabus/). These sources inform the design; they do not prove a unique best order or replace educator review. The patch remains provisional, and diagnostics/pilot-reader checks have not yet been conducted.
+CA-001 now covers algebraic complex-number meaning and operations in Stage 1. CA-003 covers complex-plane representation, modulus/argument and polar form in Stage 2. CA-002 remains complex functions and complex differentiation in Stage 6. This split is supported as a plausible design by OpenStax’s [elementary complex numbers section](https://openstax.org/books/precalculus/pages/3-1-complex-numbers), its separate [polar-form section](https://openstax.org/books/algebra-and-trigonometry-2e/pages/10-5-polar-form-of-complex-numbers), and MIT OCW’s [Complex Variables with Applications syllabus](https://ocw.mit.edu/courses/18-04-complex-variables-with-applications-spring-2018/pages/syllabus/). These sources inform the design; they do not prove a unique best order or replace educator review. The patch remains provisional, and outcome-level prerequisite and repair-route review remains open.
 
 ## Preliminary dependency-review batches
 
 **Scope:** foundational/algebra review batches plus the complex-number scope split.  
 **Preliminary desk-reviewed:** {len(preliminary_reviews)} of {edge_count}.  
 **Still unreviewed:** {edge_count - len(preliminary_reviews)}.  
-**Review status:** AI-assisted curriculum-design judgement; educator confirmation and learner evidence are pending. This is not an expert sign-off. Proposed validation checks are future checks, not completed experiments.
+**Review status:** AI-assisted curriculum-design judgement; educator confirmation is pending; no external learner evidence is collected. This is not an expert sign-off. Proposed validation checks are future checks, not completed experiments.
 
 | Classification | Count |
 |---|---:|
@@ -754,7 +797,7 @@ The review distinguishes a prerequisite for one sub-outcome (such as graphing a 
 
 - It does not establish that an edge is required rather than helpful, contextual, or a repair path.
 - It does not establish that every concept is covered at appropriate depth or in an ideal order.
-- It does not establish that the teaching method improves learning; that requires reader testing.
+- It does not establish that the teaching method improves learning; is not measured by this structural audit.
 - It does not replace mathematical review, science-source checking, accessibility review, or qualified educator feedback.
 
 ## Next steps
@@ -762,7 +805,7 @@ The review distinguishes a prerequisite for one sub-outcome (such as graphing a 
 1. Obtain mathematics-educator review of the provisional complex-number split and its core/helpful/contextual links.
 2. Validate the highest-leverage core prerequisites through diagnostics and the first reader pilots.
 3. Continue focused review of the remaining 226 unreviewed edges.
-4. Use reader evidence and qualified review before freezing volumes or making efficacy claims.
+4. Complete internal mathematical, instructional, source and specialist review before freezing volumes or making efficacy claims.
 """
 REPORT.write_text(report, encoding="utf-8")
 wb.save(OUTPUT)
