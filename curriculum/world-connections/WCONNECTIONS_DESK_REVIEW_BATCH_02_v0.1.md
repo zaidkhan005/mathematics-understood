@@ -93,9 +93,9 @@ NOAA states that harmonic constants are derived from tidal observations at a par
 The record's current formula is potentially ambiguous because the symbol `A` is commonly used for activity, while `N` denotes the number of undecayed nuclei. Both decrease exponentially for a single nuclide with constant decay constant, but they are different quantities:
 
 ```text
-N`t` = N₀ e^(−λt)
+N(t) = N₀ e^(−λt)
 T₁/₂ = ln(2)/λ
-Activity: 𝒜`t` = −dN/dt = λN`t` = 𝒜₀ e^(−λt)
+Activity: 𝒜(t) = −dN/dt = λN(t) = 𝒜₀ e^(−λt)
 ```
 
 Use a distinct symbol such as `𝒜` for activity so it is not confused with an arbitrary amplitude or the symbol `A` in other chapters. The decay constant `λ` has units of inverse time; therefore `λt` is dimensionless. Activity is measured in becquerels (Bq), where 1 Bq means one decay per second. The number `N` is a count of nuclei, not an activity measurement.
@@ -103,7 +103,7 @@ Use a distinct symbol such as `𝒜` for activity so it is not confused with an 
 **Mathematical and conceptual check:** Setting (N(T_{1/2})=N_0/2) gives `e^(−λT_1/2) = 1/2`, hence `T_1/2 = ln(2)/λ`. Activity is proportional to `N` only when the decay constant is fixed for the nuclide being modelled.
 
 **Required before approval:**
-- Revise the mathematical description to show both `N`t`` and activity `𝒜`t``, and define every symbol and unit.
+- Revise the mathematical description to show both `N(t)` and activity `𝒜(t)`, and define every symbol and unit.
 - Explain that a half-life is the statistical timescale for a large population of identical unstable nuclei; an individual nucleus does not decay on a predictable schedule.
 - Explain that actual decay events are random. A smooth exponential curve describes the expected ensemble behaviour; measured counts fluctuate, especially for small samples or short counting intervals.
 - Keep the model to one specified nuclide unless a mixture or decay chain is explicitly introduced. Mixtures with different decay constants generally require a sum of exponentials; daughter products may require additional equations.
