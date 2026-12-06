@@ -29,3 +29,8 @@ When revising the workbook, preserve prior versioned baselines and record change
 ## Proposed internal review protocol
 
 - [Complex-number pathway validation protocol v0.1](VALIDATION_PROTOCOL_COMPLEX_NUMBER_SPLIT_v0.1.md): proposed diagnostic/transfer items, edge-by-edge reasoning and review rules. It is a proposed content/desk-review protocol, not a report of learner testing or learner results. Reconcile it with Project Bible v1.6 before use.
+
+
+## Additional source-level audit
+
+- [Builder source-level validation audit v0.1](STRUCTURAL_VALIDATOR_CODE_REVIEW_v0.1.md) records validation-logic gaps found in the v0.3 generator and hardening changes prepared in the current branch. It is **not** a new cell-by-cell workbook audit. Actual workbook extraction, worksheet checks, a full four-map review and the outcome-level crosswalk remain outstanding.
