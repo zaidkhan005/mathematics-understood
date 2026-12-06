@@ -40,7 +40,7 @@ An important distinction is that the wave pattern's propagation speed is not gen
 
 **Required before approval:**
 - State what the plotted displacement represents and label the axes, units, amplitude, wavelength and direction of propagation.
-- Distinguish period (T) from frequency (f), and define `f = 1/T` before using `v = fλ`.
+- Distinguish period `T` from frequency `f`, and define `f = 1/T` before using `v = fλ`.
 - Call this `v_phase` or otherwise identify it as the speed of a sinusoidal phase pattern when precision is needed.
 - Do not imply that all frequency components in every medium travel at the same speed. In a dispersive medium, phase speed can depend on frequency; a group or pulse speed is a different idea.
 - Do not suggest that the medium as a whole travels from source to receiver with the wave. Explain the local oscillation of the medium and the propagation of the disturbance.
@@ -61,10 +61,10 @@ An important distinction is that the wave pattern's propagation speed is not gen
 A simplified teaching representation is:
 
 ```text
-h(t) = h₀ + Σⱼ Aⱼ cos(ωⱼ t + φⱼ)
+h`t` = h₀ + Σⱼ Aⱼ cos(ωⱼ t + φⱼ)
 ```
 
-Here (h_0) is a reference level, (A_j) is a constituent amplitude, (omega_j) is an angular frequency and (phi_j) is a phase offset. This is a deliberately simplified sum, not a replacement for NOAA's full prediction formula and time-dependent corrections.
+Here `h₀` is a reference level, `Aⱼ` is a constituent amplitude, `ωⱼ` is an angular frequency and `φⱼ` is a phase offset. This is a deliberately simplified sum, not a replacement for NOAA's full prediction formula and time-dependent corrections.
 
 NOAA states that harmonic constants are derived from tidal observations at a particular location. Its guidance says at least 30 days of observations are used to capture most lunar and solar cycles, while a year is necessary to observe all 37 constituents directly. This supports treating amplitudes and phases as station-specific rather than universal.
 
@@ -90,20 +90,20 @@ NOAA states that harmonic constants are derived from tidal observations at a par
 
 **Desk-review finding:** OpenStax *University Physics Volume 3* §10.3 supports the exponential law for the number of undecayed nuclei and derives the half-life relation. It also defines activity as the magnitude of the decay rate. A second OpenStax source, *Physics* §22.3, explains the statistical character of individual nuclear decays and the half-life interpretation.
 
-The record's current formula is potentially ambiguous because the symbol (A) is commonly used for activity, while (N) denotes the number of undecayed nuclei. Both decrease exponentially for a single nuclide with constant decay constant, but they are different quantities:
+The record's current formula is potentially ambiguous because the symbol `A` is commonly used for activity, while `N` denotes the number of undecayed nuclei. Both decrease exponentially for a single nuclide with constant decay constant, but they are different quantities:
 
 ```text
-N(t) = N₀ e^(−λt)
+N`t` = N₀ e^(−λt)
 T₁/₂ = ln(2)/λ
-Activity: 𝒜(t) = −dN/dt = λN(t) = 𝒜₀ e^(−λt)
+Activity: 𝒜`t` = −dN/dt = λN`t` = 𝒜₀ e^(−λt)
 ```
 
-Use a distinct symbol such as `𝒜` for activity so it is not confused with an arbitrary amplitude or the symbol (A) in other chapters. The decay constant `λ` has units of inverse time; therefore `λt` is dimensionless. Activity is measured in becquerels (Bq), where 1 Bq means one decay per second. The number (N) is a count of nuclei, not an activity measurement.
+Use a distinct symbol such as `𝒜` for activity so it is not confused with an arbitrary amplitude or the symbol `A` in other chapters. The decay constant `λ` has units of inverse time; therefore `λt` is dimensionless. Activity is measured in becquerels (Bq), where 1 Bq means one decay per second. The number `N` is a count of nuclei, not an activity measurement.
 
-**Mathematical and conceptual check:** Setting (N(T_{1/2})=N_0/2) gives `e^(−λT_1/2) = 1/2`, hence `T_1/2 = ln(2)/λ`. Activity is proportional to (N) only when the decay constant is fixed for the nuclide being modelled.
+**Mathematical and conceptual check:** Setting (N(T_{1/2})=N_0/2) gives `e^(−λT_1/2) = 1/2`, hence `T_1/2 = ln(2)/λ`. Activity is proportional to `N` only when the decay constant is fixed for the nuclide being modelled.
 
 **Required before approval:**
-- Revise the mathematical description to show both (N(t)) and activity (𝓜(t)), and define every symbol and unit.
+- Revise the mathematical description to show both `N`t`` and activity `𝒜`t``, and define every symbol and unit.
 - Explain that a half-life is the statistical timescale for a large population of identical unstable nuclei; an individual nucleus does not decay on a predictable schedule.
 - Explain that actual decay events are random. A smooth exponential curve describes the expected ensemble behaviour; measured counts fluctuate, especially for small samples or short counting intervals.
 - Keep the model to one specified nuclide unless a mixture or decay chain is explicitly introduced. Mixtures with different decay constants generally require a sum of exponentials; daughter products may require additional equations.
@@ -127,12 +127,12 @@ Two common forms should be distinguished:
 
 ```text
 Discrete equal-period model:  Pₙ = P₀(1 + g)ⁿ
-Continuous model:            P(t) = P₀ e^(rt)
+Continuous model:            P`t` = P₀ e^`rt`
 ```
 
-In the first form, (g) is the proportional change per period and (n) counts periods. In the second, (r) is a continuous net proportional growth rate per unit time and (t) is elapsed time. The parameters have different interpretations and should not be interchanged without deriving the relationship between them.
+In the first form, `g` is the proportional change per period and `n` counts periods. In the second, `r` is a continuous net proportional growth rate per unit time and `t` is elapsed time. The parameters have different interpretations and should not be interchanged without deriving the relationship between them.
 
-**Mathematical and modelling check:** For the continuous model, (rt) must be dimensionless, so (r) has units of inverse time. The model assumes a constant net proportional growth rate over the interval being modelled. A constant annual percentage change leads to a discrete multiplicative model; a constant continuous rate leads to the exponential form. A population count is a whole-number quantity even though the model curve is continuous, so approximate predicted counts should be rounded and explained.
+**Mathematical and modelling check:** For the continuous model, `rt` must be dimensionless, so `r` has units of inverse time. The model assumes a constant net proportional growth rate over the interval being modelled. A constant annual percentage change leads to a discrete multiplicative model; a constant continuous rate leads to the exponential form. A population count is a whole-number quantity even though the model curve is continuous, so approximate predicted counts should be rounded and explained.
 
 **Required before approval:**
 - State whether the lesson uses the discrete model or the continuous model, and define the time unit and rate convention.
