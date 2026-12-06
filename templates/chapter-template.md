@@ -1,74 +1,187 @@
 # [Chapter ID] — [Chapter title]
 
-**Status:** `outline | drafting | mathematical review | pedagogy review | learner pilot | approved`
+**Status:** brief | outline | drafting | mathematical review | self-study review | learner pilot | approved  
 **Version:** 0.1  
-**Prerequisites:**  
+**Volume / stage:**  
+**Intended learner / entry point:**  
 **Estimated study time:**  
+**Prerequisites:**  
+**Repair routes:**  
+**Related chapters:**  
+**Instructional route:** explicit/worked example | problem-solving then instruction | investigation/proof | modelling | mixed  
+**Reason for route selection:**  
 
-## Learning outcomes
-Use observable verbs: explain, represent, construct, derive, justify, prove, sketch, diagnose, transfer.
+---
 
-## 1. Problem first (when appropriate)
-Present a genuine, accessible problem before explaining the new method. State what the reader should try, the time/effort expected, and what to do if stuck. Avoid giving away the key idea prematurely. For lessons that require prerequisites or a worked example first, state the rationale.
+## 1. Chapter brief
 
-> **Try before reading on:** [Specific task. Ask the reader to record their attempt, drawing, conjecture, or uncertainty.]
+### Purpose
+[What is this chapter for? Why does this topic belong here?]
 
-## 2. First attempt and reflection
-Invite a rough strategy, prediction, example, sketch, or partial solution. Make room for uncertainty. Do not equate failure to solve immediately with failure to learn.
+### Observable learning outcomes
+Use verbs such as explain, calculate, interpret, represent, construct, derive, justify, prove, model, diagnose, transfer and formulate.
 
-## 3. Intuition and motivating idea
-Explain why the problem is interesting or difficult and develop a useful mental model. State where the analogy or intuition stops working.
+### Scope and boundaries
+[What is included? What is intentionally excluded or reserved for later?]
 
-## 4. Visual and representation bridge
-Connect verbal, numerical, tabular, graphical, geometric, and symbolic forms where appropriate. Check each visual mathematically. Embed at least one reader-action prompt at the point where a visualization matters.
+### Prerequisite map
+[List only genuine prerequisites for the stated outcomes. Distinguish core, helpful, contextual and co-requisite knowledge.]
 
-**Embedded visual prompt:** [Predict / sketch / complete / reconstruct / transform / describe.]  
-**Alternative access route:** [Textual, tabular, tactile, symbolic, or other suitable representation.]
+## 2. Entry diagnostic and repair
 
-## 5. Precise definitions and notation
-List definitions, symbols, domains, units, assumptions, and conventions.
+[Give short diagnostic items that check the actual prerequisites.]
 
-## 6. Formal result, method, or model
-State the rule, theorem, procedure, or model precisely. Distinguish definitions, hypotheses, conjectures, exact results, empirical laws, and approximations.
+**Diagnostic answer key:**  
+[Explain answers and what each result means.]
 
-## 7. Construction and justification
-Explain why each important operation or step is appropriate. Where suitable, have the reader construct an equation/model, formulate a conjecture, prove a claim, or produce a counterexample.
+**Repair routes:**  
+[Link each material gap to the exact explanation and targeted exercises. State what evidence indicates readiness to return.]
 
-## 8. Worked examples
-Progress from accessible to subtle. Make strategic decisions, checks, and common branches explicit.
+## 3. First encounter and orientation
 
-## 9. Compare, consolidate, and repair misconceptions
-Return to the opening attempt. Compare strategies; explain what worked, what failed, and why. Include a plausible incorrect method and diagnose it where useful.
+Choose the appropriate opening for this topic:
+- meaningful problem or question;
+- prediction or conjecture;
+- concrete/numerical example;
+- intuitive explanation;
+- direct definition or orientation;
+- fully worked example.
 
-## 10. Practice ladder
-- Recognition and interpretation
-- Guided completion
-- Independent construction / derivation / proof
-- Mixed practice where the method is not named
-- Transfer to a changed context or assumption
-- Cumulative retrieval
+**Why this opening is appropriate:**  
+[Explain briefly. Do not force a problem-first opening where it is not useful.]
 
-## 11. Boundaries and connections
-Include counterexamples, edge cases, limiting cases, assumptions, alternative representations, and links to prior/future concepts.
+## 4. Main instruction
 
-## 12. Summary and retrieval
-Provide questions that can be answered without looking at the page, plus spaced/cumulative revisit suggestions.
+[Teach the topic in coherent steps. Define all necessary terms and explain important transitions.]
 
-## 13. Hints and solutions
-Use staged hints; avoid placing the key insight too early. Solutions should explain reasoning, not only give answers.
+### Representations
+[Use verbal, numerical, graphical, geometric, tabular, symbolic or computational representations where useful.]
 
-## 14. Verification record
-Link the claim ledger entries, source register entries, code/test results, proof review, and visual checks relevant to this chapter.
+**Learner action:** [Predict / sketch / annotate / complete / construct / translate / reconstruct.]  
+**Accessible alternative:** [Textual, structured, tactile, symbolic or other appropriate route.]
+
+### Definitions, notation and assumptions
+[List precise definitions, symbols, domains, units, conventions and conditions.]
+
+### Formal results and methods
+[State the theorem, identity, procedure, model or result precisely. Explain the hypotheses.]
+
+### Derivation, justification or proof
+[Show why important steps are valid. Separate intuition from proof and exact results from approximations.]
+
+## 5. Worked examples
+
+For each major new procedure, include a complete correct worked example where appropriate.
+
+**Example sequence:**  
+1. [Fully worked introductory example.]  
+2. [Changed or more subtle example.]  
+3. [Partially completed example.]  
+4. [Alternative method or boundary case, where useful.]
+
+Explain the goal of important steps, the property used, why a transformation is valid and how the answer can be checked.
+
+## 6. Misconceptions and error diagnosis
+
+| Common error | Why it happens | How to detect it | Repair route |
+|---|---|---|---|
+| [Error] | [Cause] | [Diagnostic clue] | [Explanation and retry] |
+
+Return to the opening problem when appropriate and compare the initial approach with the formal mathematics.
+
+## 7. Supported practice
+
+[Completion items, short guided tasks or scaffolded applications. Do not over-scaffold every learner.]
+
+## 8. Independent practice
+
+Select from:
+- interpretation and recognition;
+- accurate execution;
+- changed examples;
+- mixed method-selection questions;
+- construction or modelling;
+- explanation, derivation or proof;
+- unfamiliar transfer;
+- problem posing, conjecture or extension.
+
+Each task must map to one or more learning outcomes.
+
+## 9. Hints, answers and full solutions
+
+Provide optional graduated hints:
+- H1 — orientation;
+- H2 — strategy;
+- H3 — key step;
+- H4 — structured solution;
+- full solution.
+
+**Answer key:**  
+[All answers, clearly numbered.]
+
+**Worked solutions:**  
+[Complete reasoning sufficient for an independent learner to understand and correct mistakes.]
+
+For open-ended tasks, give criteria, examples or a rubric rather than implying only one response is valid.
+
+## 10. Mastery check and progression
+
+| Outcome | Evidence required | Result status |
+|---|---|---|
+| [Outcome] | [Observable task or performance criterion] | Not yet / partial / supported / independent / later retained |
+
+**Ready to continue when:**  
+[State the essential outcomes required for the next topic. Do not use arbitrary universal percentages.]
+
+**If not ready:**  
+[Give targeted repair links and a changed retry task.]
+
+## 11. Cumulative review and connections
+
+[Specify which earlier ideas should be retrieved, what later topics depend on this topic and when the learner should revisit it. Do not prescribe the same schedule for every topic.]
+
+## 12. Further investigation and extension
+
+[Optional deeper problems, alternative proofs, generalisations, open questions or applications. Label optional work clearly.]
+
+## 13. Verification and source record
+
+- Claim ledger entries:
+- Source register entries:
+- Hand derivations:
+- Symbolic / numerical / code checks:
+- Proof review:
+- Visual inspection:
+- Licensing and attribution:
+- Open issues:
+
+## 14. Independent learner testing
+
+- Test protocol version:
+- Intended learner profile:
+- Participants / non-identifying codes:
+- Independent-use observations:
+- Transfer evidence:
+- Delayed evidence, if collected:
+- Defects and revisions:
+- Retest status:
 
 ## 15. Release checklist
-- [ ] Prerequisites and outcomes are explicit.
-- [ ] Opening problem and first attempt are well-scoped, or the exception is justified.
-- [ ] Mathematical statements and solutions have been checked.
-- [ ] Equation/model construction is practised where relevant.
-- [ ] Proof/reasoning is developed at the appropriate level.
+
+- [ ] Intended learner, scope and outcomes are explicit.
+- [ ] Prerequisites are genuine and repair routes work.
+- [ ] Instructional route is appropriate and its selection is justified.
+- [ ] The learner can navigate and understand instructions without a teacher.
+- [ ] Definitions, notation, assumptions and formal results are correct.
+- [ ] Important derivations and proof steps are justified.
+- [ ] Worked examples are correct and sufficiently explicit.
+- [ ] Practice covers the intended outcomes.
+- [ ] Hints and complete solutions are usable.
+- [ ] Common errors have feedback and repair routes.
+- [ ] Mastery criteria and next steps are transparent.
+- [ ] Cumulative review and connections are planned.
 - [ ] Visuals are accurate and accessible.
-- [ ] Embedded prompts develop independent visualization or representation-building.
-- [ ] Transfer problems change more than superficial numbers.
-- [ ] Sources and reuse rights are recorded.
-- [ ] High-severity defects are resolved.
-- [ ] Self-study usability has been reviewed.
+- [ ] Sources, rights and claims are documented.
+- [ ] Mathematical and pedagogical reviews are complete.
+- [ ] Independent learner testing is recorded.
+- [ ] No unresolved critical or major defects remain.
