@@ -6,21 +6,24 @@
 
 ## Governing project direction
 
-- **Proposed governing document:** [Project Bible v1.5](governance/project-bible/current/Mathematics_Understood_Project_Bible_v1.5.md). It makes independent self-study and world-connected mathematics the two governing design principles.
+- **Project Bible:** [Version 1.5](governance/project-bible/current/Mathematics_Understood_Project_Bible_v1.5.md) — independent self-study and world-connected mathematics.
 - **Operational architecture:** [Independent Learning Architecture v1.1](governance/self-study/INDEPENDENT_LEARNING_ARCHITECTURE_v1.1.md).
 - **World-connection standard:** [Mathematics in the World Framework v1.0](governance/self-study/MATHEMATICS_IN_THE_WORLD_FRAMEWORK_v1.0.md).
-- **World-connection register:** [Curriculum connection map](curriculum/world-connections/README.md).
+- **World-connection register:** [17 sourced candidate connections](curriculum/world-connections/connection-register.csv).
+- **Four-map audit:** [Initial reconciliation audit v0.1](curriculum/master-map/FOUR_MAP_RECONCILIATION_AUDIT_v0.1.md).
+- **Pilot briefs:** [Three contrasting pilot designs](curriculum/pilots/README.md).
 - **Independent learner testing:** [Protocol v1.1](verification/learner-testing/INDEPENDENT_LEARNER_TESTING_PROTOCOL_v1.1.md).
-- **Previous designs:** [Project Bible v1.4](governance/project-bible/current/Mathematics_Understood_Project_Bible_v1.4.md) and [v1.3](governance/project-bible/current/Mathematics_Understood_Project_Bible_v1.3.md) are preserved unchanged as historical baselines.
-- **Reset decision:** [2026-12-06 project reset](decisions/2026-12-06_self-study-first-reset.md).
+- **Historical baselines:** Project Bible [v1.4](governance/project-bible/current/Mathematics_Understood_Project_Bible_v1.4.md) and [v1.3](governance/project-bible/current/Mathematics_Understood_Project_Bible_v1.3.md) remain preserved unchanged.
+- **Project reset:** [2026-12-06 self-study-first reset](decisions/2026-12-06_self-study-first-reset.md).
+- **World-connection decision:** [2026-12-06 world-connected mathematics](decisions/2026-12-06_world-connected-mathematics.md).
 
 ## Current project phase
 
-The project is restarting its governing design around independent learning. Full-volume manuscript production is paused while the self-study architecture, curriculum audit and pilot process are established.
+The project is establishing its four-map curriculum architecture and testing the independent-learning design before full-volume production. This update adds an initial four-map desk audit, a register of 17 sourced world-connection candidates and three contrasting pilot briefs. These are planning and review materials—not approved chapters or completed learner pilots.
 
-The [Master Curriculum Map v0.3 workbook](curriculum/master-map/Mathematics_Understood_Master_Curriculum_Map_v0.3.xlsx) remains a working input, not an approved final table of contents. Its structural audit found 104 concept clusters and 273 prerequisite edges. At the last recorded audit, 47 edges had AI-assisted preliminary classifications and 226 remained unreviewed. These classifications are not independent educator approval or learner validation.
+The [Master Curriculum Map v0.3 workbook](curriculum/master-map/Mathematics_Understood_Master_Curriculum_Map_v0.3.xlsx) remains a working input, not an approved final table of contents. Its existing structural audit reports 104 concept clusters and 273 prerequisite edges. At that audit, 47 edges had AI-assisted preliminary classifications and 226 remained unreviewed. The classifications are not independent educator approval or learner validation.
 
-The manuscript folders are planning placeholders. No chapter should be treated as approved or publication-ready unless it has passed the defined review gates.
+The four-map audit in this repository is an initial desk-level reconciliation of the recorded reports and architecture. It does not claim a new cell-by-cell audit of the workbook. The manuscript folders remain planning areas; no chapter is currently approved or publication-ready.
 
 ## Non-negotiable commitments
 
@@ -41,8 +44,9 @@ The manuscript folders are planning placeholders. No chapter should be treated a
 
 - **governance/project-bible/** — governing charter and historical versions.
 - **governance/self-study/** — independent learning architecture and world-connection standards.
-- **curriculum/master-map/** — concept and prerequisite planning.
-- **curriculum/world-connections/** — links from mathematical concepts to scientific, technological, historical and other authentic contexts.
+- **curriculum/master-map/** — concept, learning dependency and four-map audit work.
+- **curriculum/world-connections/** — sourced candidate connections from mathematics to authentic contexts.
+- **curriculum/pilots/** — three initial pilot lesson briefs.
 - **manuscripts/** — future book and chapter drafts; currently reset to planning status.
 - **assets/visuals/** — editable visual sources and publication-ready exports.
 - **verification/** — claim ledger, sources, mathematical checks, reviews and learner tests.
@@ -51,13 +55,13 @@ The manuscript folders are planning placeholders. No chapter should be treated a
 
 ## How to resume work
 
-1. Review Project Bible v1.4 and the Independent Learning Architecture.
-2. Audit the curriculum map and separate knowledge links from genuine learning prerequisites.
-3. Build the world-connection register with sourced, reviewed context links.
-4. Finalise pilot briefs in foundational mathematics, discovery/proof and mathematical application.
-5. Use the new chapter template for pilot lessons only.
-6. Run independent learner tests, including contextual interpretation and transfer where relevant, and revise the system before scaling production.
-7. Record material decisions and retain historical versions.
+1. Review Project Bible v1.5, Independent Learning Architecture v1.1 and the World Framework.
+2. Reopen and audit every relevant row and field in the complete curriculum workbook; reconcile the knowledge, learning, mastery and world-connection maps.
+3. Confirm genuine prerequisites and review the 47 preliminary classifications; continue review of the 226 remaining edges.
+4. Review the 17 world-connection candidates separately for mathematical accuracy, domain claims, assumptions, sources and appropriate transfer.
+5. Finalise the three pilot briefs against the exact concept/outcome IDs and turn them into complete self-study lessons.
+6. Run independent learner tests under protocol v1.1, record contextual interpretation and transfer where relevant, and revise the design.
+7. Scale manuscript production only after the pilot evidence and review gates justify it. Record material decisions and preserve historical versions.
 
 ## Working rule
 
