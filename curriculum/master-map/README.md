@@ -1,14 +1,14 @@
 # Master Curriculum Map v0.3
 
-The current planning workbook is [Mathematics_Understood_Master_Curriculum_Map_v0.3.xlsx](Mathematics_Understood_Master_Curriculum_Map_v0.3.xlsx). The v0.2 [baseline](Mathematics_Understood_Master_Curriculum_Map_v0.2.xlsx) and v0.1 historical baseline are preserved unchanged.
+The current planning workbook is [Mathematics_Understood_Master_Curriculum_Map_v0.3.xlsx](Mathematics_Understood_Master_Curriculum_Map_v0.3.xlsx). The v0.2 baseline and v0.1 historical baseline are preserved unchanged.
 
 ## What v0.3 adds
 
-- A provisional scope split: CA-001 algebraic complex numbers in Stage 1, CA-003 complex-plane/polar representation in Stage 2, and CA-002 complex analysis in Stage 6.
-- Coordinated updates to the Concept Inventory, prerequisite graph, Stage Map, Visual Catalogue, and D-11 open-decision record.
-- 47 AI-assisted preliminary edge classifications across review batches 1–3; educator confirmation is pending and 226 edges remain unreviewed.
-- Graph validation compares the Concept Inventory against core prerequisite edges only; helpful/contextual links are explicitly separate and are not treated as hard prerequisites.
-- Proposed validation checks are test plans, not reported learning results.
+- Provisional scope split: CA-001 algebraic complex numbers in Stage 1, CA-003 complex-plane/polar representation in Stage 2, and CA-002 complex analysis in Stage 6.
+- Coordinated updates to the Concept Inventory, prerequisite graph, Stage Map, Visual Catalogue and D-11 open-decision record.
+- 47 AI-assisted preliminary edge classifications across review batches 1–3; specialist mathematics review is pending and 226 edges remain unreviewed.
+- Graph validation compares the Concept Inventory against core prerequisite edges only; helpful/contextual links are explicitly separate and are not hard prerequisites.
+- Diagnostic, transfer and other assessment items are curriculum content for future readers. Their existence or proposed use does not constitute external learner testing or measured validation.
 
 ## Dependency review documents
 
@@ -18,15 +18,14 @@ The current planning workbook is [Mathematics_Understood_Master_Curriculum_Map_v
 
 ## Open design record
 
-- [D-11: Complex-number scope split](DECISION_PROPOSAL_CA001.md). The split is implemented provisionally in v0.3; educator confirmation and learner testing remain pending.
+- [D-11: Complex-number scope split](DECISION_PROPOSAL_CA001.md). The split is implemented provisionally in v0.3; specialist mathematical review and decision remain pending.
 
 ## Important interpretation rule
 
-A structurally consistent graph does not prove that every proposed prerequisite is pedagogically necessary. The 47 current classifications are AI-assisted preliminary judgments, not expert-approved decisions or empirical results. Keep mapped outcomes, entry diagnostics, bridge pathways, and learner evidence visible when refining the course order.
+A structurally consistent graph does not prove that every proposed prerequisite is mathematically or pedagogically necessary. The 47 current classifications are AI-assisted preliminary judgments, not specialist-approved classifications or empirical results. Review each dependency by its mathematical mechanism, scope and stated learning outcome. Use counterexamples, boundary cases, alternative solution routes and specialist judgement where appropriate; do not require participant testing.
 
-When revising this workbook, preserve prior versioned baselines and record material changes in decisions/decision-log.md.
+When revising the workbook, preserve prior versioned baselines and record changes in decisions/decision-log.md.
 
+## Proposed internal review protocol
 
-## Proposed validation protocol
-
-- [Complex-number pathway validation protocol v0.1](VALIDATION_PROTOCOL_COMPLEX_NUMBER_SPLIT_v0.1.md): proposed diagnostic and transfer tasks for CA-001 and CA-003, error codes, edge-by-edge review logic, and pilot reporting rules. **Not yet piloted; no learner results are claimed.**
+- [Complex-number pathway validation protocol v0.1](VALIDATION_PROTOCOL_COMPLEX_NUMBER_SPLIT_v0.1.md): proposed diagnostic/transfer items, edge-by-edge reasoning and review rules. It is a proposed content/desk-review protocol, not a report of learner testing or learner results. Reconcile it with Project Bible v1.6 before use.
