@@ -1,9 +1,9 @@
 # Independent Learner Testing Protocol
-## Mathematics, Understood — Version 1.0
+## Mathematics, Understood — Version 1.1
 
 **Purpose:** Determine whether a chapter or learning unit can be used successfully without a teacher, tutor, author or live AI assistance.
 
-**Aligned documents:** Project Bible v1.4; Independent Learning Architecture v1.0.
+**Aligned documents:** Project Bible v1.5; Independent Learning Architecture v1.1; Mathematics in the World Framework v1.0.
 
 ---
 
@@ -29,6 +29,10 @@ For the learner population and entry point being tested:
 10. Can they demonstrate the intended outcomes independently?
 11. Can they transfer the mathematics to a changed or unfamiliar task?
 12. Can they identify what to study next?
+13. Where the chapter uses a real-world connection, can they explain the mathematical structure rather than only the story?
+14. Where the chapter uses a model, can they identify assumptions, interpretation and limitations?
+15. Where transfer is intended, can they recognise the same or a related structure in a different context?
+16. Where a historical connection is included, can they distinguish the documented historical claim from the mathematical result?
 
 ## 3. Test design
 
@@ -210,3 +214,36 @@ Before a pilot chapter is approved for broader production, the project should ha
 
 ### Limitations
 [State learner population, sample limitations, tasks not tested and conclusions that cannot be drawn.]
+
+
+## 11. Testing world connections and contextual transfer
+
+Use this section when the chapter includes a scientific, technological, historical, cultural, societal or everyday connection.
+
+Check that:
+- the necessary context is explained for a learner without specialist background;
+- the mathematical structure is explicitly identified;
+- the context is authentic rather than decorative;
+- assumptions, units, evidence, uncertainty and limitations are handled correctly;
+- learners can interpret the mathematical result in context;
+- a second context is used when transfer is a stated outcome;
+- learners can state what is mathematically invariant and what changes between contexts;
+- historical claims are sourced and attributed accurately;
+- pure mathematical ideas are not forced into unsupported applications.
+
+A learner may calculate correctly but misunderstand what a model says about the world. Record mathematical performance and contextual interpretation separately.
+
+### Context-connection observation
+
+| Field | Record |
+|---|---|
+| Context ID | Register identifier |
+| Domain | Science / technology / nature / society / history / everyday / arts / other |
+| Mathematical structure | Equation / function / graph / geometry / probability / statistics / other |
+| Context comprehension | Independent / hinted / assisted / not yet |
+| Model construction | Independent / hinted / assisted / not yet |
+| Interpretation | Accurate / partial / inaccurate |
+| Assumptions and limits | Identified / partial / not identified |
+| Transfer context | Task ID and result |
+| Historical/source accuracy | Verified / review needed / not applicable |
+| Revision | Specific change required |
