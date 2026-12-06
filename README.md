@@ -19,7 +19,7 @@
 
 ## Current project phase
 
-The project is establishing a rigorous self-study architecture and internal quality process before full-volume production. Current work includes a four-map desk audit, 17 sourced candidate world-connections and three contrasting prototype lesson briefs. The briefs are design artefacts, not completed chapters or participant studies.
+The project is establishing a rigorous self-study architecture and internal quality process before full-volume production. Current work includes a four-map desk audit, 17 sourced candidate world-connections and three contrasting prototype lesson briefs. The first complete manuscript draft, [V01-C01 — Ratios, Rates and Measurement](manuscripts/volume-01-foundations/V01-C01-ratios-rates-and-measurement.md), has now been prepared from the foundational prototype brief and is under internal review. Its chapter placement is provisional; exact outcome/prerequisite IDs, independent human review and other release checks remain open. It is not publication-ready.
 
 **The project will not conduct independent testing with external learners.** It will not recruit participants, interview learners, run surveys or conduct external usability studies. Such activities are not release gates. The project instead uses community/resource benchmarking, learning-science literature, mathematical and technical verification, adversarial internal review, specialist review when needed, and documented editorial checks. No claim of learner testing or empirical validation is made.
 
