@@ -144,7 +144,29 @@ For open-ended tasks, give criteria, examples or a rubric rather than implying o
 
 [Optional deeper problems, alternative proofs, generalisations, open questions or applications. Label optional work clearly.]
 
-## 13. Verification and source record
+## 13. World, scientific, historical and cultural connections
+
+**Connection decision:** [Does a real-world, scientific, technological, environmental, societal, artistic or historical connection materially improve this lesson? Explain why or why not.]
+
+**Context and learner background:** [Explain the domain knowledge required by an independent mathematics learner.]
+
+**Connection type:** embedded connection | connection study | interdisciplinary investigation | no connection needed
+
+**Mathematical structure:** [Identify the exact mathematical object, relation, model or method.]
+
+**Context-to-mathematics:** [Show how the situation is translated into mathematical quantities and relationships.]
+
+**Interpretation and validation:** [Explain what the result means in context and how it can be checked.]
+
+**Assumptions, uncertainty and limits:** [Distinguish mathematical results from model assumptions, empirical facts, estimates and approximations.]
+
+**Transfer:** [Where relevant, give a second context with the same or related mathematical structure and ask the learner to compare what remains invariant and what changes.]
+
+**Historical and cultural note:** [Where relevant, explain the origin or development of the idea using verified sources and precise attribution.]
+
+**Pure mathematics note:** [Do not invent an application. Explain internal mathematical motivation where this is the honest treatment.]
+
+## 14. Verification and source record
 
 - Claim ledger entries:
 - Source register entries:
@@ -155,7 +177,7 @@ For open-ended tasks, give criteria, examples or a rubric rather than implying o
 - Licensing and attribution:
 - Open issues:
 
-## 14. Independent learner testing
+## 15. Independent learner testing
 
 - Test protocol version:
 - Intended learner profile:
@@ -166,7 +188,7 @@ For open-ended tasks, give criteria, examples or a rubric rather than implying o
 - Defects and revisions:
 - Retest status:
 
-## 15. Release checklist
+## 16. Release checklist
 
 - [ ] Intended learner, scope and outcomes are explicit.
 - [ ] Prerequisites are genuine and repair routes work.
@@ -183,5 +205,9 @@ For open-ended tasks, give criteria, examples or a rubric rather than implying o
 - [ ] Visuals are accurate and accessible.
 - [ ] Sources, rights and claims are documented.
 - [ ] Mathematical and pedagogical reviews are complete.
+- [ ] Context connections are authentic and accurately sourced, or their omission is justified.
+- [ ] Model assumptions, data, units, uncertainty and limitations are distinguished where relevant.
+- [ ] Historical claims and cultural attributions are sourced.
+- [ ] Cross-context transfer is assessed where it is an intended outcome.
 - [ ] Independent learner testing is recorded.
 - [ ] No unresolved critical or major defects remain.
