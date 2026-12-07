@@ -10,6 +10,10 @@ The current planning workbook is [Mathematics_Understood_Master_Curriculum_Map_v
 - Graph validation compares the Concept Inventory against core prerequisite edges only; helpful/contextual links are explicitly separate and are not hard prerequisites.
 - Diagnostic, transfer and other assessment items are curriculum content for future readers. Their existence or proposed use does not constitute external learner testing or measured validation.
 
+## Four-map reconciliation
+
+- [Governance-reconciled Four-Map Reconciliation Audit v0.2](FOUR_MAP_RECONCILIATION_AUDIT_v0.2.md) supersedes the v0.1 audit for current instructions. The v0.1 file is retained unchanged as a historical record. The v0.2 audit corrects outdated learner-testing references; no external learner testing is conducted or required.
+
 ## Dependency review documents
 
 - [Batch 1: Foundations into algebra and early functions](DEPENDENCY_REVIEW_BATCH_01.md) ([structured register](reviews/dependency-review-batch-01.json)).
@@ -28,7 +32,7 @@ When revising the workbook, preserve prior versioned baselines and record change
 
 ## Proposed internal review protocol
 
-- [Complex-number pathway validation protocol v0.1](VALIDATION_PROTOCOL_COMPLEX_NUMBER_SPLIT_v0.1.md): proposed diagnostic/transfer items, edge-by-edge reasoning and review rules. It is a proposed content/desk-review protocol, not a report of learner testing or learner results. Reconcile it with Project Bible v1.6 before use.
+- [Complex-number pathway validation protocol v0.1](VALIDATION_PROTOCOL_COMPLEX_NUMBER_SPLIT_v0.1.md): proposed diagnostic/transfer items, edge-by-edge reasoning and review rules. It is a proposed content/desk-review protocol, not a report of learner testing or learner results. Reconcile it with Project Bible v1.6 and the current internal QA protocol before use. Its tasks are for mathematical desk review and future reader instruction, not external participant testing.
 
 
 ## Additional source-level audit
