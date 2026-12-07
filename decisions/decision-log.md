@@ -80,3 +80,14 @@ Record consequential project decisions; do not rewrite history. Use the format b
 - **Governance:** Project Bible v1.6 and Independent Learning Architecture v1.2 supersede the learner-testing workflow for new work. Earlier learner-testing protocols and historical decision entries remain unchanged.
 - **Operating procedure:** [Self-Study Benchmark and Internal QA Protocol v1.0](../verification/self-study-quality/SELF_STUDY_BENCHMARK_AND_INTERNAL_QA_PROTOCOL_v1.0.md); initial scan: [6 December 2026](../verification/self-study-quality/COMMUNITY_AND_OPEN_RESOURCE_SCAN_2026-12-06.md).
 - **Status / review trigger:** Current project direction. Revisit only through an explicit project decision; do not silently reintroduce external testing through templates, pilots or release checklists.
+
+
+## 2026-12-07 — Reconcile four-map audit and operational architecture with no-external-testing policy
+
+- **Decision:** Keep Project Bible v1.6 as the governing charter and publish Independent Learning Architecture v1.3 as its current operational companion. v1.3 supersedes v1.2 for new work and makes the evidence boundary explicit: internal simulations and reader-facing exercises are not external learner studies.
+- **Audit correction:** Publish Four-Map Reconciliation Audit v0.2 as the active successor to v0.1. Preserve v0.1 unchanged. The successor replaces outdated references to learner testing with mathematical dependency analysis, source/domain review, internal simulated novice/adversarial review and specialist judgment where needed.
+- **No external testing:** Do not recruit participants, interview learners, run surveys, observe external learners using drafts, collect reader progress/work data or impose external usability studies as release gates. Diagnostics, quizzes, hints, solutions, self-checks and transfer tasks remain instructional content for readers' private use.
+- **Evidence boundary:** Community recommendations and popularity are discovery signals only. Keep them separate from direct resource inspection, learning-science evidence, mathematical verification, specialist review and project inference.
+- **Scope and limitations:** This is a governance/document consistency update. It does not recalculate the workbook, validate the 104 concept clusters or 273 edges, approve dependency classifications, review all 17 world-connection claims, or approve a manuscript. The reported workbook counts remain inherited from the existing v0.3 structural audit.
+- **Records:** README and curriculum/master-map index now point to the current architecture and audit. Historical v0.1 audit and learner-testing protocols remain unchanged and clearly superseded for new work.
+- **Review status:** Open for repository review; no automatic merge or release approval.
