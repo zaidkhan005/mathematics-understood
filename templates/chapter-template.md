@@ -1,6 +1,6 @@
 # [Chapter ID] — [Chapter title]
 
-**Status:** brief | outline | drafting | mathematical review | self-study review | learner pilot | approved  
+**Status:** brief | outline | drafting | mathematical review | internal self-study QA | specialist review | approved  
 **Version:** 0.1  
 **Volume / stage:**  
 **Intended learner / entry point:**  
@@ -173,20 +173,33 @@ For open-ended tasks, give criteria, examples or a rubric rather than implying o
 - Hand derivations:
 - Symbolic / numerical / code checks:
 - Proof review:
-- Visual inspection:
+- Simulated novice/adversarial review (labelled as internal simulation):
+- Specialist review and scope:
+- Visual, accessibility and rendered-output inspection:
+- Automated link/build/format/regression checks:
 - Licensing and attribution:
 - Open issues:
 
-## 15. Independent learner testing
+## 15. Internal quality assurance record
 
-- Test protocol version:
-- Intended learner profile:
-- Participants / non-identifying codes:
-- Independent-use observations:
-- Transfer evidence:
-- Delayed evidence, if collected:
-- Defects and revisions:
-- Retest status:
+- Internal QA protocol version:
+- Mathematical reviewer(s) and scope:
+- Derivations, proofs and boundary cases checked:
+- Worked examples and answer keys independently recomputed:
+- Prerequisite/progression audit:
+- Source, historical and contextual fact-check:
+- Simulated novice read-through (assumed prerequisite profile; explicitly not a real learner test):
+- Adversarial review and counterexamples considered:
+- Accessibility, visual and rendered-output check:
+- Automated checks run and results:
+- Specialist human review required/obtained:
+- Defects by severity and correction status:
+- Checks not run and why:
+- Remaining uncertainty and limitations:
+- Final internal QA disposition:
+
+**Evidence boundary:** This record documents internal checks only. Do not label the chapter learner-tested, user-validated or empirically validated.
+
 
 ## 16. Release checklist
 
@@ -209,5 +222,8 @@ For open-ended tasks, give criteria, examples or a rubric rather than implying o
 - [ ] Model assumptions, data, units, uncertainty and limitations are distinguished where relevant.
 - [ ] Historical claims and cultural attributions are sourced.
 - [ ] Cross-context transfer is assessed where it is an intended outcome.
-- [ ] Independent learner testing is recorded.
+- [ ] Required internal mathematical, instructional, source and technical checks are recorded with their scope.
+- [ ] Simulated novice/adversarial reviews are clearly labelled as internal simulations.
+- [ ] Specialist review is obtained where needed, or the limitation is stated.
+- [ ] Checks not performed and unresolved uncertainties are disclosed.
 - [ ] No unresolved critical or major defects remain.

@@ -1,24 +1,30 @@
 # Manuscripts
 
-**Status: production reset — no chapter is currently approved for drafting or release.**
+**Status:** First complete chapter draft prepared for internal review; no chapter is yet approved for release.
 
-This area is reserved for future book and chapter manuscripts. The project is first establishing the independent self-study architecture, reconciling the four curriculum maps and preparing contrasting pilot lessons.
+This area contains the developing book manuscripts. The first draft is [V01-C01 — Ratios, Rates and Measurement](volume-01-foundations/V01-C01-ratios-rates-and-measurement.md). Its chapter number and placement are provisional until the full curriculum workbook and Volume 01 sequence are reconciled.
 
-## Before drafting
+## Before release
 
-1. Review [Project Bible v1.5](../governance/project-bible/current/Mathematics_Understood_Project_Bible_v1.5.md), the [Independent Learning Architecture v1.1](../governance/self-study/INDEPENDENT_LEARNING_ARCHITECTURE_v1.1.md) and the [Mathematics in the World Framework](../governance/self-study/MATHEMATICS_IN_THE_WORLD_FRAMEWORK_v1.0.md).
-2. Complete the [four-map reconciliation audit](../curriculum/master-map/FOUR_MAP_RECONCILIATION_AUDIT_v0.1.md), including the full workbook review and outcome-level mastery crosswalk.
-3. Resolve the exact concept/outcome IDs, prerequisite and repair routes for the [three pilot briefs](../curriculum/pilots/README.md).
-4. Complete mathematical and domain-source review, then draft pilot lessons using [templates/chapter-template.md](../templates/chapter-template.md).
-5. Test the pilots with independent learners under [protocol v1.1](../verification/learner-testing/INDEPENDENT_LEARNER_TESTING_PROTOCOL_v1.1.md).
-6. Revise and retest material defects before broader approval.
+1. Review [Project Bible v1.6](../governance/project-bible/current/Mathematics_Understood_Project_Bible_v1.6.md), [Independent Learning Architecture v1.2](../governance/self-study/INDEPENDENT_LEARNING_ARCHITECTURE_v1.2.md) and the [Mathematics in the World Framework](../governance/self-study/MATHEMATICS_IN_THE_WORLD_FRAMEWORK_v1.0.md).
+2. Follow the [Self-Study Benchmark and Internal QA Protocol v1.0](../verification/self-study-quality/SELF_STUDY_BENCHMARK_AND_INTERNAL_QA_PROTOCOL_v1.0.md).
+3. Complete the four-map reconciliation, including full workbook review and the outcome-level mastery crosswalk.
+4. Verify every chapter's concept/outcome IDs, genuine prerequisites and repair routes.
+5. Complete mathematical review, answer-key recomputation, source/context checks, simulated novice/adversarial review, accessibility and technical checks.
+6. Obtain specialist human review where needed. Record exactly what was and was not checked.
+7. Proceed in reviewable batches only when the required internal release checks are satisfied.
 
-## When production begins
+## Current quality policy
 
-- Organise manuscripts by volume and stable chapter ID (for example, `V01-C01-number-sense.md`).
-- Use the chapter template and define an explicit status and version.
-- Link prerequisite checks, repair routes, hints, full solutions, assessment evidence and world-connection records.
-- Keep pure mathematics and internal mathematical motivation where an application would be forced or misleading.
-- Never describe unreviewed AI-assisted text as verified or publication-ready.
+The project does not recruit or test external learners, conduct interviews or surveys, collect reader progress records, or require external usability studies for release. Internal simulated novice read-throughs are editorial simulations, not observations of actual learners. Do not claim learner testing, user validation or empirical efficacy.
 
-The current [Volume 01 — Foundations](volume-01-foundations/README.md) folder remains a planning placeholder, not an approved volume outline.
+Reader-facing diagnostics, exercises, self-checks, answer keys and progress records remain part of the self-study materials. They are for readers' own use and are not to be submitted to the project.
+
+## Manuscript status vocabulary
+
+- **Brief:** scope and teaching plan only.
+- **Draft:** complete manuscript content exists but required internal checks remain open.
+- **Internal review:** reviewers are checking the manuscript and recording corrections.
+- **Approved:** all applicable internal release checks are complete and the authorised project decision is recorded.
+
+A draft is not a verified chapter. Internal QA does not establish empirical effectiveness or guarantee every reader will succeed.
