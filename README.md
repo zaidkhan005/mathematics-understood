@@ -7,12 +7,12 @@
 ## Governing project direction
 
 - **Project Bible:** [Version 1.6](governance/project-bible/current/Mathematics_Understood_Project_Bible_v1.6.md) — independent self-study, world-connected mathematics and internal quality assurance.
-- **Operational architecture:** [Independent Learning Architecture v1.2](governance/self-study/INDEPENDENT_LEARNING_ARCHITECTURE_v1.2.md).
+- **Operational architecture:** [Independent Learning Architecture v1.3](governance/self-study/INDEPENDENT_LEARNING_ARCHITECTURE_v1.2.md).
 - **World-connection standard:** [Mathematics in the World Framework v1.0](governance/self-study/MATHEMATICS_IN_THE_WORLD_FRAMEWORK_v1.0.md).
 - **Self-study benchmark and QA:** [Internal protocol v1.0](verification/self-study-quality/SELF_STUDY_BENCHMARK_AND_INTERNAL_QA_PROTOCOL_v1.0.md).
 - **Initial resource landscape:** [Community and Open Resource Scan, 6 December 2026](verification/self-study-quality/COMMUNITY_AND_OPEN_RESOURCE_SCAN_2026-12-06.md).
 - **World-connection register:** [17 sourced candidate connections](curriculum/world-connections/connection-register.csv).
-- **Four-map audit:** [Initial reconciliation audit v0.1](curriculum/master-map/FOUR_MAP_RECONCILIATION_AUDIT_v0.1.md).
+- **Four-map audit:** [Governance-reconciled four-map audit v0.2](curriculum/master-map/FOUR_MAP_RECONCILIATION_AUDIT_v0.2.md) (historical baseline: [v0.1](curriculum/master-map/FOUR_MAP_RECONCILIATION_AUDIT_v0.1.md)).
 - **Prototype lesson briefs:** [Three contrasting designs](curriculum/pilots/README.md).
 - **Historical protocols:** [Learner-testing archive](verification/learner-testing/README.md) — retained for provenance, not active policy.
 - **Historical Project Bibles:** [v1.5](governance/project-bible/current/Mathematics_Understood_Project_Bible_v1.5.md), [v1.4](governance/project-bible/current/Mathematics_Understood_Project_Bible_v1.4.md) and [v1.3](governance/project-bible/current/Mathematics_Understood_Project_Bible_v1.3.md) remain preserved unchanged.
@@ -57,7 +57,7 @@ The four-map audit is an initial desk-level reconciliation of recorded reports a
 
 ## How to resume work
 
-1. Review Project Bible v1.6, Independent Learning Architecture v1.2, the World Framework and the current internal QA protocol.
+1. Review Project Bible v1.6, Independent Learning Architecture v1.3 and Four-Map Reconciliation Audit v0.2, the World Framework and the current internal QA protocol.
 2. Reopen and audit every relevant row and field in the complete curriculum workbook; reconcile the knowledge, learning, mastery and world-connection maps.
 3. Review the 47 preliminary dependency classifications and the 226 remaining edges, documenting specific prerequisite mechanisms and obtaining specialist mathematics review where appropriate.
 4. Review the 17 world-connection candidates separately for mathematical accuracy, domain claims, assumptions, sources and appropriate transfer.
