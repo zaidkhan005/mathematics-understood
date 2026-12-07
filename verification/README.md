@@ -4,6 +4,8 @@ A correct-looking explanation is not evidence of correctness. Track significant 
 
 ## Current operating standard
 
+The 7 December 2026 [governance consistency review](self-study-quality/GOVERNANCE_CONSISTENCY_REVIEW_2026-12-07.md) records the current policy reconciliation, checks performed and remaining limitations.
+
 Use [Self-Study Benchmark and Internal QA Protocol v1.0](self-study-quality/SELF_STUDY_BENCHMARK_AND_INTERNAL_QA_PROTOCOL_v1.0.md) for resource discovery, mathematical checking, instructional review, simulated novice/adversarial review, source verification, accessibility and technical checks.
 
 Use separate but linked records for claims and source provenance; mathematical derivations, proof and computational checks; instructional design reviews; visual/accessibility/rendering checks; peer or specialist reviews; defect severity, revision history and regression checks.
