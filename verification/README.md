@@ -13,3 +13,7 @@ Use separate but linked records for claims and source provenance; mathematical d
 An internal simulated novice read-through is not a real learner study. The project does not recruit participants, collect learner observations or require external learner testing. Reader-facing diagnostics, exercises and progress logs remain for private self-study; do not collect them as research data.
 
 LLM review can identify possible errors but is not independent confirmation when it repeats the same reasoning. Record exactly what was checked, by whom, how, and what remains uncertain.
+
+## Chapter-specific internal reviews
+
+- [V01-C01 mathematical and conceptual audit — 8 December 2026](self-study-quality/V01-C01_MATHEMATICAL_AUDIT_2026-12-08.md): separate recomputation of the first chapter's closed tasks and examples; dimensional/source spot-check; one meaningful-zero clarification applied. Human review and release checks remain open.
