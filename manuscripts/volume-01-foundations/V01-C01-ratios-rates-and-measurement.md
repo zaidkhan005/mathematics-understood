@@ -78,10 +78,10 @@ The order of a comparison matters. The statement “red tiles to blue tiles” i
 
 Different textbooks sometimes use the words *ratio* and *rate* with slightly different boundaries. In this chapter:
 
-- A **ratio** is an ordered comparison of two quantities. When the quantities are of the same kind and use the same unit, their units can cancel, leaving a dimensionless comparison.
+- A **ratio** is an ordered comparison of two quantities. When the quantities use the same unit, that unit may cancel in the quotient. But unit cancellation alone does not guarantee that the comparison is meaningful: the measurement scale must have a meaningful zero for “twice as much” to make sense. Counts, lengths and masses are common examples. Celsius temperature is a warning: 20°C is not twice as hot as 10°C, because 0°C is not the absence of temperature.
 - A **rate** is a ratio in which the units in the numerator and denominator are different, such as kilometres per hour or rupees per kilogram. Those units are part of the meaning and must be retained.
 
-The broad mathematical idea is the quotient of two quantities. The labels help us interpret that quotient correctly.
+The broad mathematical idea is the quotient of two quantities. The labels help us interpret that quotient correctly. In this chapter, ratio examples use counts or quantities with a meaningful zero.
 
 ---
 
