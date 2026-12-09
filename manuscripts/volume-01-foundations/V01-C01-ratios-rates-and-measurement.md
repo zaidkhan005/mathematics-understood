@@ -598,7 +598,7 @@ Therefore:
 - 1 mm on the map represents 50,000 mm on the ground;
 - 1 inch on the map represents 50,000 inches on the ground.
 
-The units must match on both sides before interpreting the numerical scale. A 1:50,000 map has a scale relationship commonly expressed as 1 cm representing 0.5 km; the USGS map booklet gives this as an example of map scale [3].
+The units must match on both sides before interpreting the numerical scale. A 1:50,000 map has a scale relationship commonly expressed as 1 cm representing 0.5 km; Geoscience Australia gives this exact equivalence in its current map-scale guide [6]. The USGS source [5] independently supports the general definition of representative-fraction scale.
 
 ### 6.2 A complete map-scale example
 
@@ -1301,9 +1301,10 @@ The mathematical explanations and worked examples in this chapter are original i
 2. OpenStax, *Contemporary Mathematics*, §5.4, “Ratios and Proportions” — comparison forms, part-to-part and part-to-whole ratios, proportional relationships and scale problems: https://openstax.org/books/contemporary-mathematics/pages/5-4-ratios-and-proportions
 3. National Institute of Standards and Technology (NIST), “SI Units — Length” — metre, centimetre, millimetre and kilometre relationships: https://www.nist.gov/pml/owm/si-units-length
 4. NIST, “Metric (SI) Prefixes” — metric prefix meanings: https://www.nist.gov/pml/owm/metric-si-prefixes
-5. U.S. Geological Survey (USGS), *USGS Maps Booklet* — map scale as a relationship between map distance and ground distance; includes the example 1:50,000 (1 cm = 0.5 km): https://pubs.usgs.gov/gip/usgsmaps/usgsmaps.html
+5. U.S. Geological Survey (USGS), *Map Scales*, Fact Sheet 015-02 (2002), DOI: https://doi.org/10.3133/fs01502 — defines map scale as the proportion between represented ground features and the map sheet; the publication record identifies the USGS report and its scope. The archived publication is historical and is used here only for the general scale concept.
+6. Geoscience Australia, “What is map scale?”, updated 4 November 2026 — explicitly states that at 1:50,000, 1 cm on the map represents 50,000 cm or 500 m on the ground: https://www.ga.gov.au/scientific-topics/national-location-information/topographic-maps/what-is-map-scale
 
-**Source-use note:** The cited OpenStax sections use related but not completely identical conventions for the word ratio. This chapter therefore defines its terms explicitly and keeps units visible rather than relying on terminology alone. The USGS 1:50,000 example is used as a mathematical scale example; no particular map image has been copied into this chapter.
+**Source-use note:** The cited OpenStax sections use related but not completely identical conventions for the word ratio. This chapter therefore defines its terms explicitly and keeps units visible rather than relying on terminology alone. The 1:50,000 numerical equivalence is attributed to Geoscience Australia, not to the inaccessible USGS booklet URL previously listed. No particular map image has been copied into this chapter.
 
 ---
 

@@ -17,3 +17,5 @@ LLM review can identify possible errors but is not independent confirmation when
 ## Chapter-specific internal reviews
 
 - [V01-C01 mathematical and conceptual audit — 8 December 2026](self-study-quality/V01-C01_MATHEMATICAL_AUDIT_2026-12-08.md): separate recomputation of the first chapter's closed tasks and examples; dimensional/source spot-check; one meaningful-zero clarification applied. Human review and release checks remain open.
+
+- [V01-C01 map-scale source re-verification — 9 December 2026](self-study-quality/V01-C01_MATHEMATICAL_AUDIT_2026-12-08.md#source-re-verification--9-december-2026): resolves the prior unconfirmed USGS example attribution using the official USGS publication record for the general definition and a directly inspected Geoscience Australia page for the 1:50,000 = 1 cm to 500 m equivalence.

@@ -71,7 +71,9 @@ The chapter's examples use counts and quantities with meaningful zero, so the wo
 - OpenStax, *Prealgebra 2e*, §5.6, “Ratios and Rate”: page opened and inspected. It explicitly covers ratios, rates, unit rates and unit prices, and includes a readiness check. This supports the chapter's treatment of these topics and the value of prerequisite refreshers; it does not establish that this chapter's particular sequence is effective. https://openstax.org/books/prealgebra-2e/pages/5-6-ratios-and-rate
 - NIST, “SI Units – Length”: page opened; the metre definition and official unit reference were visible. https://www.nist.gov/pml/owm/si-units-length
 - NIST, “Metric (SI) Prefixes”: page opened; official prefix reference inspected. https://www.nist.gov/pml/owm/metric-si-prefixes
-- USGS, *USGS Maps Booklet*: the manuscript's cited URL could not be opened in this audit environment. The specific claim that this booklet gives the 1:50,000 example was therefore **not independently confirmed here**. The chapter's scale calculations themselves were recomputed from the representative-fraction definition and are arithmetically correct. Verify or replace the USGS citation before release.
+- USGS, *Map Scales*, Fact Sheet 015-02 (2002): the official USGS publication record was opened and inspected. It identifies the publication, DOI 10.3133/fs01502, and states that map scale is the proportion relating mapped features to the ground. The archived report supports the general scale concept, not the chapter's particular 1:50,000 example. https://www.usgs.gov/publications/map-scales
+- Geoscience Australia, “What is map scale?”: page opened and inspected; its page states an update date of 4 November 2026 and explicitly gives 1:50,000 as 1 cm = 50,000 cm = 500 m. This directly supports the example now cited in §6.1. https://www.ga.gov.au/scientific-topics/national-location-information/topographic-maps/what-is-map-scale
+- Source disposition: replaced the unconfirmed USGS-booklet attribution for the specific numerical example with the directly inspected Geoscience Australia source. Retained the USGS reference only for the general map-scale definition. The arithmetic remains independently checked as recorded above.
 
 ## Internal simulated novice/adversarial read-through
 
@@ -83,7 +85,7 @@ Findings:
 1. The entry repair for multiplication/division and equivalent fractions provides enough local explanation to follow the later common-factor steps at the stated level.
 2. Unit cancellation is consistently shown in the main conversion examples; the unit orientation is not left as a decimal-moving rule.
 3. The phrase “same kind and same unit” in the ratio definition could invite an invalid temperature-ratio interpretation. Corrected as described above.
-4. The USGS source claim needs a successful source check; no unsupported confirmation is recorded.
+4. The earlier USGS-booklet attribution was not confirmed. A current Geoscience Australia source now directly supports the 1:50,000 example, while the official USGS Fact Sheet record supports the general definition.
 5. The draft still lacks exact outcome-level IDs, and the candidate concept IDs are not proof that the chapter's scope matches the workbook.
 
 This simulation is an editorial thought exercise. It is not actual learner feedback, a usability study or empirical evidence.
@@ -101,8 +103,22 @@ This simulation is an editorial thought exercise. It is not actual learner feedb
 
 ## Disposition
 
-The separate recomputation found no arithmetic error in the checked tasks and examples. One conceptual overgeneralisation about ratios was corrected in the manuscript. The USGS source attribution, outcome/prerequisite mapping, human mathematics review, second-person answer-key check, rendered accessibility and technical checks remain open.
+The separate recomputation found no arithmetic error in the checked tasks and examples. One conceptual overgeneralisation about ratios was corrected in the manuscript. The specific 1:50,000 example now has a directly inspected Geoscience Australia source, and the USGS general-definition source has an official publication record. Outcome/prerequisite mapping, human mathematics review, second-person answer-key check, rendered accessibility and technical checks remain open.
 
 **Permitted status wording:** “First manuscript draft with an internal arithmetic and conceptual audit; one conceptual clarification applied; independent human and release checks remain pending.”
 
 **Not permitted:** “Learner-tested”, “user-validated”, “empirically validated”, “fully verified” or “publication-ready”.
+
+
+## Source re-verification — 9 December 2026
+
+This dated addendum resolves the source-specific uncertainty recorded above without changing the mathematical scope of the chapter.
+
+- Opened the official USGS publication page for *Map Scales*, Fact Sheet 015-02 (2002). It identifies DOI 10.3133/fs01502 and describes map scale as the proportion relating ground features to their representation on a map. This supports the general definition, but it does not establish the exact 1:50,000-to-500 m example.
+- Opened Geoscience Australia's “What is map scale?” page. The page states it was updated 4 November 2026 and explicitly gives 1:50,000 as 1 cm on the map representing 50,000 cm (500 m) on the ground. This directly supports the numerical example in §6.1.
+- Updated the chapter's source list and attribution accordingly. The old inaccessible USGS booklet URL is no longer used to support the numerical example.
+- Rechecked the conversion: 50,000 cm ÷ 100 cm/m = 500 m = 0.5 km. Therefore 3.6 cm at 1:50,000 represents 3.6 × 0.5 km = 1.8 km, as stated in the worked example.
+
+**Checks performed in this addendum:** source pages opened and inspected; source-to-claim alignment checked; conversion recomputed; source list and chapter attribution updated.
+
+**Not performed:** a comprehensive check of every external link in the chapter; full workbook outcome/prerequisite reconciliation; human specialist review; second-person answer-key recomputation; typesetting/accessibility/build checks. This is source verification and arithmetic recomputation only, not a release approval.
