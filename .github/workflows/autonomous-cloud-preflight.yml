@@ -1,0 +1,59 @@
+name: Autonomous cloud preflight
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 00:30 India Standard Time (UTC+05:30).
+    - cron: "0 19 * * *"
+  pull_request:
+    paths:
+      - "automation/**"
+      - "scripts/automation/**"
+      - ".github/workflows/autonomous-cloud-preflight.yml"
+      - "README.md"
+      - "CONTRIBUTING.md"
+      - "governance/**"
+      - "verification/**"
+      - "curriculum/**"
+      - "manuscripts/**"
+      - "templates/**"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: autonomous-cloud-preflight-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  preflight:
+    name: Read-only repository preflight
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run deterministic preflight
+        run: |
+          python scripts/automation/preflight.py --output automation-report.md | tee /tmp/automation-report.md
+          {
+            echo "## Autonomous cloud preflight"
+            cat /tmp/automation-report.md
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload audit report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: mathematics-understood-preflight-${{ github.run_id }}
+          path: automation-report.md
+          if-no-files-found: warn
+          retention-days: 14
