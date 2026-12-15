@@ -1,13 +1,18 @@
 # Manuscripts
 
-**Status:** First complete chapter draft prepared for internal review; no chapter is yet approved for release.
+**Status:** Two complete instructional drafts exist; neither is approved for release.
 
-This area contains the developing book manuscripts. The first draft is [V01-C01 — Ratios, Rates and Measurement](volume-01-foundations/V01-C01-ratios-rates-and-measurement.md). Its chapter number and placement are provisional until the full curriculum workbook and Volume 01 sequence are reconciled.
+This area contains the developing book manuscripts:
+
+- [V01-C01 — Ratios, Rates and Measurement](volume-01-foundations/V01-C01-ratios-rates-and-measurement.md) — first full manuscript draft; placement and curriculum IDs remain provisional.
+- [V01-C02 — Pythagoras: From a Pattern to a Proof](volume-01-foundations/V01-C02-pythagorean-theorem-discovery-to-proof.md) — complete instructional draft with an area proof, examples, graduated hints, eight practice tasks and complete solutions; GEO-005 and placement remain provisional.
+
+Chapter labels are working identifiers, not an approved table of contents. The curriculum workbook remains a working input.
 
 ## Before release
 
-1. Review [Project Bible v1.6](../governance/project-bible/current/Mathematics_Understood_Project_Bible_v1.6.md), [Independent Learning Architecture v1.2](../governance/self-study/INDEPENDENT_LEARNING_ARCHITECTURE_v1.2.md) and the [Mathematics in the World Framework](../governance/self-study/MATHEMATICS_IN_THE_WORLD_FRAMEWORK_v1.0.md).
-2. Follow the [Self-Study Benchmark and Internal QA Protocol v1.0](../verification/self-study-quality/SELF_STUDY_BENCHMARK_AND_INTERNAL_QA_PROTOCOL_v1.0.md).
+1. Review the active Project Bible, Independent Learning Architecture and Mathematics in the World Framework on the current governance branch.
+2. Follow the Self-Study Benchmark and Internal QA Protocol.
 3. Complete the four-map reconciliation, including full workbook review and the outcome-level mastery crosswalk.
 4. Verify every chapter's concept/outcome IDs, genuine prerequisites and repair routes.
 5. Complete mathematical review, answer-key recomputation, source/context checks, simulated novice/adversarial review, accessibility and technical checks.
