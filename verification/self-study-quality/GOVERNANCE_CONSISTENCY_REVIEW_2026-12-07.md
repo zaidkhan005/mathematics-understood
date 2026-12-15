@@ -34,3 +34,23 @@
 ## Disposition
 
 The governance documents changed in this branch now agree on the no-external-learner-testing boundary. This is a document-consistency correction, not evidence of educational effectiveness, completed curriculum reconciliation or manuscript release approval.
+
+
+## 15 December 2026 — Historical decision-log clarification addendum
+
+A follow-up review of the current governance branch found that the decision log retained October 2026 entries instructing the project to obtain learner evidence, test pilot learners or use learner testing as a review condition. These entries were historical and predated the 6 December 2026 policy, but their superseded status was not sufficiently explicit at the point of use.
+
+**Correction:** A current-policy notice has been added at the top of `decisions/decision-log.md`, and a dated 15 December entry records the supersession. The October records remain verbatim; they have not been deleted or silently rewritten. Their former learner-testing follow-up actions are not active project tasks.
+
+**Current interpretation:** Project Bible v1.6, Independent Learning Architecture v1.3 and Self-Study Benchmark and Internal QA Protocol v1.0 govern current work. No external learner recruitment, testing, interviews, surveys, observation, reader-data collection or external usability study is conducted or required. Reader-facing diagnostics and practice remain private instructional content.
+
+**Checks performed in this addendum:**
+- Re-fetched the decision log and governance review from the current PR #9 branch before editing.
+- Identified the obsolete learner-testing language in the October 2026 records.
+- Added an explicit supersession notice and a dated decision without changing the historical entries.
+- Re-fetched the updated decision log and review record after the edits.
+- Confirmed the current 6 December and 7 December decisions remain present.
+
+**Limitations:** This is a targeted review of the active governance branch and named current documents, not an exhaustive search of every historical file, all branches, issues, workflows or external systems. Historical protocols and older audit versions intentionally retain their original language and must be read with their supersession notices and current indexes.
+
+No external learner testing or participant activity was conducted or proposed.
