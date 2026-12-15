@@ -1,5 +1,7 @@
 # Decision log
 
+> **Current policy notice (15 December 2026):** Project Bible v1.6, Independent Learning Architecture v1.3 and the Self-Study Benchmark and Internal QA Protocol v1.0 govern current work. The dated October 2026 entries below are preserved historical records. Any references in those entries to learner testing, learner evidence, pilot learners or learner validation are superseded for current and future project work. The project does not recruit or test external learners, collect participant data, or require external usability studies as release gates. Do not treat old follow-up actions as active tasks. Reader-facing diagnostics, exercises, self-checks, hints, solutions and transfer tasks remain private instructional materials, not research instruments.
+
 ## 2026-10-19 — Dependency review batch 01: foundation to algebra
 
 - **Scope:** Review the 27 existing edges EDGE-029 through EDGE-055 connecting foundational numeracy to variables, expressions, equations, coordinates, graph literacy, rate/slope, functions, and linear systems.
@@ -91,3 +93,14 @@ Record consequential project decisions; do not rewrite history. Use the format b
 - **Scope and limitations:** This is a governance/document consistency update. It does not recalculate the workbook, validate the 104 concept clusters or 273 edges, approve dependency classifications, review all 17 world-connection claims, or approve a manuscript. The reported workbook counts remain inherited from the existing v0.3 structural audit.
 - **Records:** README and curriculum/master-map index now point to the current architecture and audit. Historical v0.1 audit and learner-testing protocols remain unchanged and clearly superseded for new work.
 - **Review status:** Open for repository review; no automatic merge or release approval.
+
+
+## 2026-12-15 — Clarify historical learner-testing language in the decision log
+
+- **Decision:** Preserve all October 2026 decision entries verbatim as historical records, while making their superseded status explicit for current work.
+- **Reason:** Earlier entries contain instructions to obtain learner evidence, run pilot learner checks or conduct learner testing. Those instructions predate and conflict with the 6 December 2026 no-external-learner-testing decision.
+- **Current rule:** No participant recruitment, learner testing, interviews, surveys, external observations, collection of reader work/progress data or external usability studies. None is a release gate. Use internal mathematical, editorial, source, accessibility, technical and specialist review as appropriate.
+- **Reader-facing content:** Diagnostics, practice, quizzes, self-checks, hints, answer keys, worked solutions, transfer tasks and private progress records remain instructional content for future readers. Do not collect them as research data.
+- **Historical handling:** No October entry has been deleted or silently rewritten. The notice at the top of this log clarifies that superseded actions are not active instructions.
+- **Governing sources:** Project Bible v1.6; Independent Learning Architecture v1.3; Self-Study Benchmark and Internal QA Protocol v1.0.
+- **Status:** Current clarification; no external learner activity was conducted or proposed.
