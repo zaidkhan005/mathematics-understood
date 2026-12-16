@@ -1,0 +1,12 @@
+{
+  "schema_version":  1,
+  "policy": {
+    "default_budget_inr": 0,
+    "allow_paid_inference": false,
+    "allow_external_learner_testing": false,
+    "allow_auto_merge": false,
+    "allow_auto_release": false,
+    "max_tasks_per_run": 1
+  },
+  "tasks": []
+}
