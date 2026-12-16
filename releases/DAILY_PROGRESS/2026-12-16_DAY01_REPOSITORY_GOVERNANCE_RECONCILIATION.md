@@ -39,7 +39,7 @@ The workbook remains planning material, not the release TOC. The current reporte
 
 ## 4. Open PR inventory and dependencies
 
-All 11 open PRs returned by the repository query were checked:
+All 13 open PRs returned by the repository query were checked:
 
 | PR | Subject | Base branch | Current interpretation |
 |---:|---|---|---|
@@ -57,7 +57,7 @@ All 11 open PRs returned by the repository query were checked:
 | #15 | Route generated curriculum map through PR review | `main` | Workflow safety proposal |
 | #16 | Index Pythagorean manuscript source audit | `main` | Source-audit index proposal |
 
-Note: the inventory above contains 13 entries; the repository query returned 11 PRs in the initial listing, but the subsequent direct metadata checks and patch inspection exposed PR #4–#16 with PR #? absent only where the PR-number sequence is not contiguous. The authoritative current open set is #4, #5, #6, #7, #8, #9, #10, #11, #12, #13, #14, #15 and #16; verify counts from the live PR endpoint before any future consolidation.
+The authoritative current open set is PRs #4 through #16 inclusive (13 open PRs). The live PR listing and individual metadata checks agree.
 
 The main dependency chain for release content is #9 → #13 → #14, with #16 indexing the Pythagorean source audit on main. The ratios manuscript/audit/source sequence is #8 → #10 → #12. These PRs are open and reviewable; none was merged in this run.
 
