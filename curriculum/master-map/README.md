@@ -20,6 +20,11 @@ The current planning workbook is [Mathematics_Understood_Master_Curriculum_Map_v
 
 - [D-11: Complex-number scope split](DECISION_PROPOSAL_CA001.md). The split is implemented provisionally in v0.3; specialist mathematical review and decision remain pending.
 
+
+## Policy reconciliation
+
+- [Four-map audit policy addendum v0.1](FOUR_MAP_AUDIT_POLICY_ADDENDUM_v0.1.md): preserves the original desk audit while superseding its proposed external learner-testing actions with the current no-external-testing policy and internal QA method.
+
 ## Important interpretation rule
 
 A structurally consistent graph does not prove that every proposed prerequisite is mathematically or pedagogically necessary. The 47 current classifications are AI-assisted preliminary judgments, not specialist-approved classifications or empirical results. Review each dependency by its mathematical mechanism, scope and stated learning outcome. Use counterexamples, boundary cases, alternative solution routes and specialist judgement where appropriate; do not require participant testing.
