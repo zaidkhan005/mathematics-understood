@@ -69,3 +69,14 @@ Record consequential project decisions; do not rewrite history. Use the format b
 - **Automated structural results:** 104 concept clusters and 273 edges; no invalid endpoints, duplicate directed edges, directed cycles, or mismatches between Concept Inventory core prerequisite IDs and core-labelled edges. This is structural validation only, not evidence that the pedagogical sequencing is optimal.
 - **Review state:** Batch 3 supplies 12 AI-assisted preliminary classifications for the affected edges. Across all three batches, 47 edges have preliminary classifications and 226 remain unreviewed. Educator confirmation is pending; proposed diagnostic/transfer checks have not been run.
 - **Record:** [D-11 provisional implementation record](../curriculum/master-map/DECISION_PROPOSAL_CA001.md), [v0.3 workbook](../curriculum/master-map/Mathematics_Understood_Master_Curriculum_Map_v0.3.xlsx), and [v0.3 audit report](../curriculum/master-map/AUDIT_REPORT_v0.3.md).
+
+
+## 2026-12-06 — No external learner testing; community benchmark and internal QA
+
+- **Decision:** The project will not recruit or test external learners, conduct interviews or surveys, collect learner observations, or require external usability studies as release gates.
+- **Replacement method:** Discover recurring resource patterns through community recommendations and high-quality self-study materials, then combine those discovery signals with learning-science literature, mathematical/technical verification and documented internal reviews.
+- **Evidence boundary:** Popularity and votes indicate visibility or interest, not learning effectiveness. Internal simulated novice read-throughs are simulations, not real learner evidence. Do not claim learner testing, user validation, empirical efficacy, measured gains, retention or transfer outcomes without actual support.
+- **Reader-facing assessment:** Diagnostics, exercises, hints, full solutions, transfer tasks and private progress records remain core instructional materials. They are not research instruments and must not be submitted to the project.
+- **Governance:** Project Bible v1.6 and Independent Learning Architecture v1.2 supersede the learner-testing workflow for new work. Earlier learner-testing protocols and historical decision entries remain unchanged.
+- **Operating procedure:** [Self-Study Benchmark and Internal QA Protocol v1.0](../verification/self-study-quality/SELF_STUDY_BENCHMARK_AND_INTERNAL_QA_PROTOCOL_v1.0.md); initial scan: [6 December 2026](../verification/self-study-quality/COMMUNITY_AND_OPEN_RESOURCE_SCAN_2026-12-06.md).
+- **Status / review trigger:** Current project direction. Revisit only through an explicit project decision; do not silently reintroduce external testing through templates, pilots or release checklists.
