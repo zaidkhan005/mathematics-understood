@@ -2,7 +2,7 @@
 ## Mathematics, Understood — Operational Framework v1.2
 
 **Status:** Initial operational specification  
-**Aligned governing charter:** Project Bible v1.5  
+**Aligned governing charter:** Project Bible v1.6  
 **Purpose:** Turn the self-study-first mission into repeatable design rules for curriculum, chapters, assessment and learner support.
 
 ---
