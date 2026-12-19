@@ -2,7 +2,7 @@
 
 **Status:** First complete chapter draft prepared for internal review; no chapter is yet approved for release.
 
-This area contains the developing book manuscripts. The first draft is [V01-C01 — Ratios, Rates and Measurement](volume-01-foundations/V01-C01-ratios-rates-and-measurement.md). Its chapter number and placement are provisional until the full curriculum workbook and Volume 01 sequence are reconciled.
+This area contains the developing book manuscripts. The first draft is [V01-C01 — Ratios, Rates and Measurement](volume-01-foundations/V01-C01-ratios-rates-and-measurement.md). Its chapter number and placement are provisional until the full curriculum workbook and Volume 01 sequence are reconciled. An [internal mathematical and conceptual audit dated 8 December 2026](../verification/self-study-quality/V01-C01_MATHEMATICAL_AUDIT_2026-12-08.md) records a separate recomputation of the closed tasks and examples, a meaningful-zero clarification applied to the ratio definition, and unresolved source/release checks.
 
 ## Before release
 
