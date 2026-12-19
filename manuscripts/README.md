@@ -6,7 +6,7 @@ This area contains the developing book manuscripts. The first draft is [V01-C01 
 
 ## Before release
 
-1. Review [Project Bible v1.6](../governance/project-bible/current/Mathematics_Understood_Project_Bible_v1.6.md), [Independent Learning Architecture v1.2](../governance/self-study/INDEPENDENT_LEARNING_ARCHITECTURE_v1.2.md) and the [Mathematics in the World Framework](../governance/self-study/MATHEMATICS_IN_THE_WORLD_FRAMEWORK_v1.0.md).
+1. Review [Project Bible v1.6](../governance/project-bible/current/Mathematics_Understood_Project_Bible_v1.6.md), [Independent Learning Architecture v1.3](../governance/self-study/INDEPENDENT_LEARNING_ARCHITECTURE_v1.3.md) and the [Mathematics in the World Framework](../governance/self-study/MATHEMATICS_IN_THE_WORLD_FRAMEWORK_v1.0.md).
 2. Follow the [Self-Study Benchmark and Internal QA Protocol v1.0](../verification/self-study-quality/SELF_STUDY_BENCHMARK_AND_INTERNAL_QA_PROTOCOL_v1.0.md).
 3. Complete the four-map reconciliation, including full workbook review and the outcome-level mastery crosswalk.
 4. Verify every chapter's concept/outcome IDs, genuine prerequisites and repair routes.
