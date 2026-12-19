@@ -15,7 +15,7 @@ The register remains a working planning resource, not an approved final table of
 **Mathematical core.** The connection concerns arithmetic rules for positive quantities, debts (negative quantities), and zero. A modern lesson can state and justify the familiar integer rules:
 - `a + 0 = a` and `a - a = 0`;
 - `a + (-a) = 0`;
-- the product of two numbers with the same sign is positive, and with opposite signs is negative;
+- the product of two nonzero numbers with the same sign is positive, and with opposite signs is negative;
 - `a × 0 = 0`.
 
 It must separately state that division by zero is undefined in ordinary real-number arithmetic. In particular, no real number `q` satisfies `0 × q = 5`, and every real `q` satisfies `0 × q = 0`, so `0/0` cannot select a unique quotient.
