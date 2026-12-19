@@ -44,7 +44,7 @@ Do not say that Brahmagupta simply "invented zero", that he established every mo
 \quad\Longleftrightarrow\quad
 x=\frac25.
 ]
-Each equivalence is justified by adding (2x) to both sides and then subtracting (2) from both sides, followed by division by the nonzero coefficient (5).
+Each equivalence is justified by adding `2x` to both sides and then subtracting `2` from both sides, followed by division by the nonzero coefficient `5`.
 
 **Historical boundary.** Al-Khwarizmi's ninth-century treatise on *al-jabr wa'l-muqabala* is central to the history of algebra as a systematic discipline and to the history of the word "algebra". However, algebraic problem-solving traditions predate this work, including Babylonian and other traditions. The treatise used rhetorical procedures and geometric demonstrations rather than modern symbolic notation. Its importance should be explained without calling al-Khwarizmi the sole inventor of algebra.
 
