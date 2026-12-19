@@ -13,12 +13,12 @@ The register remains a working planning resource, not an approved final table of
 ## WCON-013 — Brahmagupta, zero and signed quantities
 
 **Mathematical core.** The connection concerns arithmetic rules for positive quantities, debts (negative quantities), and zero. A modern lesson can state and justify the familiar integer rules:
-- (a+0=a) and (a-a=0);
-- (a+(-a)=0);
+- `a + 0 = a` and `a - a = 0`;
+- `a + (-a) = 0`;
 - the product of two numbers with the same sign is positive, and with opposite signs is negative;
-- (a\cdot0=0).
+- `a × 0 = 0`.
 
-It must separately state that division by zero is undefined in ordinary real-number arithmetic. In particular, no real number (q) satisfies (0\cdot q=5), and every real (q) satisfies (0\cdot q=0), so (0/0) cannot select a unique quotient.
+It must separately state that division by zero is undefined in ordinary real-number arithmetic. In particular, no real number `q` satisfies `0 × q = 5`, and every real `q` satisfies `0 × q = 0`, so `0/0` cannot select a unique quotient.
 
 **Historical boundary.** MacTutor's specialist biography reports that Brahmagupta's *Brahmasphutasiddhanta* (628 CE) defined zero through subtracting a number from itself and gave rules for zero and debts/fortunes. The same source explicitly notes that his attempted division-by-zero rules do not match modern arithmetic, including the claim that zero divided by zero is zero. This is a useful historical case precisely because mathematical practice and later formal conventions are not identical.
 
@@ -35,15 +35,12 @@ Do not say that Brahmagupta simply "invented zero", that he established every mo
 ## WCON-014 — Algebra's historical development and al-Khwarizmi
 
 **Mathematical core.** Algebraic reasoning includes representing unknown quantities, transforming equations while preserving equivalence, and describing general relationships. A simple modern example is
-[
-3x+2=4-2x
-\quad\Longleftrightarrow\quad
-5x+2=4
-\quad\Longleftrightarrow\quad
-5x=2
-\quad\Longleftrightarrow\quad
-x=\frac25.
-]
+```text
+3x + 2 = 4 - 2x
+5x + 2 = 4
+5x = 2
+x = 2/5
+```
 Each equivalence is justified by adding `2x` to both sides and then subtracting `2` from both sides, followed by division by the nonzero coefficient `5`.
 
 **Historical boundary.** Al-Khwarizmi's ninth-century treatise on *al-jabr wa'l-muqabala* is central to the history of algebra as a systematic discipline and to the history of the word "algebra". However, algebraic problem-solving traditions predate this work, including Babylonian and other traditions. The treatise used rhetorical procedures and geometric demonstrations rather than modern symbolic notation. Its importance should be explained without calling al-Khwarizmi the sole inventor of algebra.
@@ -61,16 +58,15 @@ The Cambridge history chapter by J. L. Berggren situates medieval Islamic mathem
 
 ## WCON-015 — Frequency ratios and musical intervals
 
-**Mathematical core.** For two steady tones with frequencies (f_1) and (f_2), their frequency ratio can be written (f_2/f_1). In an octave, the upper frequency is twice the lower frequency: (f_2/f_1=2). A perfect fifth in a just-intonation example has ratio (3/2). In twelve-tone equal temperament, each semitone multiplies frequency by (2^{1/12}), so an octave comprises twelve equal logarithmic steps:
-[
-f_k=f_0,2^{k/12},\
-qquad k=0,1,\ldots,12.
-]
-The ratio after twelve steps is (2), since ((2^{1/12})^{12}=2).
+**Mathematical core.** For two steady tones with frequencies `f1` and `f2`, their frequency ratio is `f2/f1`. In an octave, the upper frequency is twice the lower frequency: `f2/f1 = 2`. A perfect fifth in a just-intonation example has ratio `3/2`. In twelve-tone equal temperament, each semitone multiplies frequency by `2^(1/12)`, so an octave comprises twelve equal logarithmic steps:
+```text
+f(k) = f(0) × 2^(k/12),  k = 0, 1, ..., 12
+```
+The ratio after twelve steps is `2`, since `(2^(1/12))^12 = 2`.
 
 **Critical qualification.** These are mathematical descriptions of specified tuning systems, not universal laws governing all musical cultures or all instruments. Just intonation and equal temperament are different ways of organising intervals. The numerical ratio alone does not explain musical beauty, consonance, preference or cultural meaning. Timbre, performance, context, tuning practice and auditory perception matter.
 
-**Internal check.** The equal-tempered formula is internally consistent: adjacent notes have the same frequency multiplier and twelve semitones produce an octave. If cents are introduced, define them as (1200\log_2(f_2/f_1)); do not mix a linear frequency difference with a logarithmic interval.
+**Internal check.** The equal-tempered formula is internally consistent: adjacent notes have the same frequency multiplier and twelve semitones produce an octave. If cents are introduced, define them as (`1200 × log2(f2/f1)`); do not mix a linear frequency difference with a logarithmic interval.
 
 **Sources**
 - University of Maryland, [Piano and Music](https://physics.umd.edu/hep/drew/music/) (introductory physics explanation; useful for string-frequency relationships, not a comprehensive musicological account).
@@ -81,7 +77,7 @@ The ratio after twelve steps is (2), since ((2^{1/12})^{12}=2).
 
 ## WCON-016 — Architecture, scale, symmetry and proportion
 
-**Mathematical core.** A scale drawing uses a constant ratio between drawing length and represented length. For example, at scale (1:100), a (3.6\text{ cm}) segment represents (360\text{ cm}=3.6\text{ m}), provided both lengths use compatible units. Symmetry can be described by transformations (such as reflection, rotation and translation) that preserve specified geometric properties. Tessellation asks whether shapes cover a plane without gaps or overlaps.
+**Mathematical core.** A scale drawing uses a constant ratio between drawing length and represented length. For example, at scale (1:100), a (`3.6 cm`) segment represents (`360 cm = 3.6 m`), provided both lengths use compatible units. Symmetry can be described by transformations (such as reflection, rotation and translation) that preserve specified geometric properties. Tessellation asks whether shapes cover a plane without gaps or overlaps.
 
 **Historical and cultural boundary.** The Metropolitan Museum of Art describes geometric decoration in Islamic art through repetition, symmetry and grids, while also tracing shapes and patterns to earlier Byzantine, Sasanian, Greek and Roman traditions and subsequent adaptation. This prevents the simplistic claim that geometric ornament originated in one culture or was caused by one religious rule. Peter Lu and Paul Steinhardt's 2007 *Science* paper argues for the use of girih-tile constructions in some medieval Islamic patterns and identifies quasi-crystalline-like examples. That is a specific scholarly argument about particular evidence, not proof that all such patterns used one method or that artisans possessed modern crystallographic theory.
 
