@@ -1,5 +1,7 @@
 # Decision log
 
+> **Current policy notice (15 December 2026):** Project Bible v1.6, Independent Learning Architecture v1.3 and the Self-Study Benchmark and Internal QA Protocol v1.0 govern current work. The dated October 2026 entries below are preserved historical records. Any references in those entries to learner testing, learner evidence, pilot learners or learner validation are superseded for current and future project work. The project does not recruit or test external learners, collect participant data, or require external usability studies as release gates. Do not treat old follow-up actions as active tasks. Reader-facing diagnostics, exercises, self-checks, hints, solutions and transfer tasks remain private instructional materials, not research instruments.
+
 ## 2026-10-19 — Dependency review batch 01: foundation to algebra
 
 - **Scope:** Review the 27 existing edges EDGE-029 through EDGE-055 connecting foundational numeracy to variables, expressions, equations, coordinates, graph literacy, rate/slope, functions, and linear systems.
@@ -69,3 +71,36 @@ Record consequential project decisions; do not rewrite history. Use the format b
 - **Automated structural results:** 104 concept clusters and 273 edges; no invalid endpoints, duplicate directed edges, directed cycles, or mismatches between Concept Inventory core prerequisite IDs and core-labelled edges. This is structural validation only, not evidence that the pedagogical sequencing is optimal.
 - **Review state:** Batch 3 supplies 12 AI-assisted preliminary classifications for the affected edges. Across all three batches, 47 edges have preliminary classifications and 226 remain unreviewed. Educator confirmation is pending; proposed diagnostic/transfer checks have not been run.
 - **Record:** [D-11 provisional implementation record](../curriculum/master-map/DECISION_PROPOSAL_CA001.md), [v0.3 workbook](../curriculum/master-map/Mathematics_Understood_Master_Curriculum_Map_v0.3.xlsx), and [v0.3 audit report](../curriculum/master-map/AUDIT_REPORT_v0.3.md).
+
+
+## 2026-12-06 — No external learner testing; community benchmark and internal QA
+
+- **Decision:** The project will not recruit or test external learners, conduct interviews or surveys, collect learner observations, or require external usability studies as release gates.
+- **Replacement method:** Discover recurring resource patterns through community recommendations and high-quality self-study materials, then combine those discovery signals with learning-science literature, mathematical/technical verification and documented internal reviews.
+- **Evidence boundary:** Popularity and votes indicate visibility or interest, not learning effectiveness. Internal simulated novice read-throughs are simulations, not real learner evidence. Do not claim learner testing, user validation, empirical efficacy, measured gains, retention or transfer outcomes without actual support.
+- **Reader-facing assessment:** Diagnostics, exercises, hints, full solutions, transfer tasks and private progress records remain core instructional materials. They are not research instruments and must not be submitted to the project.
+- **Governance:** Project Bible v1.6 and Independent Learning Architecture v1.3 supersede the learner-testing workflow for new work. Earlier learner-testing protocols and historical decision entries remain unchanged.
+- **Operating procedure:** [Self-Study Benchmark and Internal QA Protocol v1.0](../verification/self-study-quality/SELF_STUDY_BENCHMARK_AND_INTERNAL_QA_PROTOCOL_v1.0.md); initial scan: [6 December 2026](../verification/self-study-quality/COMMUNITY_AND_OPEN_RESOURCE_SCAN_2026-12-06.md).
+- **Status / review trigger:** Current project direction. Revisit only through an explicit project decision; do not silently reintroduce external testing through templates, pilots or release checklists.
+
+
+## 2026-12-07 — Reconcile four-map audit and operational architecture with no-external-testing policy
+
+- **Decision:** Keep Project Bible v1.6 as the governing charter and publish Independent Learning Architecture v1.3 as its current operational companion. v1.3 supersedes v1.2 for new work and makes the evidence boundary explicit: internal simulations and reader-facing exercises are not external learner studies.
+- **Audit correction:** Publish Four-Map Reconciliation Audit v0.2 as the active successor to v0.1. Preserve v0.1 unchanged. The successor replaces outdated references to learner testing with mathematical dependency analysis, source/domain review, internal simulated novice/adversarial review and specialist judgment where needed.
+- **No external testing:** Do not recruit participants, interview learners, run surveys, observe external learners using drafts, collect reader progress/work data or impose external usability studies as release gates. Diagnostics, quizzes, hints, solutions, self-checks and transfer tasks remain instructional content for readers' private use.
+- **Evidence boundary:** Community recommendations and popularity are discovery signals only. Keep them separate from direct resource inspection, learning-science evidence, mathematical verification, specialist review and project inference.
+- **Scope and limitations:** This is a governance/document consistency update. It does not recalculate the workbook, validate the 104 concept clusters or 273 edges, approve dependency classifications, review all 17 world-connection claims, or approve a manuscript. The reported workbook counts remain inherited from the existing v0.3 structural audit.
+- **Records:** README and curriculum/master-map index now point to the current architecture and audit. Historical v0.1 audit and learner-testing protocols remain unchanged and clearly superseded for new work.
+- **Review status:** Open for repository review; no automatic merge or release approval.
+
+
+## 2026-12-15 — Clarify historical learner-testing language in the decision log
+
+- **Decision:** Preserve all October 2026 decision entries verbatim as historical records, while making their superseded status explicit for current work.
+- **Reason:** Earlier entries contain instructions to obtain learner evidence, run pilot learner checks or conduct learner testing. Those instructions predate and conflict with the 6 December 2026 no-external-learner-testing decision.
+- **Current rule:** No participant recruitment, learner testing, interviews, surveys, external observations, collection of reader work/progress data or external usability studies. None is a release gate. Use internal mathematical, editorial, source, accessibility, technical and specialist review as appropriate.
+- **Reader-facing content:** Diagnostics, practice, quizzes, self-checks, hints, answer keys, worked solutions, transfer tasks and private progress records remain instructional content for future readers. Do not collect them as research data.
+- **Historical handling:** No October entry has been deleted or silently rewritten. The notice at the top of this log clarifies that superseded actions are not active instructions.
+- **Governing sources:** Project Bible v1.6; Independent Learning Architecture v1.3; Self-Study Benchmark and Internal QA Protocol v1.0.
+- **Status:** Current clarification; no external learner activity was conducted or proposed.

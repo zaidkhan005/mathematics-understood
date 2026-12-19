@@ -1,5 +1,15 @@
-# Verification system
+# Verification and internal QA
 
-A correct-looking explanation is not evidence of correctness. Track significant claims and their assumptions; select checking methods suited to claim type; preserve exact sources and reproducible checks; and record unresolved issues. High-severity defects block release.
+A correct-looking explanation is not evidence of correctness. Track significant claims and assumptions; select checking methods suited to claim type; preserve exact sources and reproducible checks; and record unresolved issues. High-severity defects block release.
 
-Use separate but linked records for: claims, sources, mathematical/computational checks, peer reviews, visual checks, and learner pilots. LLM review can find potential errors but should not be treated as independent confirmation when it repeats the same reasoning.
+## Current operating standard
+
+The 7 December 2026 [governance consistency review](self-study-quality/GOVERNANCE_CONSISTENCY_REVIEW_2026-12-07.md) records the current policy reconciliation, checks performed and remaining limitations.
+
+Use [Self-Study Benchmark and Internal QA Protocol v1.0](self-study-quality/SELF_STUDY_BENCHMARK_AND_INTERNAL_QA_PROTOCOL_v1.0.md) for resource discovery, mathematical checking, instructional review, simulated novice/adversarial review, source verification, accessibility and technical checks.
+
+Use separate but linked records for claims and source provenance; mathematical derivations, proof and computational checks; instructional design reviews; visual/accessibility/rendering checks; peer or specialist reviews; defect severity, revision history and regression checks.
+
+An internal simulated novice read-through is not a real learner study. The project does not recruit participants, collect learner observations or require external learner testing. Reader-facing diagnostics, exercises and progress logs remain for private self-study; do not collect them as research data.
+
+LLM review can identify possible errors but is not independent confirmation when it repeats the same reasoning. Record exactly what was checked, by whom, how, and what remains uncertain.
