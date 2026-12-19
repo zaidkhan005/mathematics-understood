@@ -20,6 +20,13 @@ It is distinct from the prerequisite graph. A context connection does not mean a
 9. Mark uncertain, illustrative or synthetic data clearly.
 10. Do not treat an application as a mandatory prerequisite unless the curriculum separately justifies that dependency.
 
+## Desk-review records
+
+- [Batch 03: WCON-009 to WCON-012](WCONNECTIONS_DESK_REVIEW_BATCH_03_v0.1.md) — preliminary internal review; entries remain SOURCED.
+- [Batch 04: WCON-013 to WCON-016](WCONNECTIONS_DESK_REVIEW_BATCH_04_v0.1.md) — preliminary internal review; entries remain SOURCED.
+
+Desk review is not specialist approval, manuscript approval, or evidence of learning effectiveness. No external learner testing is conducted or required.
+
 ## Current entries
 
 The v0.1 register includes 17 sourced candidates: measurement and SI units; map scale; motion graphs; projectile models; waves; tides; radioactive decay; population growth; compound interest; AC-circuit phasors; modular arithmetic in cryptography; Indian positional numerals; Brahmagupta and zero; the history of algebra; music and frequency ratios; architecture; and derivatives as rates of change.
