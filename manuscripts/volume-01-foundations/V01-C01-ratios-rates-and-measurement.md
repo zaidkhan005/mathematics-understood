@@ -1195,6 +1195,52 @@ The recipe needs **8 cups of water**, making **28 cups in total**.
 
 ---
 
+### Task 19 — Check a scale answer before accepting it
+
+A map has a representative fraction of 1:25,000. The straight-line distance between two points measures 3.2 cm on the map.
+
+A student calculates the represented ground distance as 80 m.
+
+1. Estimate the ground distance before doing the full calculation.
+2. Calculate the represented straight-line distance in metres.
+3. Explain whether the student's answer is reasonable and identify a likely conversion error.
+
+**Hints**
+
+- H1: At 1:25,000, 1 cm on the map represents 25,000 cm on the ground.
+- H2: Convert 25,000 cm into metres. Remember that 100 cm, not 1,000 cm, make 1 m.
+- H3: Each centimetre on the map represents 250 m. Since 3.2 cm is a little more than 3 cm, expect a result a little above 750 m.
+- H4: Calculate \(3.2\times250\). Then compare that result with 80 m.
+
+**Solution**
+
+At 1:25,000:
+
+\[
+1\text{ cm on map}=25{,}000\text{ cm on ground}.
+\]
+
+Convert the ground distance represented by 1 cm:
+
+\[
+25{,}000\text{ cm}\times\frac{1\text{ m}}{100\text{ cm}}
+=250\text{ m}.
+\]
+
+So 3.2 cm represents:
+
+\[
+3.2\times250\text{ m}=800\text{ m}.
+\]
+
+The represented straight-line distance is **800 m** (or 0.8 km).
+
+The student's 80 m is not reasonable: it is ten times too small. The estimate already suggests a distance near 800 m, because 3.2 cm is slightly more than 3 cm and each centimetre represents 250 m. A likely error is dividing 25,000 cm by 1,000 instead of 100 when converting centimetres to metres.
+
+The check illustrates two safeguards: convert units with the correct factor, and estimate the scale of the answer before accepting a numerical result.
+
+---
+
 ## 11. Cumulative mastery check
 
 Do not judge mastery from one correct calculation. A reader should be able to explain the idea, choose the right method and interpret the result in a new setting.
@@ -1317,11 +1363,11 @@ The mathematical explanations and worked examples in this chapter are original i
 
 ### Checks performed in this draft
 
-- Rechecked the arithmetic in the instructional worked examples and all 18 closed practice tasks.
-- Ran a separate arithmetic cross-check across 40 numerical answer claims/examples, including the cumulative mastery answers; no discrepancy was found.
+- Rechecked the arithmetic in the instructional worked examples and all 19 closed practice tasks; Task 19 was added in the 20 December reasonableness-check addendum.
+- The 8 December audit recorded a separate arithmetic cross-check across 40 numerical answer claims/examples, including cumulative mastery answers; the added Task 19 is separately checked in the 20 December addendum.
 - Checked that the conversion factors are oriented to cancel the intended units.
 - Checked the dimensional form of km/h to m/s conversion.
-- Checked the map-scale calculations at 1:50,000 and 1:25,000.
+- Checked the map-scale calculations at 1:50,000 and 1:25,000, including the 3.2 cm at 1:25,000 reasonableness task added on 20 December.
 - Checked the distinction between part-to-part and part-to-whole ratios.
 - Checked the distinction between unitless same-kind comparisons and rates that retain units.
 - Conducted one internal simulated novice-style read-through using the stated entry profile. This editorial simulation looked for undefined terms, hidden prerequisite steps and unexplained transitions; it involved no actual learner and is not learner feedback.
