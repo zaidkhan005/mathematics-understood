@@ -4,7 +4,7 @@
 **Version:** 1.0  
 **Status:** Current operating protocol  
 **Adopted:** 6 December 2026  
-**Governing documents:** Project Bible v1.6; Independent Learning Architecture v1.2
+**Governing documents:** Project Bible v1.6; Independent Learning Architecture v1.3
 
 ## 1. Purpose
 
@@ -73,7 +73,7 @@ Keep these categories separate:
 
 Do not treat sentiment, votes, downloads, page views, rankings or testimonials as causal learning evidence. For research, record publication date, design, population, mathematical domain, intervention, outcomes, limitations and implications. Prefer original papers, systematic reviews, meta-analyses and authoritative consensus reports. Do not generalise results across age groups, subjects or classroom/independent-study settings without justification.
 
-See Project Bible v1.6 §15 and the evidence register in Independent Learning Architecture v1.2 §12.
+See Project Bible v1.6 §15 and the evidence register in Independent Learning Architecture v1.3 §12.
 
 ## 5. Internal QA workflow
 
