@@ -13,7 +13,8 @@ This pass addresses the two notation defects explicitly identified by the 16 Dec
 
 1. Replaced the malformed area expression `4left(\frac12 ab\right)=2ab` with `4(\frac12 ab)=2ab`, avoiding a missing TeX command introducer and unnecessary delimiter sizing.
 2. Corrected all nine unescaped square-root command occurrences to `\sqrt{...}` in examples, worked solutions and the internal QA record.
-3. Rewrote the central-angle explanation to specify that the two angles meeting at each central vertex are complementary acute angles from the same right triangle. Their sum is therefore exactly `90^\circ`. Together with four equal inner sides of length `c`, this establishes that the central quadrilateral is a square.
+3. Restored the missing TeX backslash before `ne` in the non-example, so the source now contains `13\\ne16=4^2` rather than a line break followed by `e16=4^2`.
+4. Rewrote the central-angle explanation to specify that the two angles meeting at each central vertex are complementary acute angles from the same right triangle. Their sum is therefore exactly `90^\circ`. Together with four equal inner sides of length `c`, this establishes that the central quadrilateral is a square.
 
 ## Reconciliation of earlier audit finding
 
@@ -26,7 +27,7 @@ The fetched manuscript source contained the complete non-example relation `2^2+3
 - Confirmed zero occurrences of unescaped `sqrt{` remain.
 - Confirmed nine escaped `\sqrt{` occurrences are present.
 - Confirmed the revised proof explicitly names complementary acute angles from the same right triangle.
-- Confirmed the non-example relation remains present in full.
+- Confirmed the non-example now contains a single TeX command introducer before `ne` and no line break before `e16`.
 - Confirmed the manuscript still includes the theorem hypothesis, area argument, three worked applications, eight practice questions, graduated hints and complete solutions by source inspection.
 
 ## Not performed
