@@ -80,3 +80,11 @@ Record consequential project decisions; do not rewrite history. Use the format b
 - **Governance:** Project Bible v1.6 and Independent Learning Architecture v1.2 supersede the learner-testing workflow for new work. Earlier learner-testing protocols and historical decision entries remain unchanged.
 - **Operating procedure:** [Self-Study Benchmark and Internal QA Protocol v1.0](../verification/self-study-quality/SELF_STUDY_BENCHMARK_AND_INTERNAL_QA_PROTOCOL_v1.0.md); initial scan: [6 December 2026](../verification/self-study-quality/COMMUNITY_AND_OPEN_RESOURCE_SCAN_2026-12-06.md).
 - **Status / review trigger:** Current project direction. Revisit only through an explicit project decision; do not silently reintroduce external testing through templates, pilots or release checklists.
+
+
+## 2026-12-21 — Align governance PR with Architecture v1.3
+
+- **Change:** Added the current Independent Learning Architecture v1.3 to the no-external-learner-testing governance branch and updated active README and QA-protocol references from v1.2 to v1.3.
+- **Reason:** PR #9 had already introduced v1.3 on a separate branch. The governance PR must not point readers to the superseded v1.2 while describing the current policy.
+- **Preservation:** Architecture v1.2 remains unchanged as the preceding version. No historical learner-testing protocol was deleted or rewritten.
+- **Checks:** Re-fetched the v1.3 source from PR #9 branch; copied it byte-for-byte; checked active reference strings in the updated files. No learner testing or workbook-cell audit was performed.
