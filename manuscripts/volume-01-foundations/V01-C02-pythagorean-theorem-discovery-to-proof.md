@@ -113,7 +113,7 @@ The arrangement can be described without relying on a picture:
 - The large square has side length (a+b).
 - Along each outer side, one leg of length (a) and one leg of length (b) fit exactly, so the four triangles fit against the boundary.
 - The four inner boundary segments are the hypotenuses. Each has length (c).
-- At each corner of the central region, the two acute angles of neighbouring right triangles meet. The acute angles of a right triangle add to (90^circ), so each central angle is (90^circ).
+- At each corner of the central region, the arrangement places together one acute angle from a right triangle and its complementary acute angle from that same right triangle. If those angles are (\alpha) and (\beta), the angle sum in that right triangle gives (\alpha+\beta=90^\circ). Thus each central angle is a right angle. The four inner boundary segments are hypotenuses of congruent triangles, so each has length (c). The central region therefore has four equal sides and four right angles: it is a square.
 - The central region therefore has four equal sides of length (c) and four right angles. It is a square, with area (c^2).
 
 This angle check matters. Four equal sides alone would establish a rhombus, not necessarily a square.
@@ -197,7 +197,7 @@ A right triangle has legs (6) cm and (8) cm. Find its hypotenuse.
 **Step 4 — take the positive square root.**
 
 [
-c=sqrt{100}=10	ext{ cm}.
+c=\sqrt{100}=10	ext{ cm}.
 ]
 
 A side length is positive, so we take the positive root. The answer is (10) cm.
@@ -221,7 +221,7 @@ b^2=144
 ]
 
 [
-b=sqrt{144}=12	ext{ m}.
+b=\sqrt{144}=12	ext{ m}.
 ]
 
 We use the positive root because a length is positive. Check: (5^2+12^2=25+144=169=13^2).
@@ -237,7 +237,7 @@ d^2=9^2+12^2=81+144=225.
 ]
 
 [
-d=sqrt{225}=15	ext{ m}.
+d=\sqrt{225}=15	ext{ m}.
 ]
 
 The straight diagonal is (15) m. This is not necessarily the length of a path that follows the garden's edges: that route would be (9+12=21) m.
@@ -319,7 +319,7 @@ The relation holds. The triple satisfies the numerical equation. This calculatio
 c^2=9^2+12^2=81+144=225.
 ]
 
-Thus (c=sqrt{225}=15) cm. The positive root is used because (c) is a length.
+Thus (c=\sqrt{225}=15) cm. The positive root is used because (c) is a length.
 
 **4.** Let (b) be the missing leg:
 
@@ -343,7 +343,7 @@ The check is (15^2+8^2=225+64=289=17^2).
 6^2+8^2=36+64=100=10^2.
 ]
 
-Therefore the hypotenuse is (sqrt{100}=10).
+Therefore the hypotenuse is (\sqrt{100}=10).
 
 **6.** The completed proof structure is:
 
@@ -362,7 +362,7 @@ d^2=48^2+36^2=2304+1296=3600.
 ]
 
 [
-d=sqrt{3600}=60	ext{ cm}.
+d=\sqrt{3600}=60	ext{ cm}.
 ]
 
 The result is longer than either side, as expected.
@@ -409,9 +409,9 @@ No historical priority or invention claim is made. The mathematical argument sta
   - (5^2+12^2=13^2);
   - (6^2+8^2=10^2);
   - (7^2+24^2=25^2);
-  - (sqrt{9^2+12^2}=15);
-  - (sqrt{17^2-8^2}=15);
-  - (sqrt{48^2+36^2}=60).
+  - (\sqrt{9^2+12^2}=15);
+  - (\sqrt{17^2-8^2}=15);
+  - (\sqrt{48^2+36^2}=60).
 - Checked that all missing-side solutions select the positive root because lengths are positive.
 - Checked the distinction between length units and area units in the exposition and solutions.
 - Included a rotated-triangle identification task, a non-example/error diagnosis, a proof-reconstruction task and contextual transfer.
