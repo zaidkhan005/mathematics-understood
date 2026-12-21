@@ -131,7 +131,7 @@ A_{	ext{large}}=(a+b)^2.
 Each right triangle has area (rac12 ab). Four such triangles have total area
 
 [
-4left(rac12 abight)=2ab.
+4(\frac12 ab)=2ab.
 ]
 
 The central square has area (c^2). The four triangles and the central square exactly fill the large square without overlap, so
