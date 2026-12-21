@@ -35,7 +35,7 @@ The three triples ((3,4,5)), ((5,12,13)), and ((6,8,10)) satisfy a common relati
 But not every triple does. For example,
 
 [
-2^2+3^2=4+9=13\\ne16=4^2.
+2^2+3^2=4+9=13\ne16=4^2.
 ]
 
 The examples suggest a question, not yet a universal conclusion:
