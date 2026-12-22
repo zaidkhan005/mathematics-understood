@@ -72,7 +72,7 @@ The labels describe roles, not positions. The hypotenuse is not always drawn hor
 The square of a number is the number multiplied by itself:
 
 [
-a^2=a	imes a.
+a^2=a\times a.
 ]
 
 For example, (7^2=49). The area of a square of side (7) units is (49) square units. Thus the expression (a^2) can represent the area of a square whose side length is (a).
@@ -80,19 +80,19 @@ For example, (7^2=49). The area of a square of side (7) units is (49) square uni
 The area of a triangle is
 
 [
-A=rac12 bh,
+A=\frac12 bh,
 ]
 
-where (b) is a chosen base and (h) is the perpendicular height to that base. In a right triangle, the two legs can serve as base and height, so its area is (rac12 ab).
+where (b) is a chosen base and (h) is the perpendicular height to that base. In a right triangle, the two legs can serve as base and height, so its area is (\frac12 ab).
 
-**Check yourself:** If a square has side (4) cm, its area is (16	ext{ cm}^2), not (16	ext{ cm}). Length and area have different units.
+**Check yourself:** If a square has side (4) cm, its area is (16\text{ cm}^2), not (16\text{ cm}). Length and area have different units.
 
 ## 4. The Pythagorean theorem
 
 **Theorem.** If a right triangle has perpendicular leg lengths (a) and (b), and hypotenuse length (c), then
 
 [
-oxed{a^2+b^2=c^2}.
+\boxed{a^2+b^2=c^2}.
 ]
 
 The condition “right triangle” is part of the theorem. The equation is not a general rule for the three side lengths of every triangle.
@@ -122,12 +122,12 @@ This angle check matters. Four equal sides alone would establish a rhombus, not 
 The side length is (a+b), so
 
 [
-A_{	ext{large}}=(a+b)^2.
+A_{\text{large}}=(a+b)^2.
 ]
 
 ### Method 2: add the areas of the pieces
 
-Each right triangle has area (rac12 ab). Four such triangles have total area
+Each right triangle has area (\frac12 ab). Four such triangles have total area
 
 [
 4(\frac12 ab)=2ab.
@@ -136,7 +136,7 @@ Each right triangle has area (rac12 ab). Four such triangles have total area
 The central square has area (c^2). The four triangles and the central square exactly fill the large square without overlap, so
 
 [
-A_{	ext{large}}=2ab+c^2.
+A_{\text{large}}=2ab+c^2.
 ]
 
 ### Equate the two expressions
@@ -156,7 +156,7 @@ a^2+2ab+b^2=2ab+c^2.
 Subtract (2ab) from both sides:
 
 [
-oxed{a^2+b^2=c^2}.
+\boxed{a^2+b^2=c^2}.
 ]
 
 That is the Pythagorean theorem.
@@ -166,7 +166,7 @@ That is the Pythagorean theorem.
 The argument did not depend on choosing particular numerical side lengths. It used only facts that hold for every right triangle:
 
 1. the four copies are congruent;
-2. each triangle has area (rac12 ab);
+2. each triangle has area (\frac12 ab);
 3. the central square has side length (c) and right angles;
 4. the pieces partition a square of side (a+b);
 5. equal areas can be expressed and equated.
@@ -196,7 +196,7 @@ A right triangle has legs (6) cm and (8) cm. Find its hypotenuse.
 **Step 4 — take the positive square root.**
 
 [
-c=\sqrt{100}=10	ext{ cm}.
+c=\sqrt{100}=10\text{ cm}.
 ]
 
 A side length is positive, so we take the positive root. The answer is (10) cm.
@@ -220,7 +220,7 @@ b^2=144
 ]
 
 [
-b=\sqrt{144}=12	ext{ m}.
+b=\sqrt{144}=12\text{ m}.
 ]
 
 We use the positive root because a length is positive. Check: (5^2+12^2=25+144=169=13^2).
@@ -236,7 +236,7 @@ d^2=9^2+12^2=81+144=225.
 ]
 
 [
-d=\sqrt{225}=15	ext{ m}.
+d=\sqrt{225}=15\text{ m}.
 ]
 
 The straight diagonal is (15) m. This is not necessarily the length of a path that follows the garden's edges: that route would be (9+12=21) m.
@@ -331,7 +331,7 @@ b^2=289-64=225
 ]
 
 [
-b=15	ext{ cm}.
+b=15\text{ cm}.
 ]
 
 The check is (15^2+8^2=225+64=289=17^2).
@@ -347,7 +347,7 @@ Therefore the hypotenuse is (\sqrt{100}=10).
 **6.** The completed proof structure is:
 
 - Large square: ((a+b)^2).
-- One triangle: (rac12 ab); four triangles: (2ab).
+- One triangle: (\frac12 ab); four triangles: (2ab).
 - Central square: (c^2).
 - Equate: ((a+b)^2=2ab+c^2).
 - Expand and subtract (2ab): (a^2+b^2=c^2).
@@ -361,7 +361,7 @@ d^2=48^2+36^2=2304+1296=3600.
 ]
 
 [
-d=\sqrt{3600}=60	ext{ cm}.
+d=\sqrt{3600}=60\text{ cm}.
 ]
 
 The result is longer than either side, as expected.
