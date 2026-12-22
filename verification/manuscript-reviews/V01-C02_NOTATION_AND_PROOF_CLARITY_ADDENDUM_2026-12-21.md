@@ -30,6 +30,25 @@ The fetched manuscript source contained the complete non-example relation `2^2+3
 - Confirmed the non-example now contains a single TeX command introducer before `ne` and no line break before `e16`.
 - Confirmed the manuscript still includes the theorem hypothesis, area argument, three worked applications, eight practice questions, graduated hints and complete solutions by source inspection.
 
+## Additional source-integrity pass — 22 December 2026
+
+A second fetch of the corrected manuscript exposed 17 non-newline ASCII control characters left in the source. They had replaced TeX command introducers in ordinary commands, including `\\times`, `\\frac`, `\\text` and `\\boxed`. These defects were not included in the earlier targeted count.
+
+Corrections made in the manuscript:
+
+- Restored 1 multiplication command (`\\times`).
+- Restored 5 fraction commands (`\\frac`).
+- Restored 9 text commands (`\\text`).
+- Restored 2 boxed-equation commands (`\\boxed`).
+
+Exact post-update source checks:
+
+- Scanned the complete fetched manuscript for ASCII control characters other than line feed and carriage return: **0 found**.
+- Confirmed the multiplication, fraction, text, boxed-equation and large-area commands are present with literal TeX backslashes.
+- Re-fetched the file after the update and confirmed the new blob SHA.
+
+This was a source-integrity and notation-token check, not a TeX compilation or rendered-output check.
+
 ## Not performed
 
 - No PDF/EPUB or website rendering test.
