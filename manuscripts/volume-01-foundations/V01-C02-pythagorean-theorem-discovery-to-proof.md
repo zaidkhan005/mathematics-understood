@@ -110,10 +110,13 @@ Imagine a large square whose side length is (a+b). Place four congruent copies o
 The arrangement can be described without relying on a picture:
 
 - The large square has side length (a+b).
-- Along each outer side, one leg of length (a) and one leg of length (b) fit exactly, so the four triangles fit against the boundary.
+- Each outer side is made up of one leg of length (a) and one leg of length (b).
 - The four inner boundary segments are the hypotenuses. Each has length (c).
-- At each corner of the central region, the arrangement places together one acute angle from a right triangle and its complementary acute angle from that same right triangle. If those angles are (\alpha) and (\beta), the angle sum in that right triangle gives (\alpha+\beta=90^\circ). Thus each central angle is a right angle. The four inner boundary segments are hypotenuses of congruent triangles, so each has length (c). The central region therefore has four equal sides and four right angles: it is a square.
-- The central region therefore has four equal sides of length (c) and four right angles. It is a square, with area (c^2).
+- At every central vertex, one acute angle and its complementary acute angle meet. If they are (\\alpha) and (\\beta), then (\\alpha+\\beta=90^\\circ), because the two acute angles of a right triangle sum to (90^\\circ). Thus every central angle is a right angle. The four inner sides all have length (c), so the central region is a square of area (c^2).
+
+![Four congruent right triangles sit at the corners of a large square of side a+b. Their hypotenuses form a central square of side c, and each central angle is 90 degrees.](../../assets/visuals/V01-C02-FIG01-pythagorean-area-rearrangement.svg)
+
+**Read the diagram carefully:** the four blue triangles are congruent. Their legs lie along the outer boundary, and their hypotenuses form the four sides of the yellow central square. The central square is not assumed merely because its four sides are equal: the complementary-angle argument above establishes that all four of its angles are right angles.
 
 This angle check matters. Four equal sides alone would establish a rhombus, not necessarily a square.
 
