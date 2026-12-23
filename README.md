@@ -7,7 +7,7 @@
 ## Governing project direction
 
 - **Project Bible:** [Version 1.6](governance/project-bible/current/Mathematics_Understood_Project_Bible_v1.6.md) — independent self-study, world-connected mathematics and internal quality assurance.
-- **Operational architecture:** [Independent Learning Architecture v1.3](governance/self-study/INDEPENDENT_LEARNING_ARCHITECTURE_v1.2.md).
+- **Operational architecture:** [Independent Learning Architecture v1.3](governance/self-study/INDEPENDENT_LEARNING_ARCHITECTURE_v1.3.md).
 - **World-connection standard:** [Mathematics in the World Framework v1.0](governance/self-study/MATHEMATICS_IN_THE_WORLD_FRAMEWORK_v1.0.md).
 - **Self-study benchmark and QA:** [Internal protocol v1.0](verification/self-study-quality/SELF_STUDY_BENCHMARK_AND_INTERNAL_QA_PROTOCOL_v1.0.md).
 - **Initial resource landscape:** [Community and Open Resource Scan, 6 December 2026](verification/self-study-quality/COMMUNITY_AND_OPEN_RESOURCE_SCAN_2026-12-06.md).
