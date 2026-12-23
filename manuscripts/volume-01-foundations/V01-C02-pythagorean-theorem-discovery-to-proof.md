@@ -114,7 +114,7 @@ The arrangement can be described without relying on a picture:
 - The four inner boundary segments are the hypotenuses. Each has length (c).
 - At every central vertex, one acute angle and its complementary acute angle meet. If they are (\\alpha) and (\\beta), then (\\alpha+\\beta=90^\\circ), because the two acute angles of a right triangle sum to (90^\\circ). Thus every central angle is a right angle. The four inner sides all have length (c), so the central region is a square of area (c^2).
 
-![Four congruent right triangles arranged inside a square of side a+b; their hypotenuses form a central square of side c. The four outer corner angles are right angles.](../../assets/visuals/V01-C02-FIG01-pythagorean-area-rearrangement.svg)
+![Four congruent right triangles sit at the corners of a large square of side a+b. Their hypotenuses form a central square of side c, and each central angle is 90 degrees.](../../assets/visuals/V01-C02-FIG01-pythagorean-area-rearrangement.svg)
 
 **Read the diagram carefully:** the four blue triangles are congruent. Their legs lie along the outer boundary, and their hypotenuses form the four sides of the yellow central square. The central square is not assumed merely because its four sides are equal: the complementary-angle argument above establishes that all four of its angles are right angles.
 
