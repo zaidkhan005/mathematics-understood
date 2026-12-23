@@ -50,7 +50,7 @@ The four triangles are placed at the four outer corners. Their legs lie on the b
 The area identity represented by the diagram is:
 
 [
-(a+b)^2=4left(rac12 abight)+c^2
+(a+b)^2=4left(\fracrac12 abight)+c^2
 =2ab+c^2.
 ]
 
