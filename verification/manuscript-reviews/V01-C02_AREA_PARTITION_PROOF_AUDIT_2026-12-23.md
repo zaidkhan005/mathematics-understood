@@ -43,7 +43,7 @@ The four triangle polygons are:
 - ((590,575),(278,575),(590,367))
 - ((70,575),(70,263),(278,575))
 
-Each has perpendicular leg lengths (312) and (208). Thus each triangle is right-angled and congruent to the other three by the leg-leg correspondence for right triangles (equivalently, all four are copies of the same right triangle).
+Each has perpendicular leg lengths (312) and (208). Thus each triangle is right-angled and congruent to the other three by SAS: the corresponding perpendicular legs are equal and the included angle is 90°.
 
 The central polygon is
 
@@ -137,7 +137,17 @@ The proof is valid provided the lesson makes all of these dependencies explicit:
 
 The current lesson's complementary-angle explanation addresses item 5. The SVG's polygon coordinates and area check address items 1–6 at source level. The algebra in item 7 is exact.
 
-## 6. QA performed
+
+## 6. Additional release-contract findings
+
+Two gaps remain outside the area-partition identity itself:
+
+1. **The converse is absent.** A search of the complete current V01-C02 manuscript found no converse statement or proof. The proposed v0.1 scope for this unit explicitly calls for a converse/boundary discussion. Add a clearly bounded treatment before claiming the chapter satisfies that scope: for a triangle with side lengths (a,b,c), with (c) the longest side, explain that (a^2+b^2=c^2) implies the angle opposite (c) is a right angle (using the converse of the Pythagorean theorem, e.g. a construction plus SSS congruence or the cosine rule, with prerequisites stated). Do not silently imply that the forward theorem alone establishes the converse.
+2. **Math-markup convention is unresolved.** The manuscript source uses square-bracketed display expressions and parenthesized inline expressions around mathematical notation. No TeX/Markdown math renderer or publication build was run in this audit. Confirm the actual publication toolchain supports this convention, or normalize expressions to the project's supported math delimiters and inspect the rendered output.
+
+These are release-scope and publication-format findings, not counterexamples to the area proof audited above.
+
+## 7. QA performed
 
 - Re-fetched the current manuscript and SVG from the PR #22 head branch before this audit.
 - Recomputed all four triangle leg lengths from the SVG coordinates.
@@ -149,7 +159,7 @@ The current lesson's complementary-angle explanation addresses item 5. The SVG's
 - Re-derived the symbolic area identity and final theorem.
 - Checked the lesson's stated complementary-angle justification against the diagram's geometry.
 
-## 7. Not performed / limitations
+## 8. Not performed / limitations
 
 - No browser rendering, print-size visual inspection, PDF/EPUB export or screen-reader test.
 - No TeX compilation, automated link check, repository build or CI run.
@@ -159,6 +169,6 @@ The current lesson's complementary-angle explanation addresses item 5. The SVG's
 
 Coordinate and area checks do not verify final rendered appearance, accessibility, or pedagogical effectiveness.
 
-## 8. Disposition
+## 9. Disposition
 
 **Targeted source-level geometry and proof-logic checks: pass.** No mathematical defect was found in the area identity or in the exact coordinate construction. The chapter remains **not publication-approved** pending rendered-format inspection, curriculum crosswalk, broader chapter QA and appropriate human specialist review.
