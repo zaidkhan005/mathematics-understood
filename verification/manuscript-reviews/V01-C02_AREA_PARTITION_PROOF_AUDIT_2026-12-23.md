@@ -10,15 +10,15 @@
 
 For a Euclidean right triangle with positive perpendicular legs (a,b) and hypotenuse (c), the area-rearrangement diagram supports
 
-[
+\[
 (a+b)^2=4\left(\frac{ab}{2}\right)+c^2,
-]
+\]
 
 and therefore
 
-[
+\[
 a^2+b^2=c^2.
-]
+\]
 
 The audit checks that the particular SVG coordinates encode four congruent right triangles and a central square that exactly partition the outer square. It does not treat the diagram alone as a proof; the text must also explain the right-angle and area-equality reasoning.
 
@@ -26,15 +26,15 @@ The audit checks that the particular SVG coordinates encode four congruent right
 
 The SVG outer square has vertices
 
-[
+\[
 (70,55), (590,55), (590,575), (70,575).
-]
+\]
 
 Its side length is
 
-[
+\[
 590-70=575-55=520=312+208.
-]
+\]
 
 The four triangle polygons are:
 
@@ -47,29 +47,29 @@ Each has perpendicular leg lengths (312) and (208). Thus each triangle is right-
 
 The central polygon is
 
-[
+\[
 (382,55), (590,367), (278,575), (70,263).
-]
+\]
 
 ## 3. Central-square check
 
 Its consecutive side vectors are
 
-[
+\[
 (208,312), (-312,208), (-208,-312), (312,-208).
-]
+\]
 
 Every side has squared length
 
-[
+\[
 208^2+312^2=43,264+97,344=140,608.
-]
+\]
 
 The dot product of the first two consecutive side vectors is
 
-[
+\[
 208(-312)+312(208)=0.
-]
+\]
 
 The same equality holds at each vertex by the fourfold rotational symmetry visible in the listed vectors. Hence all four sides are equal and each interior angle is a right angle: the central quadrilateral is a square. Its side is the common hypotenuse length (c), so its area is (c^2).
 
@@ -79,49 +79,49 @@ An equivalent angle argument for the prose is that each central angle is the sum
 
 One triangle has area
 
-[
+\[
 \frac12(312)(208)=32,448.
-]
+\]
 
 The four triangles therefore have total area
 
-[
+\[
 4(32,448)=129,792.
-]
+\]
 
 The central square area, independently computed from its side vectors, is
 
-[
+\[
 140,608.
-]
+\]
 
 Their sum is
 
-[
+\[
 129,792+140,608=270,400.
-]
+\]
 
 The outer square area is
 
-[
+\[
 520^2=270,400.
-]
+\]
 
 Thus the component areas sum exactly to the outer-square area. The SVG's four triangle polygons and central polygon share their boundary segments and lie within the outer square; the coordinate construction and exact area equality support the stated no-gap/no-overlap partition. This is a source-coordinate check, not a substitute for visual rendering.
 
 The same identity in symbolic side lengths is
 
-[
+\[
 (a+b)^2=4\left(\frac12 ab\right)+c^2.
-]
+\]
 
 Expanding and subtracting (2ab) gives
 
-[
+\[
 a^2+2ab+b^2=2ab+c^2
 \quad\Longrightarrow\quad
 \boxed{a^2+b^2=c^2}.
-]
+\]
 
 ## 5. Proof-logic review
 
