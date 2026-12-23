@@ -6,7 +6,7 @@ This area is reserved for future book and chapter manuscripts. The project is es
 
 ## Before drafting
 
-1. Review [Project Bible v1.6](../governance/project-bible/current/Mathematics_Understood_Project_Bible_v1.6.md), [Independent Learning Architecture v1.2](../governance/self-study/INDEPENDENT_LEARNING_ARCHITECTURE_v1.2.md) and the [Mathematics in the World Framework](../governance/self-study/MATHEMATICS_IN_THE_WORLD_FRAMEWORK_v1.0.md).
+1. Review [Project Bible v1.6](../governance/project-bible/current/Mathematics_Understood_Project_Bible_v1.6.md), [Independent Learning Architecture v1.3](../governance/self-study/INDEPENDENT_LEARNING_ARCHITECTURE_v1.3.md) and the [Mathematics in the World Framework](../governance/self-study/MATHEMATICS_IN_THE_WORLD_FRAMEWORK_v1.0.md).
 2. Follow the [Self-Study Benchmark and Internal QA Protocol v1.0](../verification/self-study-quality/SELF_STUDY_BENCHMARK_AND_INTERNAL_QA_PROTOCOL_v1.0.md) and inspect the [initial resource scan](../verification/self-study-quality/COMMUNITY_AND_OPEN_RESOURCE_SCAN_2026-12-06.md).
 3. Complete the [four-map reconciliation audit](../curriculum/master-map/FOUR_MAP_RECONCILIATION_AUDIT_v0.1.md), including full workbook review and outcome-level mastery crosswalk.
 4. Resolve exact concept/outcome IDs, prerequisites and repair routes for the [three prototype briefs](../curriculum/pilots/README.md).
