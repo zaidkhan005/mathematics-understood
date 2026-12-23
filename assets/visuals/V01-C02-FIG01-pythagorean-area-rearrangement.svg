@@ -29,6 +29,10 @@
   <text x="340" y="310" class="central" text-anchor="middle">central square</text>
   <text x="340" y="345" class="small" text-anchor="middle">side c · area c²</text>
   <text x="90" y="92" class="right">90°</text>
+  <text x="394" y="91" class="right">90°</text>
+  <text x="548" y="356" class="right" text-anchor="end">90°</text>
+  <text x="280" y="540" class="right">90°</text>
+  <text x="102" y="268" class="right">90°</text>
   <text x="565" y="92" class="right" text-anchor="end">90°</text>
   <text x="565" y="548" class="right" text-anchor="end">90°</text>
   <text x="90" y="548" class="right">90°</text>
