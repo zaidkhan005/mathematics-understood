@@ -14,7 +14,7 @@ permissions:
   pull-requests: write
 
 concurrency:
-  group: curriculum-map-builds-${{ github.ref }}
+  group: curriculum-map-v02-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
