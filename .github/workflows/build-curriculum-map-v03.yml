@@ -1,20 +1,21 @@
-name: Build master curriculum map 0.3
+name: Build master curriculum map v0.3
 
 on:
   push:
     branches:
       - main
     paths:
-      - ".github/workflows/build-curriculum-map-0.3.yml"
-      - "curriculum/master-map/scripts/build_0.3.py"
+      - ".github/workflows/build-curriculum-map-v03.yml"
+      - "curriculum/master-map/scripts/build_v03.py"
       - "curriculum/master-map/reviews/complex-number-split-review-v03.json"
+      - "curriculum/master-map/Mathematics_Understood_Master_Curriculum_Map_v0.2.xlsx"
 
 permissions:
   contents: write
   pull-requests: write
 
 concurrency:
-  group: curriculum-map-0.3-${{ github.ref }}
+  group: curriculum-map-v03-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
@@ -34,7 +35,7 @@ jobs:
       - name: Install workbook library
         run: python -m pip install --disable-pip-version-check openpyxl
       - name: Build and validate v0.3 workbook
-        run: python curriculum/master-map/scripts/build_0.3.py
+        run: python curriculum/master-map/scripts/build_v03.py
       - name: Create a reviewable output branch
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -49,7 +50,7 @@ jobs:
             echo "No generated changes to propose."
             exit 0
           fi
-          BRANCH="automation/curriculum-map-v0.3-${GITHUB_RUN_ID}"
+          BRANCH="automation/curriculum-map-v03-${GITHUB_RUN_ID}"
           git switch -c "$BRANCH"
           git commit -m "curriculum: propose generated v0.3 map and audit"
           git fetch origin main
@@ -58,7 +59,7 @@ jobs:
           cat > "$RUNNER_TEMP/pr-body.md" <<'EOF'
 ## Generated curriculum-map update
 
-This pull request contains the generated workbook, its audit report, and synchronized map/readme references produced by the repository build script.
+This pull request contains the generated v0.3 workbook, its audit report, and synchronized map/readme references produced by the repository build script.
 
 - Review the workbook and report before merging.
 - This workflow deliberately opens a pull request; it does not push generated changes directly to `main`.
