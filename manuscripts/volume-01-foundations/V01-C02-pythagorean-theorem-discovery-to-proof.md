@@ -400,7 +400,7 @@ This unit proves and applies the Pythagorean theorem for Euclidean right triangl
 
 No historical priority or invention claim is made. The mathematical argument stands independently of historical attribution.
 
-## 14. Internal QA record
+**Converse extension:** The companion lesson [V01-C02 extension: the converse and the boundary of the Pythagorean theorem](V01-C02-pythagorean-converse-and-boundary-2026-12-24.md) proves the converse by construction and SSS congruence, then supplies a boundary discussion, worked example, graduated hints, complete solutions and transfer tasks. Read it after this unit's forward theorem and area proof.\n\n## 14. Internal QA record
 
 **Checks performed for this draft:**
 
@@ -416,7 +416,7 @@ No historical priority or invention claim is made. The mathematical argument sta
   - (\sqrt{48^2+36^2}=60).
 - Checked that all missing-side solutions select the positive root because lengths are positive.
 - Checked the distinction between length units and area units in the exposition and solutions.
-- Included a rotated-triangle identification task, a non-example/error diagnosis, a proof-reconstruction task and contextual transfer.
+- Included a rotated-triangle identification task, a non-example/error diagnosis, a proof-reconstruction task and contextual transfer.\n- Added a separately linked converse proof, exact hypothesis/boundary statement, four practice tasks, graduated hints and complete solutions; see the companion extension.
 
 **Not performed:**
 
