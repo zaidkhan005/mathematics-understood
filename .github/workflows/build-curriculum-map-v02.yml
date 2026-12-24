@@ -9,15 +9,16 @@ on:
       - "curriculum/master-map/scripts/build_v02.py"
       - "curriculum/master-map/reviews/dependency-review-batch-*.json"
 
+permissions:
+  contents: write
+  pull-requests: write
+
 concurrency:
   group: curriculum-map-v02-${{ github.ref }}
   cancel-in-progress: true
 
-permissions:
-  contents: write
-
 jobs:
-  build-audit-and-commit:
+  build-audit-and-propose:
     if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     timeout-minutes: 10
@@ -34,7 +35,9 @@ jobs:
         run: python -m pip install --disable-pip-version-check openpyxl
       - name: Build and validate v0.2 workbook
         run: python curriculum/master-map/scripts/build_v02.py
-      - name: Commit generated workbook and audit report
+      - name: Create a reviewable output branch
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -43,10 +46,26 @@ jobs:
           git add curriculum/master-map/README.md
           git add README.md
           if git diff --cached --quiet; then
-            echo "No generated changes to commit."
+            echo "No generated changes to propose."
             exit 0
           fi
-          git commit -m "curriculum: add audited master map v0.2"
+          BRANCH="automation/curriculum-map-v02-${GITHUB_RUN_ID}"
+          git switch -c "$BRANCH"
+          git commit -m "curriculum: propose generated v0.2 map and audit"
           git fetch origin main
           git rebase origin/main
-          git push origin HEAD:main
+          git push origin "$BRANCH"
+          cat > "$RUNNER_TEMP/pr-body.md" <<'EOF'
+## Generated curriculum-map update
+
+This pull request contains the generated v0.2 workbook, its audit report, and synchronized map/readme references produced by the repository build script.
+
+- Review the workbook and report before merging.
+- This workflow deliberately opens a pull request; it does not push generated changes directly to `main`.
+- Automated generation is not educator approval or proof of pedagogical validity.
+EOF
+          gh pr create \
+            --base main \
+            --head "$BRANCH" \
+            --title "Propose generated master curriculum map v0.2" \
+            --body-file "$RUNNER_TEMP/pr-body.md"
