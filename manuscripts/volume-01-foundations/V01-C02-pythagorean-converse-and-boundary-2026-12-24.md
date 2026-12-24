@@ -83,8 +83,7 @@ whereas
 [
 8^2=64.
 ]
-Since (61
-e64), the converse does not apply. We cannot conclude that the triangle is right-angled; in fact, it is not right-angled.
+Since 61 ≠ 64, the triangle cannot be right-angled: if it were, the forward Pythagorean theorem would require equality. The converse test therefore correctly rejects it.
 
 ### A common trap: testing the wrong side
 
