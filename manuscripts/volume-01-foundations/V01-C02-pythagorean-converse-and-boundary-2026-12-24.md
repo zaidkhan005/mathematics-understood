@@ -68,8 +68,8 @@ Thus (9^2+12^2=15^2).
 
 The forward theorem and its converse together give a test for right-angled triangles in ordinary Euclidean geometry:
 
-- Right-angled triangle with legs (a,b), hypotenuse (c) (Rightarrow a^2+b^2=c^2).
-- Actual triangle with longest side (c) and (a^2+b^2=c^2) (Rightarrow) the angle opposite (c) is right.
+- Right-angled triangle with legs (a,b), hypotenuse (c) ⇒ (a^2+b^2=c^2).
+- Actual triangle with longest side (c) and (a^2+b^2=c^2) ⇒ the angle opposite (c) is right.
 
 The order of the sides matters when using the test. Identify the longest side first, and compare its square with the sum of the squares of the other two.
 
