@@ -73,7 +73,7 @@ Keep these categories separate:
 
 Do not treat sentiment, votes, downloads, page views, rankings or testimonials as causal learning evidence. For research, record publication date, design, population, mathematical domain, intervention, outcomes, limitations and implications. Prefer original papers, systematic reviews, meta-analyses and authoritative consensus reports. Do not generalise results across age groups, subjects or classroom/independent-study settings without justification.
 
-See Project Bible v1.6 §15 and the evidence register in Independent Learning Architecture v1.3 §12. For a dated mathematics-specific synthesis of spacing/retrieval and worked-example meta-analyses, see [Mathematics Learning Evidence Note — 24 December 2026](MATHEMATICS_LEARNING_EVIDENCE_NOTE_2026-12-24.md).
+See Project Bible v1.6 §15 and the evidence register in Independent Learning Architecture v1.3 §12. For dated benchmark records, see the [initial resource scan — 6 December 2026](COMMUNITY_AND_OPEN_RESOURCE_SCAN_2026-12-06.md) and the [refreshed community and open-resource scan — 25 December 2026](COMMUNITY_AND_OPEN_RESOURCE_SCAN_2026-12-25.md). For a dated mathematics-specific synthesis of spacing/retrieval and worked-example meta-analyses, see [Mathematics Learning Evidence Note — 24 December 2026](MATHEMATICS_LEARNING_EVIDENCE_NOTE_2026-12-24.md).
 
 ## 5. Internal QA workflow
 
