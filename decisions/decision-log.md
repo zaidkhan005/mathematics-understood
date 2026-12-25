@@ -88,3 +88,14 @@ Record consequential project decisions; do not rewrite history. Use the format b
 - **Reason:** PR #9 had already introduced v1.3 on a separate branch. The governance PR must not point readers to the superseded v1.2 while describing the current policy.
 - **Preservation:** Architecture v1.2 remains unchanged as the preceding version. No historical learner-testing protocol was deleted or rewritten.
 - **Checks:** Re-fetched the v1.3 source from PR #9 branch; copied it byte-for-byte; checked active reference strings in the updated files. No learner testing or workbook-cell audit was performed.
+
+
+## 2026-12-25 — Propose a bounded two-module v0.1 release
+
+- **Decision proposed:** Reduce the v0.1 candidate set to two independent self-study modules: ratios/rates/measurement and the Pythagorean theorem from conjecture to proof. Defer the projectile quadratic-model unit because the repository still contains a design brief rather than a complete manuscript.
+- **Context:** The 15 December scope proposal named three candidate units. By 25 December, the ratios and Pythagorean manuscripts had substantive drafts and several internal review PRs; the projectile unit remained a design prototype. The original date remains a target, not a reason to waive quality gates.
+- **Governance:** Apply Project Bible v1.6, Architecture v1.3 and Internal QA Protocol v1.0 as proposed in PR #4. No external learner testing, interviews, surveys, observations, participant data collection or external usability studies are to be conducted or required. Reader-facing diagnostics and exercises remain private instructional material.
+- **Curriculum:** Keep Master Curriculum Map v0.3 as working material. The reported 104 concept clusters, 273 edges, 47 preliminary classifications and 226 unreviewed edges are inherited audit figures, not newly recalculated or educator-approved results. Exact outcome mapping remains a release gate.
+- **Risks / trade-offs:** Two modules reduce scope but do not remove the need for mathematical review, specialist review where required, math rendering, accessibility, link, build and offline-package checks. The two modules are not claimed to form a validated prerequisite sequence.
+- **Impacts:** Proposed contract: [V0.1 Revised Release Contract v0.2](../releases/V0.1_REVISED_RELEASE_CONTRACT_v0.2_2026-12-25.md). Review record: [25 December scope reconciliation](../verification/release-readiness/V0.1_SCOPE_RECONCILIATION_REVIEW_2026-12-25.md).
+- **Status / review trigger:** Open proposal on `release/v0.1-scope-reconciliation-2026-12-25`, based on PR #4's governance head. It becomes current only after review and merge. PR #13 remains open and unmodified until an explicit consolidation decision. No release approval is implied.
