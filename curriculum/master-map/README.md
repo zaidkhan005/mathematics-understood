@@ -10,6 +10,12 @@ The current planning workbook is [Mathematics_Understood_Master_Curriculum_Map_v
 - Graph validation compares the Concept Inventory against core prerequisite edges only; helpful/contextual links are explicitly separate and are not hard prerequisites.
 - Diagnostic, transfer and other assessment items are curriculum content for future readers. Their existence or proposed use does not constitute external learner testing or measured validation.
 
+## Four-map reconciliation
+
+- [Governance-reconciled Four-Map Reconciliation Audit v0.2](FOUR_MAP_RECONCILIATION_AUDIT_v0.2.md) is the current desk-level audit. It aligns the four-map instructions with Project Bible v1.6, Independent Learning Architecture v1.3 and Internal QA Protocol v1.0.
+- [Initial audit v0.1](FOUR_MAP_RECONCILIATION_AUDIT_v0.1.md) is retained unchanged as a historical record. Its former learner-testing actions are superseded.
+- [Policy addendum v0.1](FOUR_MAP_AUDIT_POLICY_ADDENDUM_v0.1.md) is retained as the transition record; audit v0.2 supersedes it for current instructions.
+
 ## Dependency review documents
 
 - [Batch 1: Foundations into algebra and early functions](DEPENDENCY_REVIEW_BATCH_01.md) ([structured register](reviews/dependency-review-batch-01.json)).
@@ -20,11 +26,6 @@ The current planning workbook is [Mathematics_Understood_Master_Curriculum_Map_v
 
 - [D-11: Complex-number scope split](DECISION_PROPOSAL_CA001.md). The split is implemented provisionally in v0.3; specialist mathematical review and decision remain pending.
 
-
-## Policy reconciliation
-
-- [Four-map audit policy addendum v0.1](FOUR_MAP_AUDIT_POLICY_ADDENDUM_v0.1.md): preserves the original desk audit while superseding its proposed external learner-testing actions with the current no-external-testing policy and internal QA method.
-
 ## Important interpretation rule
 
 A structurally consistent graph does not prove that every proposed prerequisite is mathematically or pedagogically necessary. The 47 current classifications are AI-assisted preliminary judgments, not specialist-approved classifications or empirical results. Review each dependency by its mathematical mechanism, scope and stated learning outcome. Use counterexamples, boundary cases, alternative solution routes and specialist judgement where appropriate; do not require participant testing.
@@ -33,4 +34,4 @@ When revising the workbook, preserve prior versioned baselines and record change
 
 ## Proposed internal review protocol
 
-- [Complex-number pathway validation protocol v0.1](VALIDATION_PROTOCOL_COMPLEX_NUMBER_SPLIT_v0.1.md): proposed diagnostic/transfer items, edge-by-edge reasoning and review rules. It is a proposed content/desk-review protocol, not a report of learner testing or learner results. Reconcile it with Project Bible v1.6 before use.
+- [Complex-number pathway validation protocol v0.1](VALIDATION_PROTOCOL_COMPLEX_NUMBER_SPLIT_v0.1.md): proposed diagnostic/transfer items, edge-by-edge reasoning and review rules. It is a proposed content/desk-review protocol, not a report of learner testing or learner results. Reconcile it with Project Bible v1.6 and the current internal QA protocol before use.
