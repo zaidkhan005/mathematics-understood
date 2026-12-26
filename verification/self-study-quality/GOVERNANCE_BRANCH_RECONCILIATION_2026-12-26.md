@@ -31,7 +31,7 @@ This PR performs only the four-map governance reconciliation and its indexes. It
 | Four-map Audit v0.1 | Present | Preserved as historical baseline | Keep unchanged; do not treat its old learner-testing actions as current |
 | Four-map Audit v0.2 | Missing from PR #4 | Present; explicitly aligned to Bible v1.6, Architecture v1.3 and QA v1.0 | Import selectively; make v0.2 current |
 | Four-map policy addendum v0.1 | Present | Its policy correction is incorporated into v0.2 | Keep as historical transition record; explain v0.2 supersedes it for current instructions |
-| Decision log | PR #4 has a 15 December current-policy notice and 24–25 December updates | PR #9 has the 15 December notice and earlier governance record | Retain PR #4's later log; do not replace it with the older branch version |
+| Decision log | PR #4 contains the 6 December no-external-testing decision and 21 December Architecture v1.3 alignment, but lacked a top-of-file supersession notice | PR #9 contains a 15 December notice clarifying that older learner-testing actions are historical | Retain PR #4's later log and selectively add an explicit current-policy notice at the top; preserve all dated entries |
 | Root README | PR #4 points to Bible v1.6, Architecture v1.3 and QA v1.0; states no external learner testing | PR #9's version also contains governance corrections but is older | Retain PR #4's newer README; update only the audit link |
 
 ## 3. Why PR #9 should not be merged wholesale
@@ -48,7 +48,7 @@ These are not all governance duplicates. Preserve them in their own review chain
 1. The builder hardening is separately proposed in PR #5. Its source review and script changes must be reviewed together; this PR does not claim to import or validate those code changes.
 2. World-connection work belongs to PRs #6, #7, #17 and #18. Keep their branch dependencies intact.
 3. The ratios manuscript has later focused review work in PR #19. Use that later manuscript chain for release evaluation, not the older copy embedded in PR #9.
-4. PR #9's four-map audit v0.2 is the specific governance artifact needed here, so it is transplanted without merging the rest of PR #9.
+4. PR #9's four-map audit v0.2 and its explicit 15 December decision-log supersession notice are the specific governance corrections needed here, so both are transplanted without merging the rest of PR #9.
 
 No existing branch is deleted, force-pushed, merged, or closed by this change.
 
