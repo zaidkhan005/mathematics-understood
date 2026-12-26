@@ -12,7 +12,7 @@
 - **Self-study benchmark and QA:** [Internal protocol v1.0](verification/self-study-quality/SELF_STUDY_BENCHMARK_AND_INTERNAL_QA_PROTOCOL_v1.0.md).
 - **Resource benchmark:** [Initial scan, 6 December 2026](verification/self-study-quality/COMMUNITY_AND_OPEN_RESOURCE_SCAN_2026-12-06.md) and [refreshed scan, 25 December 2026](verification/self-study-quality/COMMUNITY_AND_OPEN_RESOURCE_SCAN_2026-12-25.md).
 - **World-connection register:** [17 sourced candidate connections](curriculum/world-connections/connection-register.csv).
-- **Four-map audit:** [Initial reconciliation audit v0.1](curriculum/master-map/FOUR_MAP_RECONCILIATION_AUDIT_v0.1.md).
+- **Four-map audit:** [Governance-reconciled audit v0.2](curriculum/master-map/FOUR_MAP_RECONCILIATION_AUDIT_v0.2.md) supersedes [v0.1](curriculum/master-map/FOUR_MAP_RECONCILIATION_AUDIT_v0.1.md) for current instructions; v0.1 remains a historical record.
 - **Prototype lesson briefs:** [Three contrasting designs](curriculum/pilots/README.md).
 - **Historical protocols:** [Learner-testing archive](verification/learner-testing/README.md) — retained for provenance, not active policy.
 - **Historical Project Bibles:** [v1.5](governance/project-bible/current/Mathematics_Understood_Project_Bible_v1.5.md), [v1.4](governance/project-bible/current/Mathematics_Understood_Project_Bible_v1.4.md) and [v1.3](governance/project-bible/current/Mathematics_Understood_Project_Bible_v1.3.md) remain preserved unchanged.
