@@ -30,3 +30,18 @@ When revising this workbook, preserve prior versioned baselines and record mater
 ## Proposed validation protocol
 
 - [Complex-number pathway validation protocol v0.1](VALIDATION_PROTOCOL_COMPLEX_NUMBER_SPLIT_v0.1.md): proposed diagnostic and transfer tasks for CA-001 and CA-003, error codes, edge-by-edge review logic, and pilot reporting rules. **Not yet piloted; no learner results are claimed.**
+
+## Read-only workbook inventory tool
+
+`scripts/inventory_workbook.py` creates a reproducible structural inventory of an .xlsx workbook without changing it. It records worksheet order and dimensions, populated-cell and row counts, formulas and cached-value availability, comments, hyperlinks, merged ranges, tables, validations, hidden rows/columns, frozen panes, filters, and formula-error literals. Reports include the input file's SHA-256 so an audit can be tied to an exact workbook revision.
+
+Example (requires Python and `openpyxl`):
+
+```bash
+python curriculum/master-map/scripts/inventory_workbook.py \
+  curriculum/master-map/Mathematics_Understood_Master_Curriculum_Map_v0.3.xlsx \
+  --json-out /tmp/master-map-inventory.json \
+  --markdown-out /tmp/master-map-inventory.md
+```
+
+This is an inventory aid, not a curriculum audit. It does not interpret cell content, recalculate formulas, validate prerequisite logic, approve outcomes, or establish pedagogical correctness. Inspect reported signals in context before classifying any issue. The workbook remains a working document, not an approved final table of contents.
