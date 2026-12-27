@@ -1,6 +1,13 @@
 name: Curriculum workbook structural inventory
 
 on:
+  push:
+    branches:
+      - "qa/workbook-inventory-ci-2026-12-27"
+    paths:
+      - "curriculum/master-map/Mathematics_Understood_Master_Curriculum_Map_v0.3.xlsx"
+      - "curriculum/master-map/scripts/inventory_workbook.py"
+      - ".github/workflows/workbook-inventory.yml"
   pull_request:
     paths:
       - "curriculum/master-map/Mathematics_Understood_Master_Curriculum_Map_v0.3.xlsx"
