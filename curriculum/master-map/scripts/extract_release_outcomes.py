@@ -53,12 +53,15 @@ def extract(path: Path) -> dict[str, Any]:
             raise ValueError(f"Required worksheet missing: {name}")
         ws = wb_formula[name]
         cached = wb_cached[name]
+        header_row = None if name == "Start Here" else 4
+        header_source_row = header_row or 1
         headers = []
         for col in range(1, ws.max_column + 1):
-            value = ws.cell(1, col).value
+            value = ws.cell(header_source_row, col).value
             headers.append(str(value).strip() if value is not None else get_column_letter(col))
         rows = []
-        for row_num in range(2, ws.max_row + 1):
+        first_data_row = 2 if name == "Start Here" else (header_row + 1)
+        for row_num in range(first_data_row, ws.max_row + 1):
             cells = {}
             has_value = False
             for col in range(1, ws.max_column + 1):
@@ -105,7 +108,8 @@ def extract(path: Path) -> dict[str, Any]:
         result["sheets"].append({
             "name": name,
             "dimensions": ws.calculate_dimension(),
-            "headers_row_1": headers,
+            "header_row": header_row,
+            "headers": headers,
             "records": rows,
             "comments": comments,
             "formulas": formulas,
@@ -139,7 +143,7 @@ def main() -> None:
     ]
     for sheet in data["sheets"]:
         lines.append(
-            f"| {sheet['name']} | {len(sheet['records'])} | {len(sheet['headers_row_1'])} | "
+            f"| {sheet['name']} | {len(sheet['records'])} | {len(sheet['headers'])} | "
             f"{len(sheet['comments'])} | {len(sheet['formulas'])} | {len(sheet['validations'])} |"
         )
     lines += ["", "## Workbook data", "",
