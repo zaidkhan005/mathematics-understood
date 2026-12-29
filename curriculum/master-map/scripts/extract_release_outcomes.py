@@ -125,7 +125,7 @@ def main() -> None:
     parser.add_argument("--markdown-out", type=Path, required=True)
     args = parser.parse_args()
     data = extract(args.workbook)
-    args.json_out.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\\n", encoding="utf-8")
+    args.json_out.write_text(json.dumps(data, indent=2, ensure_ascii=False) + chr(10), encoding="utf-8")
     lines = [
         "# v0.1 curriculum workbook record extract", "",
         f"- Source: `{data['source_file']}`",
@@ -145,7 +145,7 @@ def main() -> None:
     lines += ["", "## Workbook data", "",
               "The companion JSON contains the extracted records with source worksheet row numbers and header labels.",
               "It is retained as a short-lived Actions artifact and is not committed to the repository.", ""]
-    args.markdown_out.write_text("\\n".join(lines), encoding="utf-8")
+    args.markdown_out.write_text(chr(10).join(lines), encoding="utf-8")
 
 
 if __name__ == "__main__":
