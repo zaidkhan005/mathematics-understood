@@ -57,7 +57,7 @@ def extract(path: Path) -> dict[str, Any]:
         header_source_row = header_row or 1
         headers = []
         for col in range(1, ws.max_column + 1):
-            value = ws.cell(header_source_row, col).value
+            value = None if name == "Start Here" else ws.cell(header_source_row, col).value
             headers.append(str(value).strip() if value is not None else get_column_letter(col))
         rows = []
         first_data_row = 2 if name == "Start Here" else (header_row + 1)
