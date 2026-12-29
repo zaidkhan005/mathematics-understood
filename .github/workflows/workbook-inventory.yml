@@ -42,6 +42,13 @@ jobs:
             --json-out "$RUNNER_TEMP/workbook-inventory.json" \
             --markdown-out "$RUNNER_TEMP/workbook-inventory.md"
 
+      - name: Extract curriculum records for v0.1 desk audit
+        run: |
+          python curriculum/master-map/scripts/extract_release_outcomes.py \\
+            curriculum/master-map/Mathematics_Understood_Master_Curriculum_Map_v0.3.xlsx \\
+            --json-out "$RUNNER_TEMP/release-workbook-extract.json" \\
+            --markdown-out "$RUNNER_TEMP/release-workbook-extract.md"
+
       - name: Retain inventory reports
         uses: actions/upload-artifact@v4
         with:
