@@ -13,6 +13,7 @@ on:
     paths:
       - "curriculum/master-map/Mathematics_Understood_Master_Curriculum_Map_v0.3.xlsx"
       - "curriculum/master-map/scripts/inventory_workbook.py"
+      - "curriculum/master-map/scripts/extract_release_outcomes.py"
       - ".github/workflows/workbook-inventory.yml"
   workflow_dispatch:
 
