@@ -55,5 +55,7 @@ jobs:
           path: |
             ${{ runner.temp }}/workbook-inventory.json
             ${{ runner.temp }}/workbook-inventory.md
+            ${{ runner.temp }}/release-workbook-extract.json
+            ${{ runner.temp }}/release-workbook-extract.md
           if-no-files-found: error
           retention-days: 14
