@@ -110,7 +110,7 @@ def extract(path: Path) -> dict[str, Any]:
             "comments": comments,
             "formulas": formulas,
             "validations": validations,
-            "tables": {k: str(v.ref) for k, v in ws.tables.items()},
+            "tables": {k: str(v) for k, v in ws.tables.items()},
         })
 
     wb_formula.close()
