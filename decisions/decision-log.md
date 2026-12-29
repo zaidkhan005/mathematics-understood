@@ -1,3 +1,5 @@
+> **Current policy notice (26 December 2026):** Project Bible v1.6, Independent Learning Architecture v1.3 and Self-Study Benchmark and Internal QA Protocol v1.0 govern current work. The dated entries below are preserved historical records. Any earlier references to learner testing, learner evidence, pilot learners, interviews, surveys or participant validation are superseded for current and future work. The project does not recruit or test external learners, collect participant data, or require external usability studies as release gates. Reader-facing diagnostics, exercises, self-checks, hints, solutions and transfer tasks remain instructional materials, not research instruments. Internal mathematical, source, editorial, technical and specialist reviews remain applicable as appropriate; these are not substitutes for empirical learner evidence and must not be described as such.
+
 # Decision log
 
 ## 2026-10-19 — Dependency review batch 01: foundation to algebra
