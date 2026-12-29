@@ -11,6 +11,7 @@
 - **World-connection standard:** [Mathematics in the World Framework v1.0](governance/self-study/MATHEMATICS_IN_THE_WORLD_FRAMEWORK_v1.0.md).
 - **Self-study benchmark and QA:** [Internal protocol v1.0](verification/self-study-quality/SELF_STUDY_BENCHMARK_AND_INTERNAL_QA_PROTOCOL_v1.0.md).
 - **Resource benchmark:** [Initial scan, 6 December 2026](verification/self-study-quality/COMMUNITY_AND_OPEN_RESOURCE_SCAN_2026-12-06.md) and [refreshed scan, 25 December 2026](verification/self-study-quality/COMMUNITY_AND_OPEN_RESOURCE_SCAN_2026-12-25.md).
+- **Proposed v0.1 release boundary:** [Revised two-module contract v0.2, 25 December 2026](releases/V0.1_REVISED_RELEASE_CONTRACT_v0.2_2026-12-25.md) — proposal only; see [scope review](verification/release-readiness/V0.1_SCOPE_RECONCILIATION_REVIEW_2026-12-25.md).
 - **World-connection register:** [17 sourced candidate connections](curriculum/world-connections/connection-register.csv).
 - **Four-map audit:** [Initial reconciliation audit v0.1](curriculum/master-map/FOUR_MAP_RECONCILIATION_AUDIT_v0.1.md).
 - **Prototype lesson briefs:** [Three contrasting designs](curriculum/pilots/README.md).
