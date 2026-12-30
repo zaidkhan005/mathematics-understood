@@ -120,8 +120,8 @@ def main() -> None:
     data = extract(args.workbook)
     args.json_out.write_text(json.dumps(data, indent=2, ensure_ascii=False) + chr(10), encoding="utf-8")
     lines = ["# v0.1 curriculum workbook record extract", "",
-        f"- Source: \`{data['source_file']}\`", f"- Bytes: {data['source_bytes']}",
-        f"- SHA-256: \`{data['sha256']}\`",
+        f"- Source: `{data['source_file']}`", f"- Bytes: {data['source_bytes']}",
+        f"- SHA-256: `{data['sha256']}`",
         "- Extraction: non-empty data rows from the ten named v0.3 worksheets; original row numbers retained.",
         "- Each Excel table includes its own header row and table-specific records, including sheets with multiple tables.",
         "- Formula cells include formula text and cached value where present; comments and validation declarations are included.",
@@ -133,7 +133,7 @@ def main() -> None:
     lines += ["", "## Table-specific headers", ""]
     for sheet in data["sheets"]:
         for table in sheet["table_details"]:
-            lines.append(f"- \`{sheet['name']}\` / \`{table['name']}\` (\`{table['ref']}\`), header row {table['header_row']}: {', '.join(table['headers'])}")
+            lines.append(f"- `{sheet['name']}` / `{table['name']}` (`{table['ref']}`), header row {table['header_row']}: {', '.join(table['headers'])}")
     lines += ["", "## Workbook data", "", "The companion JSON contains worksheet records and separate table-specific records with original row numbers.",
               "It is retained as a short-lived Actions artifact and is not committed to the repository.", ""]
     args.markdown_out.write_text(chr(10).join(lines), encoding="utf-8")
