@@ -49,7 +49,7 @@ The four-map audit in this repository is an initial desk-level reconciliation of
 - **curriculum/pilots/** — three initial pilot lesson briefs.
 - **manuscripts/** — future book and chapter drafts; currently reset to planning status.
 - **assets/visuals/** — editable visual sources and publication-ready exports.
-- **verification/** — claim ledger, sources, mathematical checks, reviews and learner tests.
+- **verification/** — claim ledger, sources, mathematical checks, reviews and learner tests. The [31 December V01-C01/V01-C02 sub-outcome and prerequisite review](verification/release-readiness/V01_C01_C02_SUBOUTCOME_PREREQUISITE_REVIEW_2026-12-31.md) records provisional, sub-outcome-specific dependency recommendations from the v0.3 workbook.
 - **templates/** — chapter, assessment and visual templates.
 - **decisions/** — dated project decisions.
 
