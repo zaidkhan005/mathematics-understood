@@ -1,28 +1,29 @@
-# Pilot Lessons
+# Prototype Lessons
 
-**Status:** design briefs only — no full lesson has been approved, independently tested or released.
+**Status:** three internal design briefs only — no full lesson has been approved or released.
 
-These three pilot briefs test whether the new system can handle contrasting mathematical domains and teaching approaches before large-scale manuscript production.
+The folder name and legacy PILOT-prefixed filenames are retained for continuity. Here “pilot” refers to an internal prototype lesson used to develop and review instructional architecture; it does **not** mean a study or trial with recruited learners. The project does not recruit or test learner participants.
 
-| Pilot | Mathematical focus | Primary design question |
-|---|---|---|
-| [PILOT-FND-01 — Ratios, rates, scale and measurement](PILOT_FND_RATIOS_RATES_MEASUREMENT_v0.1.md) | Foundational quantitative reasoning | Can a beginner learn and use ratio, unit rate, unit conversion and scale without a teacher? |
-| [PILOT-GEO-01 — Pythagorean theorem: discovery to proof](PILOT_GEO_PYTHAGOREAN_DISCOVERY_PROOF_v0.1.md) | Geometry and proof | Can the learner move from numerical patterns to a valid general proof? |
-| [PILOT-ALG-01 — A projectile as a quadratic model](PILOT_ALG_QUADRATIC_PROJECTILE_MODEL_v0.1.md) | Algebra, functions and modelling | Can the learner construct, interpret and critique a quadratic model from assumptions? |
+| Prototype | Mathematical focus | Current design brief | Historical baseline |
+|---|---|---|---|
+| PILOT-FND-01 — Ratios, rates, scale and measurement | Foundational quantitative reasoning | [v0.2](PILOT_FND_RATIOS_RATES_MEASUREMENT_v0.2.md) | [v0.1](PILOT_FND_RATIOS_RATES_MEASUREMENT_v0.1.md) |
+| PILOT-GEO-01 — Pythagorean theorem: discovery to proof | Geometry and proof | [v0.2](PILOT_GEO_PYTHAGOREAN_DISCOVERY_PROOF_v0.2.md) | [v0.1](PILOT_GEO_PYTHAGOREAN_DISCOVERY_PROOF_v0.1.md) |
+| PILOT-ALG-01 — A projectile as a quadratic model | Algebra, functions and modelling | [v0.2](PILOT_ALG_QUADRATIC_PROJECTILE_MODEL_v0.2.md) | [v0.1](PILOT_ALG_QUADRATIC_PROJECTILE_MODEL_v0.1.md) |
 
 ## Why these three
 
-They deliberately do not use one universal teaching recipe. The foundational pilot begins with a meaningful comparison and then teaches the mathematical structure explicitly. The geometry pilot uses investigation to motivate a conjecture, followed by a complete proof. The modelling pilot starts with a physical situation, makes assumptions visible and builds a mathematical model before solving it.
+They deliberately do not use one universal teaching recipe. The foundational prototype begins with a meaningful comparison and then teaches the mathematical structure explicitly. The geometry prototype uses investigation to motivate a conjecture, followed by a complete proof. The modelling prototype starts with a physical situation, makes assumptions visible and builds a mathematical model before solving it.
 
-Each pilot must use the chapter template and provide the full self-study system: entry checks, repair, clear instruction, worked reasoning, supported and independent practice, graduated hints, full solutions, error diagnosis, mastery evidence and next-step navigation.
+Each prototype is intended to become a complete self-study lesson: entry checks, repair routes, clear instruction, worked reasoning, supported and independent practice, graduated hints, full solutions, error diagnosis, reader-facing mastery checks and next-step navigation. Diagnostic and transfer tasks are instructional content for future readers, not external learner-study instruments.
 
-## Release gates
+## Internal review gates
 
 1. Resolve exact concept/outcome IDs and genuine prerequisites against the full curriculum workbook.
-2. Complete and check the mathematics, answer keys, diagrams and units.
-3. Review the domain claims and every factual/historical connection.
-4. Check accessibility and navigation without oral explanation.
-5. Run the independent learner testing protocol v1.1, including interpretation and changed-context transfer where relevant.
-6. Record defects, revisions and retest evidence before deciding whether to approve the lesson.
+2. Complete and check mathematics, answer keys, diagrams, units and boundary cases.
+3. Review domain claims and factual/historical connections against reliable sources.
+4. Check accessibility, notation, reading order and navigation.
+5. Conduct internal mathematical and instructional reviews, including an explicitly labelled simulated novice read-through and adversarial check.
+6. Obtain specialist human review where the topic or claims exceed the team's competence.
+7. Record defects, corrections, regression checks, uncertainty and checks not performed before deciding whether to approve the lesson.
 
-A brief is not a chapter. A drafted chapter is not a tested chapter. A successful small pilot is not proof of universal effectiveness.
+A brief is not a chapter. A drafted chapter is not a verified chapter. Internal QA does not establish empirical effectiveness or guarantee every reader will succeed.
